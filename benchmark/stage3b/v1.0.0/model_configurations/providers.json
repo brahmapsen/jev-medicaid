@@ -1,0 +1,154 @@
+{
+  "config": {
+    "jev": {
+      "confidence_threshold": 0.85,
+      "max_retries": 0,
+      "method": "system_one",
+      "model": "jev-1.14.0",
+      "priority_criteria": {
+        "P1_URGENT": null,
+        "P2_PRIORITY": null,
+        "P3_ROUTINE": null
+      },
+      "review_criteria": {
+        "no_special_review": "None of the rubric special-review conditions is supported.",
+        "review_required": "At least one rubric H01–H07 special-review condition is supported or the case needs exclusion/repair."
+      },
+      "sdk_version": "0.7.5",
+      "timeout_seconds": 20.0
+    },
+    "llm": {
+      "confidence_threshold": 0.85,
+      "langchain_openai_version": "1.7.4",
+      "max_output_tokens": 256,
+      "max_retries": 0,
+      "model": "gpt-4o-mini",
+      "openai_sdk_version": "3.45.0",
+      "structured_output": {
+        "include_raw": true,
+        "method": "json_schema",
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "confidence": {
+              "title": "Confidence",
+              "type": "number"
+            },
+            "human_review_required": {
+              "title": "Human Review Required",
+              "type": "boolean"
+            },
+            "priority": {
+              "enum": [
+                "P1_URGENT",
+                "P2_PRIORITY",
+                "P3_ROUTINE"
+              ],
+              "title": "Priority",
+              "type": "string"
+            }
+          },
+          "required": [
+            "priority",
+            "human_review_required",
+            "confidence"
+          ],
+          "title": "BaselineDecision",
+          "type": "object"
+        },
+        "strict": true
+      },
+      "temperature": 0,
+      "timeout_seconds": 15.0
+    }
+  },
+  "jev_criteria": {
+    "R1": "Ordinary pending work",
+    "T1": "Operative coverage-critical deadline in 8–30 days",
+    "T2": "Material uncertainty blockers",
+    "T3": "Specific completion or later access barrier",
+    "T4": "Outstanding required change",
+    "U1": "Supported operative coverage-critical deadline within seven days or overdue",
+    "U2": "Documented current addressable coverage gap",
+    "U3": "Coverage prevents time-critical care",
+    "unknown": "Insufficient evidence for a criterion"
+  },
+  "llm_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "confidence": {
+        "title": "Confidence",
+        "type": "number"
+      },
+      "criterion": {
+        "enum": [
+          "U1",
+          "U2",
+          "U3",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "R1",
+          "unknown"
+        ],
+        "title": "Criterion",
+        "type": "string"
+      },
+      "missing_information": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Missing Information",
+        "type": "array"
+      },
+      "priority": {
+        "enum": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE"
+        ],
+        "title": "Priority",
+        "type": "string"
+      },
+      "rationale": {
+        "title": "Rationale",
+        "type": "string"
+      },
+      "review_reason": {
+        "enum": [
+          "none",
+          "material_policy_uncertainty",
+          "missing_information",
+          "conflicting_evidence",
+          "ambiguous_deadline",
+          "accommodation_needed",
+          "access_needs_confirmation",
+          "alternate_pathway"
+        ],
+        "title": "Review Reason",
+        "type": "string"
+      }
+    },
+    "required": [
+      "priority",
+      "criterion",
+      "rationale",
+      "confidence",
+      "review_reason",
+      "missing_information"
+    ],
+    "title": "Decision",
+    "type": "object"
+  },
+  "review_reasons": {
+    "access_needs_confirmation": "Urgent access or coverage facts warrant worker confirmation",
+    "accommodation_needed": "Individual assistance or alternative evidence needs worker handling",
+    "alternate_pathway": "An alternate coverage pathway needs human review",
+    "ambiguous_deadline": "The governing clock or its link to unfinished coverage-critical action is unclear",
+    "conflicting_evidence": "Material unresolved conflicting evidence could change priority",
+    "material_policy_uncertainty": "Unresolved policy materially blocks the pending task",
+    "missing_information": "A missing fact could change the priority",
+    "none": "Evidence supports priority without special escalation"
+  }
+}

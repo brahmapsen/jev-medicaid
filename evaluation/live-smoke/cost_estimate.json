@@ -1,0 +1,101 @@
+{
+  "account_billing_verified": false,
+  "approval_allowance_usd": 0.16534375199999995,
+  "approval_sha256": "3350987868c1942dede85f7e657fea87019749a7e62bcf64523eb01ba43da856",
+  "automatic_retries": 0,
+  "billing_guarantee": false,
+  "case_count": 40,
+  "code_sha256": {
+    "app/services/llm_priority_classifier.py": "6a78441d7bbc393eff7bbf7851ba0b4003ed350445ad27b9cbce2c67ac6df9d4",
+    "app/services/priority_classifier.py": "6c5115fd53098e8faeaed08fbd7d62460790aa652701a52f38457d339e0123de",
+    "benchmark/data.py": "ff3209390d6533871debec4a549dbe3bac4e2dad50fbe40ad66af579675cb87f",
+    "benchmark/execution.py": "70aad05414762a70245cfa529bf7bc86cc8c03afdf43dceed1b081bcdc4b00c3",
+    "benchmark/metrics.py": "00d71cc313bda320521128c9cd0df35572c203c53be8bfb54a58d27c28ae185f",
+    "benchmark/report.py": "d6df6c84d615779318fe1e26cf0259ac58fa4ce845b9e037408af522156b05c3",
+    "scripts/evaluate_priority.py": "e6bc464ec582c5c065abf67408d8b4f24ba72ead19e2f8fcc1419793b95dd265"
+  },
+  "input_character_bytes": {
+    "jev_total_with_framing": 800204,
+    "llm_total_with_framing": 469844
+  },
+  "inputs_sent": [
+    "narrative",
+    "assessment_date"
+  ],
+  "jev_instructions_sha256": "25871f72cb544e5ecf30ff22341a15e993d08553291bb9ecc8bb2243161dff12",
+  "llm_instructions_sha256": "9e87d454df9b713ac48bf1499a16c7161fd35b2aaef9762963f1607d509210e0",
+  "llm_max_output_tokens": 256,
+  "llm_model_deprecated_per_current_official_page": true,
+  "maximum_case_allowance_usd": 0.004215645,
+  "models": {
+    "jev": "jev-1.14.0",
+    "llm": "gpt-4o-mini"
+  },
+  "planning_estimated_total_usd": 0.032165292,
+  "pricing_checked_on": "2026-11-15",
+  "pricing_sources": {
+    "jev": "https://docs.typesafe.ai/models",
+    "llm": "https://developers.openai.com/api/docs/models/gpt-4o-mini"
+  },
+  "purpose": "Paired held-out inference only; not all 200 cases",
+  "rates": {
+    "jev": {
+      "input_usd_per_million": 0.042,
+      "output_usd_per_million": 0.0
+    },
+    "llm": {
+      "input_usd_per_million": 0.15,
+      "output_usd_per_million": 0.6
+    }
+  },
+  "requests": 80,
+  "rubric_sha256": "f689434014728a5eb2a22e214765ca473cf9e55b71baee880f70220d1ceb5730",
+  "split_sha256": "6cbb69927a1616b1feb7c55d3bd7a6e6bc50934b2c94235e8f8474ff9de8bd1b",
+  "test_ids": [
+    "MD-SYN-0007",
+    "MD-SYN-0009",
+    "MD-SYN-0010",
+    "MD-SYN-0018",
+    "MD-SYN-0019",
+    "MD-SYN-0020",
+    "MD-SYN-0027",
+    "MD-SYN-0033",
+    "MD-SYN-0038",
+    "MD-SYN-0040",
+    "MD-SYN-0043",
+    "MD-SYN-0048",
+    "MD-SYN-0049",
+    "MD-SYN-0058",
+    "MD-SYN-0062",
+    "MD-SYN-0069",
+    "MD-SYN-0071",
+    "MD-SYN-0073",
+    "MD-SYN-0075",
+    "MD-SYN-0086",
+    "MD-SYN-0087",
+    "MD-SYN-0090",
+    "MD-SYN-0100",
+    "MD-SYN-0106",
+    "MD-SYN-0112",
+    "MD-SYN-0113",
+    "MD-SYN-0123",
+    "MD-SYN-0129",
+    "MD-SYN-0134",
+    "MD-SYN-0136",
+    "MD-SYN-0142",
+    "MD-SYN-0150",
+    "MD-SYN-0152",
+    "MD-SYN-0154",
+    "MD-SYN-0159",
+    "MD-SYN-0168",
+    "MD-SYN-0169",
+    "MD-SYN-0172",
+    "MD-SYN-0175",
+    "MD-SYN-0182"
+  ],
+  "thresholds": {
+    "jev": 0.85,
+    "llm": 0.85
+  },
+  "token_assumptions": "Planning input = UTF-8 bytes/4; output=max configured LLM tokens. Allowance=input UTF-8 bytes as tokens plus framing and 50% margin. No cached-token discount."
+}

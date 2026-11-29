@@ -1,0 +1,107 @@
+{
+  "mode": "deterministic_mock",
+  "providerCalls": "No provider calls; explicitly labeled deterministic fixtures.",
+  "independentPolicy": {
+    "extraction": {
+      "status": "deterministic_mock",
+      "modelId": "fictional-policy-fixture-v1",
+      "evaluatedAt": "2026-11-04T19:51:06.747935Z",
+      "proposals": [
+        {
+          "name": "Enhanced fictional ten-day follow-up",
+          "description": "Illustrative candidate requiring human approval.",
+          "sourcePage": 1,
+          "sourceSection": "Enhanced follow-up",
+          "sourcePassage": "When a fictional renewal deadline is within 10 days (including today), flag enhanced_demo_follow_up and recommend contacting the fictional beneficiary.",
+          "effectiveDate": "2026-01-01",
+          "conditionJson": "{\"all\": [{\"fact\": \"renewalDueDate\", \"operator\": \"days_until\", \"comparison\": \"gte\", \"value\": 0}, {\"fact\": \"renewalDueDate\", \"operator\": \"days_until\", \"comparison\": \"lte\", \"value\": 10}]}",
+          "resultingFlag": "enhanced_demo_follow_up",
+          "recommendedAction": "Contact the fictional beneficiary.",
+          "needsReview": false,
+          "reviewReason": null
+        },
+        {
+          "name": "Unspecified fictional information request",
+          "description": "Ambiguous source; no requirement is inferred.",
+          "sourcePage": 1,
+          "sourceSection": "Unspecified requirements",
+          "sourcePassage": "Some fictional households may need additional information; the document type and deadline are not specified.",
+          "effectiveDate": null,
+          "conditionJson": null,
+          "resultingFlag": "",
+          "recommendedAction": "",
+          "needsReview": true,
+          "reviewReason": "Source does not specify a document type, threshold or deadline."
+        }
+      ],
+      "reason": "Explicit sample-only fixture; no OpenAI request was made. Other text produces no invented candidates."
+    },
+    "validatedCandidates": [
+      {
+        "ruleId": "CAND-2a3028f945724fbe866d2993c55474ea",
+        "name": "Enhanced fictional ten-day follow-up",
+        "description": "Illustrative candidate requiring human approval.",
+        "jurisdiction": "DEMO",
+        "program": "Medicaid renewal demo",
+        "effectiveDate": "2026-01-01",
+        "version": 1,
+        "sourceDocumentId": "independent-sample",
+        "sourcePage": 1,
+        "sourceSection": "Enhanced follow-up",
+        "sourcePassage": "When a fictional renewal deadline is within 10 days (including today), flag enhanced_demo_follow_up and recommend contacting the fictional beneficiary.",
+        "condition": {
+          "all": [
+            {
+              "fact": "renewalDueDate",
+              "operator": "days_until",
+              "comparison": "gte",
+              "value": 0
+            },
+            {
+              "fact": "renewalDueDate",
+              "operator": "days_until",
+              "comparison": "lte",
+              "value": 10
+            }
+          ]
+        },
+        "resultingFlag": "enhanced_demo_follow_up",
+        "recommendedAction": "Contact the fictional beneficiary.",
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "needsReviewReasons": [],
+        "extractionStatus": "deterministic_mock",
+        "extractionModel": "fictional-policy-fixture-v1"
+      },
+      {
+        "ruleId": "CAND-af989db04f8247c788abd67d07cab2b9",
+        "name": "Unspecified fictional information request",
+        "description": "Ambiguous source; no requirement is inferred.",
+        "jurisdiction": "DEMO",
+        "program": "Medicaid renewal demo",
+        "effectiveDate": null,
+        "version": 1,
+        "sourceDocumentId": "independent-sample",
+        "sourcePage": 1,
+        "sourceSection": "Unspecified requirements",
+        "sourcePassage": "Some fictional households may need additional information; the document type and deadline are not specified.",
+        "condition": null,
+        "resultingFlag": "",
+        "recommendedAction": "",
+        "status": "needs_review",
+        "reviewer": null,
+        "reviewedAt": null,
+        "needsReviewReasons": [
+          "Source does not specify a document type, threshold or deadline.",
+          "An explicit valid effective date is required.",
+          "No supported JSON condition was provided.",
+          "Condition, effective date or rule metadata failed the supported rule schema.",
+          "An explicit flag and recommended action are required for review."
+        ],
+        "extractionStatus": "deterministic_mock",
+        "extractionModel": "fictional-policy-fixture-v1"
+      }
+    ]
+  }
+}

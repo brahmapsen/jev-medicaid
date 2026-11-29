@@ -1,0 +1,22 @@
+# Stage 3A audit of Stage 2 model inputs
+
+The saved evidence supports equivalent case content and rubric v0.2.0 for both providers. The audit reconstructed all 300 case inputs from the frozen data and checked the hashes in both sets of saved results. **There is no saved wire-level request body or provider-side request echo.** The match verifies the input object recorded immediately before provider wrapping. It cannot independently prove the HTTP serialization, SDK behavior, or what each provider ultimately processed.
+
+| Input | Jev request construction | GPT-4o-mini request construction | Evidence |
+| --- | --- | --- | --- |
+| Narrative and assessment date | Fields of the System One state object | Same fields in the human message as canonical JSON | 300/300 reconstructed object hashes match each provider checkpoint and the request manifest. |
+| Maryland policy | Case-specific findings with ID, version, applicability status, catalog effective date and source links. Eligible statuses receive short catalog summaries and limitations. | Same objects in the canonical human-message JSON. | 1,851 rule entries. Public source URLs were strings in the input. Full legislation or catalog rule texts were not included. |
+| Rubric | Complete v0.2.0 in the priority, review and rationale Choice instructions. | Same rubric in the system prompt, with a strict response schema. | Exact rubric content is in each saved prompt. The hashed runner matches the manifest. |
+| Excluded material | No raw structured facts, case-specific clock findings, hidden event dates, reference labels or expected rationales. | Same omissions. | Only narrative, assessment date and the rule projection were included in the reconstructed case object. |
+| Response interface | Three separate Choice questions for priority, special review and rationale category. | One strict JSON response carrying priority, confidence, review flag and short rationale. | Equivalent case evidence with different provider framing and response structure. |
+
+Sources [Stage 2 request manifest](../../stage2/v1.0.0/request_manifest.json), [request construction and recording](../../../scripts/run_stage2_benchmark.py#L55), [Jev responses](../../stage2/v1.0.0/raw_jev.jsonl), [LLM responses](../../stage2/v1.0.0/raw_llm.jsonl), [execution session](../../stage2/v1.0.0/execution_sessions.jsonl).
+
+## Policy coverage and scope
+
+- **263 November 2026 cases** received at least one policy summary. There were 1,602 historical-reference entries, and 50 future work-reporting entries marked `before_effective_date`. An undated historical entry remains a historical reference. Across both cohorts, 1,764 entries have a null effective date and 87 carry a date. For this release the non-null dates are for work reporting and do not establish individual enforcement.
+- **37 July 2027 cases** received zero rule summaries or limitations. Their 162 ordinary rule entries were marked `outside_catalog_observation`, and 37 work-reporting entries were marked `maryland_transition_unresolved`. This is consistent with the date guard in the implementation. It is a coverage gap for prospective evaluation. Cases MD-PUB-0022 and MD-PUB-0052 illustrate the cohort; see the case-level audit for the full list.
+- Rule selection starts with the case’s recorded policy topics, then checks jurisdiction, coverage group and date scope. A selected rule is a candidate with a status. For example, household topics nominate MD-H02 even when a narrative provides no case-specific dependent exception finding. A `historical_reference` entry alone does not establish that each legal prerequisite applies to an individual case. Scoped summaries are contextual material rather than determinations.
+- The audit found no work rule promoted to an operative clock and no unsupported work requirement used to generate P1. The 2027 cohort’s P1 labels use ordinary synthetic agency dates. Those asserted dates are usable as case evidence, with policy summaries withheld by the historical snapshot. All 12 P1 cases in the July cohort were missed by both providers. The date, policy coverage and work-focused templates co-vary, so the missing summaries cannot be isolated as a cause.
+
+Sources [catalog](../../stage1e/v1.0.0/frozen/maryland_magi_rules.json), [applicability checks](../../../benchmark/stage1d/policy.py#L35), [Stage 2 policy projection](../../../scripts/run_stage2_benchmark.py#L65), [scope and narrative flags](reference_label_audit.csv), [offline counts](diagnostic_counts.json).

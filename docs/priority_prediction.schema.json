@@ -1,0 +1,319 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "predicted",
+        "abstained",
+        "error"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "predicted_priority": {
+      "anyOf": [
+        {
+          "enum": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Predicted Priority"
+    },
+    "accepted_priority": {
+      "anyOf": [
+        {
+          "enum": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Accepted Priority"
+    },
+    "probabilities": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "maximum": 1,
+            "minimum": 0,
+            "type": "number"
+          },
+          "propertyNames": {
+            "enum": [
+              "P1_URGENT",
+              "P2_PRIORITY",
+              "P3_ROUTINE"
+            ]
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Probabilities"
+    },
+    "confidence": {
+      "anyOf": [
+        {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Confidence"
+    },
+    "abstained": {
+      "default": true,
+      "title": "Abstained",
+      "type": "boolean"
+    },
+    "confidence_threshold": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence Threshold",
+      "type": "number"
+    },
+    "threshold_validated": {
+      "default": false,
+      "title": "Threshold Validated",
+      "type": "boolean"
+    },
+    "human_review_required": {
+      "default": true,
+      "title": "Human Review Required",
+      "type": "boolean"
+    },
+    "human_review_reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Human Review Reasons",
+      "type": "array"
+    },
+    "review_prediction": {
+      "anyOf": [
+        {
+          "enum": [
+            "review_required",
+            "no_special_review"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Prediction"
+    },
+    "review_confidence": {
+      "anyOf": [
+        {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Confidence"
+    },
+    "review_probabilities": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "maximum": 1,
+            "minimum": 0,
+            "type": "number"
+          },
+          "propertyNames": {
+            "enum": [
+              "review_required",
+              "no_special_review"
+            ]
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Probabilities"
+    },
+    "latency_ms": {
+      "minimum": 0,
+      "title": "Latency Ms",
+      "type": "number"
+    },
+    "input_tokens": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Input Tokens"
+    },
+    "output_tokens": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Output Tokens"
+    },
+    "api_cost_usd": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Api Cost Usd"
+    },
+    "estimated_cost_usd": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Estimated Cost Usd"
+    },
+    "cost_basis": {
+      "default": "API does not report billed cost; no price configured.",
+      "title": "Cost Basis",
+      "type": "string"
+    },
+    "requested_model": {
+      "title": "Requested Model",
+      "type": "string"
+    },
+    "returned_model": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Returned Model"
+    },
+    "sdk_version": {
+      "title": "Sdk Version",
+      "type": "string"
+    },
+    "rubric_sha256": {
+      "title": "Rubric Sha256",
+      "type": "string"
+    },
+    "instructions_sha256": {
+      "title": "Instructions Sha256",
+      "type": "string"
+    },
+    "assessment_date": {
+      "format": "date",
+      "title": "Assessment Date",
+      "type": "string"
+    },
+    "narrative_sha256": {
+      "title": "Narrative Sha256",
+      "type": "string"
+    },
+    "evaluated_at": {
+      "format": "date-time",
+      "title": "Evaluated At",
+      "type": "string"
+    },
+    "error_code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Code"
+    },
+    "http_status": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Http Status"
+    },
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "confidence_threshold",
+    "latency_ms",
+    "requested_model",
+    "sdk_version",
+    "rubric_sha256",
+    "instructions_sha256",
+    "assessment_date",
+    "narrative_sha256",
+    "evaluated_at",
+    "case_id"
+  ],
+  "title": "PredictionRow",
+  "type": "object"
+}

@@ -1,0 +1,56 @@
+{
+  "catalog_version": "0.1.0",
+  "questions": [
+    {
+      "handling": "Retain official values; boundary cases remain policy-review cases until method confirmed.",
+      "id": "Q01",
+      "issue": "Exact Maryland cent-level rounding and table/FPL differences."
+    },
+    {
+      "handling": "Store both; do not invent averaging formula.",
+      "id": "Q02",
+      "issue": "Current monthly versus projected-year budgeting and state-plan election."
+    },
+    {
+      "handling": "Flag affected age 19–20 household cases.",
+      "id": "Q03",
+      "issue": "Maryland full-time-student age election in household nonfiler rules."
+    },
+    {
+      "handling": "Use explicit notice facts; no invented 10% tolerance or generic 30/90-day proof deadline.",
+      "id": "Q04",
+      "issue": "Maryland reasonable-compatibility tolerance, ordinary verification due dates, extensions."
+    },
+    {
+      "handling": "Null with explicit provenance; do not claim newly effective 2026-11-15.",
+      "id": "Q05",
+      "issue": "Original effective dates of undated COMAR/current consumer guidance."
+    },
+    {
+      "handling": "Noncitizen/19–20/pregnancy/parent-pathway ambiguities require policy review; no status inferred from missing proof.",
+      "id": "Q06",
+      "issue": "Full waiting-period exception mapping and alternative coverage pathways."
+    },
+    {
+      "handling": "Future quarantined rules, re-research before any 2027 records.",
+      "id": "Q07",
+      "issue": "Maryland 2027 transition election, community-engagement mitigation approval and litigation implementation."
+    },
+    {
+      "handling": "Preserve actual due dates and extension basis; no unsourced adjustment.",
+      "id": "Q08",
+      "issue": "Calendar-day counting, weekends, holidays and individualized notices."
+    },
+    {
+      "handling": "Deferred entirely to Stage 1B; no statutory priority inferred.",
+      "id": "Q09",
+      "issue": "Priorities/social circumstance weights."
+    },
+    {
+      "handling": "Schema supports expansion; dedicated verification required before generating these coverage groups.",
+      "id": "Q10",
+      "issue": "Children, pregnancy/postpartum, parent/caretaker and transitional coverage thresholds. Complete SSN exemption/issuance and incarceration pathways are not verified for automated application."
+    }
+  ],
+  "work_enforcement": "unresolved_case_level_implementation"
+}

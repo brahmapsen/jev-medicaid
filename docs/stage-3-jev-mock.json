@@ -1,0 +1,42 @@
+{
+  "mode": "deterministic_mock",
+  "providerCalls": "No provider calls; explicitly labeled deterministic fixtures.",
+  "independentJev": [
+    {
+      "task": "document_type",
+      "status": "deterministic_mock",
+      "label": "Proof of income",
+      "confidence": null,
+      "probabilities": null,
+      "modelId": "deterministic-demo-classifier-v1",
+      "evaluatedAt": "2026-11-04T19:51:04.742612Z",
+      "humanReviewRequired": true,
+      "reason": "Explicit deterministic demo heuristic; no AI provider was called and no confidence is claimed.",
+      "documentId": null
+    },
+    {
+      "task": "follow_up",
+      "status": "deterministic_mock",
+      "label": "Request missing documents",
+      "confidence": null,
+      "probabilities": null,
+      "modelId": "deterministic-demo-classifier-v1",
+      "evaluatedAt": "2026-11-04T19:51:04.742636Z",
+      "humanReviewRequired": true,
+      "reason": "Explicit deterministic demo heuristic; no AI provider was called and no confidence is claimed.",
+      "documentId": null
+    },
+    {
+      "task": "evidence_sufficiency",
+      "status": "deterministic_mock",
+      "label": "Unrelated",
+      "confidence": null,
+      "probabilities": null,
+      "modelId": "deterministic-demo-classifier-v1",
+      "evaluatedAt": "2026-11-04T19:51:04.742652Z",
+      "humanReviewRequired": true,
+      "reason": "Explicit deterministic demo heuristic; no AI provider was called and no confidence is claimed.",
+      "documentId": null
+    }
+  ]
+}

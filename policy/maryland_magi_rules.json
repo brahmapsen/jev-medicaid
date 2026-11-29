@@ -1,0 +1,1531 @@
+{
+  "catalog_version": "0.1.0",
+  "stage": "1A",
+  "jurisdiction": "MD",
+  "researched_on": "2026-11-15",
+  "review_status": "pending_user_review",
+  "purpose": "Policy research for synthetic caseworker-prioritization benchmark; no eligibility engine or priority rubric.",
+  "proposed_initial_policy_window": {
+    "start": "2026-10-01",
+    "end": "2026-11-15",
+    "status": "proposal_pending_review",
+    "reason": "Proposed observation date 2026-11-15, pending review; current 2026 table and October immigration change. No assertions beyond research cutoff without refresh."
+  },
+  "effective_date_policy": "Null means original effective date unverified, not no date restrictions; source observation is separate.",
+  "sources": {
+    "MD_GROUPS": {
+      "title": "COMAR 10.09.24.03",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/10.09.24.03",
+      "section": "A(1), A(3), A(4)",
+      "authority": "regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MD_HOUSEHOLD": {
+      "title": "COMAR 10.09.24.06-1",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/10.09.24.06-1",
+      "section": "B",
+      "authority": "regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MD_INCOME": {
+      "title": "COMAR 10.09.24.07",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/10.09.24.07",
+      "section": "B(5), C, F(1), F(3)",
+      "authority": "regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MD_APPLICATION": {
+      "title": "COMAR 10.09.24.04",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/10.09.24.04",
+      "section": "D, F, H, I",
+      "authority": "regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MD_LIMITS": {
+      "title": "MDH Income and Asset Limits by Coverage Group and Program",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/incomelimits.aspx",
+      "section": "Monthly Income Limit: Adults",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2026-02-01",
+      "effective_date_note": "Explicit effective date of monthly table; end date not published."
+    },
+    "MHC_LIMITS": {
+      "title": "MHC How to Enroll in Medicaid",
+      "url": "https://www.marylandhealthconnection.gov/how-to-enroll/medicaid/",
+      "section": "Adult monthly income table",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2026-02-01",
+      "effective_date_note": "Table explicitly effective February 1, 2026; describes amounts as approximate."
+    },
+    "FPL_2026": {
+      "title": "HHS Annual Update of Poverty Guidelines, 91 FR 1797\u20131798",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/pdf/2026-00755.pdf",
+      "section": "p.1797 effective date; p.1798 contiguous states table",
+      "authority": "federal_notice",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2026-01-13",
+      "effective_date_note": "Program may specify a different effective date; Maryland table uses February 1."
+    },
+    "MD_RENEW": {
+      "title": "MDH Renew Your Medicaid Coverage and Report Changes",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Pages/renew.aspx",
+      "section": "Renewing Your Coverage; Report Changes",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MAGI": {
+      "title": "42 CFR 435.603",
+      "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-435/subpart-G/section-435.603",
+      "section": "(b), (d), (e), (f), (g), (h)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2014-01-01",
+      "effective_date_note": "MAGI implementation date in (a)(2) and disregard in (d)(4); not an assertion all subsequent amendments began then."
+    },
+    "RENEW": {
+      "title": "42 CFR 435.916",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.916",
+      "section": "(a)(1)\u2013(3), (d)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Current text and SMD 26-001 inspected; CMS directs use of pre-2024 renewal provisions because of statutory moratorium. Do not infer universal 2024 rule implementation."
+    },
+    "TIMELY": {
+      "title": "42 CFR 435.912",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.912",
+      "section": "(c)(3), (e)\u2013(g)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "VERIFY": {
+      "title": "42 CFR 435.952",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.952",
+      "section": "(b), (c)(1)\u2013(3), (d)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "NONFIN_VERIFY": {
+      "title": "42 CFR 435.956",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.956",
+      "section": "(a), (b), (c)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "RESIDENCE": {
+      "title": "42 CFR 435.403",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.403",
+      "section": "(h), (i), (j)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "NOTICE": {
+      "title": "42 CFR 431.211",
+      "url": "https://www.ecfr.gov/current/title-42/section-431.211",
+      "section": "Advance notice, exceptions referenced in 431.213\u2013214",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MHC_DOCUMENTS": {
+      "title": "MHC Submit Documents",
+      "url": "https://www.marylandhealthconnection.gov/after-you-enroll/submit-documents/",
+      "section": "Verification topics; affidavits; upload instructions",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MHC_CHECKLIST": {
+      "title": "MHC Verifying Information: Documents to Use",
+      "url": "https://www.marylandhealthconnection.gov/wp-content/uploads/2019/04/MHC_Factsheet_VerificationChecklist.pdf",
+      "section": "pp.1\u20132, MHC049_082025",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "PDF footer revised August 2025 despite 2019 URL; still linked by current MHC page. Document examples only, not post-October-2026 immigration eligibility authority."
+    },
+    "MHC_INCOME": {
+      "title": "MHC Calculate Income",
+      "url": "https://www.marylandhealthconnection.gov/health-coverage/calculateincome/",
+      "section": "Include these sources; Do not include; net self-employment",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "MD_IMMIGRATION": {
+      "title": "MDH Noncitizen Changes FAQ",
+      "url": "https://health.maryland.gov/mmcp/eligibility/Documents/Changes-Noncitizen-FAQ_Stakeholder.pdf",
+      "section": "Who remains eligible; Who will NOT be impacted",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2026-10-01",
+      "effective_date_note": "Explicit date in document title."
+    },
+    "MHC_IMMIGRATION": {
+      "title": "MHC Can I apply for Medicaid?",
+      "url": "https://www.marylandhealthconnection.gov/faq/can-i-apply-for-medicaid/",
+      "section": "Eligibility effective October 1, 2026",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2026-10-01",
+      "effective_date_note": "Original effective date not established in this review; current text inspected. Access date is not an effective date."
+    },
+    "RENEW_2027": {
+      "title": "CMS SMD 26-001: Section 71107 implementation",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/smd26001.pdf",
+      "section": "pp.3\u20136, footnote 4; transitioning to six-month renewals",
+      "authority": "federal_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2027-01-01",
+      "effective_date_note": "Applies to renewals scheduled on or after this date; transition options and group exceptions matter."
+    },
+    "COMMUNITY_2027": {
+      "title": "CMS Community Engagement",
+      "url": "https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement",
+      "section": "Section 71119 implementation",
+      "authority": "federal_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": "2027-01-01",
+      "effective_date_note": "Future federal start; not proof of Maryland early implementation."
+    },
+    "HOLD_HARMLESS": {
+      "title": "CMS SMD 26-006",
+      "url": "https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf",
+      "section": "pp.2\u20133 optional hold harmless period",
+      "authority": "federal_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Issued November 13, 2026; state election and CMS approval required; optional period through June 30, 2027. Maryland election not verified."
+    },
+    "MHC_CHANGES": {
+      "title": "MHC Changes Coming to Health Care in Maryland",
+      "url": "https://www.marylandhealthconnection.gov/whats-new/",
+      "section": "Medicaid changes in 2027",
+      "authority": "agency_guidance",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Page uses broad all-Marylanders wording for six-month renewals; narrower CMS group-specific guidance controls this catalog. Also retains stale forward-looking October wording."
+    },
+    "APPLICATION_FEDERAL": {
+      "title": "42 CFR 435.907",
+      "url": "https://www.ecfr.gov/current/title-42/section-435.907",
+      "section": "(a), (d), (e), (f), (g)",
+      "authority": "federal_regulation",
+      "accessed_on": "2026-11-15",
+      "effective_date": null,
+      "effective_date_note": "Current text inspected; original effective dates of individual provisions not established."
+    }
+  },
+  "input_fields": {
+    "as_of_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Policy/observation date, separate from generation date."
+    },
+    "person.person_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Synthetic person identifier; never SSN."
+    },
+    "person.age_years": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Age on as_of_date."
+    },
+    "person.pregnant": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Null means unknown."
+    },
+    "person.expected_birth_count": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Future pregnancy extension; not adult-group input."
+    },
+    "person.postpartum_end_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Future extension, no policy interval assumed."
+    },
+    "person.medicare_part_a_or_b": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Entitled to or enrolled in Medicare A/B."
+    },
+    "person.other_coverage_group": {
+      "type": "string",
+      "nullable": true,
+      "description": "Known alternate Medicaid pathway or unknown."
+    },
+    "person.citizenship_status": {
+      "type": "string",
+      "nullable": true,
+      "description": "Synthetic category only; unknown preserved."
+    },
+    "person.immigration_category": {
+      "type": "string",
+      "nullable": true,
+      "description": "Detailed legal category, not document type or nationality."
+    },
+    "person.qualified_status_start_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Date relevant to waiting period; not necessarily arrival date."
+    },
+    "person.waiting_period_exception": {
+      "type": "string",
+      "nullable": true,
+      "description": "Exception basis or unknown; requires review."
+    },
+    "person.residency_state": {
+      "type": "string",
+      "nullable": true,
+      "description": "MD or other/unknown."
+    },
+    "person.residency_intent": {
+      "type": "string",
+      "nullable": true,
+      "description": "Intent/employment basis, temporary absence, or unknown."
+    },
+    "person.institutionalized": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Separate residency rules; outside initial uncomplicated scope."
+    },
+    "person.american_indian_alaska_native_basis": {
+      "type": "string",
+      "nullable": true,
+      "description": "Specific statutory basis, not race-based inference."
+    },
+    "person.community_engagement_exclusion": {
+      "type": "string",
+      "nullable": true,
+      "description": "Reserved future policy input; not activated."
+    },
+    "household.members": {
+      "type": "array",
+      "nullable": true,
+      "description": "Synthetic IDs, ages, tax roles, co-residence, relationships, filing obligations, dependent children coverage. Household determined per applicant."
+    },
+    "household.tax_filing_status": {
+      "type": "string",
+      "nullable": true,
+      "description": "Expected filing status for relevant tax year."
+    },
+    "household.tax_year": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Expected tax year; do not use obsolete return without checking changes."
+    },
+    "household.claimed_by_person_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Taxpayer claiming applicant, null if none/unknown; facts distinguish these."
+    },
+    "household.tax_dependent_ids": {
+      "type": "array",
+      "nullable": true,
+      "description": "Expected dependents of applicant."
+    },
+    "household.co_resident_spouse_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Spouse included even if separate tax returns."
+    },
+    "household.custody_facts": {
+      "type": "string",
+      "nullable": true,
+      "description": "Custody order/nights or unresolved conflicting claim."
+    },
+    "household.computed_size": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Derived applicant-specific size; null pending resolution."
+    },
+    "household.computation_basis": {
+      "type": "string",
+      "nullable": true,
+      "description": "Rule IDs and unresolved state elections."
+    },
+    "income.components": {
+      "type": "array",
+      "nullable": true,
+      "description": "Owner ID, type, amount_cents, frequency, period_start/end, gross/net, countability and evidence."
+    },
+    "income.monthly_magi_cents": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Derived cents; null for unresolved income, not zero."
+    },
+    "income.projected_annual_magi_cents": {
+      "type": "integer",
+      "nullable": true,
+      "description": "Separate budget measure, never silently divide by 12."
+    },
+    "income.budget_basis": {
+      "type": "string",
+      "nullable": true,
+      "description": "Current_monthly/projected/undetermined with source."
+    },
+    "income.predictable_change": {
+      "type": "string",
+      "nullable": true,
+      "description": "Date, amount, evidence, predictable versus speculative change."
+    },
+    "income.disregard_applied": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Prevents duplicate five-point disregard."
+    },
+    "income.threshold_table_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Versioned table reference; not hardcoded runtime rule."
+    },
+    "workflow.kind": {
+      "type": "string",
+      "nullable": true,
+      "description": "Application or renewal."
+    },
+    "workflow.application_received_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Signed application receipt, not account creation."
+    },
+    "workflow.application_signed": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Signature/authorized representative facts."
+    },
+    "workflow.receiving_agency": {
+      "type": "string",
+      "nullable": true,
+      "description": "Local_health_department/department_or_designee/unknown."
+    },
+    "workflow.decision_notice_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Determination notification, not worker assignment."
+    },
+    "workflow.delay_reason": {
+      "type": "string",
+      "nullable": true,
+      "description": "Documented extension basis; no blanket clock reset."
+    },
+    "workflow.coverage_group": {
+      "type": "string",
+      "nullable": true,
+      "description": "Adult expansion versus parent/caretaker, child, pregnant, unresolved."
+    },
+    "workflow.eligibility_period_end": {
+      "type": "date",
+      "nullable": true,
+      "description": "Recorded period end; not automatically coverage termination."
+    },
+    "workflow.renewal_form_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Date renewal form issued."
+    },
+    "workflow.renewal_due_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Actual deadline from synthetic notice."
+    },
+    "workflow.renewal_scheduled_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Reserved for future transition selection."
+    },
+    "workflow.ex_parte_status": {
+      "type": "string",
+      "nullable": true,
+      "description": "Succeeded/failed/not_attempted/unknown, with evidence."
+    },
+    "workflow.renewal_returned_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Actual return date; null if pending."
+    },
+    "workflow.termination_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Only if notice records termination; not inferred from due date."
+    },
+    "workflow.termination_reason": {
+      "type": "string",
+      "nullable": true,
+      "description": "Procedural nonreturn versus substantive reason."
+    },
+    "workflow.reconsideration_received_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Return after procedural termination."
+    },
+    "workflow.adverse_notice_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Notice issue date."
+    },
+    "workflow.proposed_action_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Action date and exception basis stored separately."
+    },
+    "workflow.notice_exception_basis": {
+      "type": "string",
+      "nullable": true,
+      "description": "431.213/214 applicability requires review."
+    },
+    "verification.items": {
+      "type": "array",
+      "nullable": true,
+      "description": "Topic, electronic source/result/date, attested value, discrepancy, requested proof, notice issue/received/due dates, submitted date, status, assistance/extension."
+    },
+    "verification.reasonable_opportunity_notice_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Citizenship/immigration opportunity notice."
+    },
+    "verification.reasonable_opportunity_received_date": {
+      "type": "date",
+      "nullable": true,
+      "description": "Actual or regulatory presumed receipt; basis retained."
+    },
+    "verification.reasonable_opportunity_extension": {
+      "type": "string",
+      "nullable": true,
+      "description": "Approved basis and revised date, not assumed."
+    },
+    "changes.events": {
+      "type": "array",
+      "nullable": true,
+      "description": "Type, occurred_on, reported_on, prior/current values and evidence."
+    },
+    "circumstances.housing_instability": {
+      "type": "boolean",
+      "nullable": true,
+      "description": "Operational fact; not a standalone disqualifier."
+    },
+    "circumstances.documentation_unavailable_reason": {
+      "type": "string",
+      "nullable": true,
+      "description": "Homelessness, domestic violence, disaster or other documented reason."
+    },
+    "circumstances.contact_barriers": {
+      "type": "array",
+      "nullable": true,
+      "description": "Mail, phone, language, disability access; no priority implied yet."
+    },
+    "circumstances.medication_access": {
+      "type": "string",
+      "nullable": true,
+      "description": "Synthetic reported access problem and dates; priority rubric pending."
+    },
+    "circumstances.care_access": {
+      "type": "string",
+      "nullable": true,
+      "description": "Reported upcoming care/access issue; no clinical inference."
+    }
+  },
+  "threshold_tables": [
+    {
+      "table_id": "MD_ADULT_MONTHLY_2026_02_01",
+      "effective_date": "2026-02-01",
+      "valid_through": null,
+      "source_ids": [
+        "MD_LIMITS",
+        "MHC_LIMITS"
+      ],
+      "currency": "USD",
+      "period": "monthly",
+      "coverage_group": "magi_adult_expansion",
+      "includes_five_point_disregard": true,
+      "amounts_usd": {
+        "1": 1835,
+        "2": 2490,
+        "3": 3142,
+        "4": 3795,
+        "5": 4449,
+        "6": 5102,
+        "7": 5755,
+        "8": 6409
+      },
+      "status": "published_values_verified_boundary_rounding_unresolved",
+      "extrapolate": false
+    },
+    {
+      "table_id": "HHS_FPL_2026_CONTIGUOUS_ANNUAL",
+      "effective_date": "2026-01-13",
+      "source_ids": [
+        "FPL_2026"
+      ],
+      "currency": "USD",
+      "period": "annual",
+      "amounts_usd": {
+        "1": 15960,
+        "2": 21640,
+        "3": 27320,
+        "4": 33000,
+        "5": 38680,
+        "6": 44360,
+        "7": 50040,
+        "8": 55720
+      },
+      "additional_person_usd": 5680,
+      "status": "verified_reference_not_medicaid_dollar_limit"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "MD-A01",
+      "version": "1.0.0",
+      "title": "Adult coverage group",
+      "rule_type": "eligibility",
+      "summary": "Age 19\u201364; no Medicare A/B. Check pregnancy and alternate pathways before selecting adult expansion. Dependent children must have required coverage.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_GROUPS",
+          "section": "A(1), A(3), A(4)"
+        },
+        {
+          "source_id": "RENEW_2027",
+          "section": "pp.3\u20136, footnote 4; transitioning to six-month renewals"
+        }
+      ],
+      "required_input_fields": [
+        "person.age_years",
+        "person.pregnant",
+        "person.medicare_part_a_or_b",
+        "person.other_coverage_group",
+        "household.members",
+        "workflow.coverage_group"
+      ],
+      "limitations": [
+        "Parent/caretaker eligibility is a separate group; 19\u201320-year-olds may have child pathways. Nonpregnancy supported by CMS adult-group description."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-A02",
+      "version": "1.0.0",
+      "title": "Published 2026 adult income table",
+      "rule_type": "eligibility",
+      "summary": "Use the versioned Maryland adult table as published; exact rounding and eligibility at cent-level boundaries remain unresolved.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_with_limitations",
+      "review_status": "pending_user_review",
+      "effective_date": "2026-02-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_LIMITS",
+          "section": "Monthly Income Limit: Adults"
+        },
+        {
+          "source_id": "MHC_LIMITS",
+          "section": "Adult monthly income table"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "household.computed_size",
+        "income.monthly_magi_cents",
+        "income.threshold_table_id"
+      ],
+      "limitations": [
+        "Amounts approximate on MHC; no formula substitution, extrapolation above eight, or automatic denial."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-A03",
+      "version": "1.0.0",
+      "title": "Five-point disregard",
+      "rule_type": "eligibility",
+      "summary": "Five FPL percentage points apply only under the highest applicable MAGI standard; never add again to an inclusive table.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": "2014-01-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MAGI",
+          "section": "435.603(d)(4); COMAR .03A(3)"
+        },
+        {
+          "source_id": "MD_GROUPS",
+          "section": "435.603(d)(4); COMAR .03A(3)"
+        }
+      ],
+      "required_input_fields": [
+        "household.computed_size",
+        "workflow.coverage_group",
+        "income.disregard_applied"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-A04",
+      "version": "1.0.0",
+      "title": "No resource test",
+      "rule_type": "eligibility",
+      "summary": "MAGI has no asset/resource test.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": "2014-01-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MAGI",
+          "section": "(g)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.coverage_group"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-H01",
+      "version": "1.0.0",
+      "title": "Applicant-specific household",
+      "rule_type": "eligibility",
+      "summary": "Expected tax unit; co-resident spouse included despite separate returns. Nonfiler family composition is not everyone at an address.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_HOUSEHOLD",
+          "section": "B"
+        }
+      ],
+      "required_input_fields": [
+        "household.members",
+        "household.tax_year",
+        "household.tax_filing_status",
+        "household.claimed_by_person_id",
+        "household.tax_dependent_ids",
+        "household.co_resident_spouse_id"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-H02",
+      "version": "1.0.0",
+      "title": "Dependent exceptions",
+      "rule_type": "eligibility",
+      "summary": "Non-spouse/non-child dependents and specified parental/custody exceptions use nonfiler rules. Maryland student-age election remains unverified.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_with_limitations",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MAGI",
+          "section": "(f)(2)\u2013(5)"
+        }
+      ],
+      "required_input_fields": [
+        "household.members",
+        "household.claimed_by_person_id",
+        "household.custody_facts",
+        "household.computation_basis"
+      ],
+      "limitations": [
+        "Do not assume a state election for full-time students aged 19\u201320."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-I01",
+      "version": "1.0.0",
+      "title": "Countable household income",
+      "rule_type": "eligibility",
+      "summary": "Sum countable members\u2019 MAGI; certain children/dependents without a tax-filing obligation are excluded.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MAGI",
+          "section": "(d)(1)\u2013(2)"
+        }
+      ],
+      "required_input_fields": [
+        "household.members",
+        "income.components",
+        "income.monthly_magi_cents"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-I02",
+      "version": "1.0.0",
+      "title": "Income exclusions",
+      "rule_type": "eligibility",
+      "summary": "Lump sums count in receipt month; education-use scholarships excluded. Special lottery and tribal-income rules require separate review.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_INCOME",
+          "section": "COMAR .07B(5); 435.603(e), (k)"
+        },
+        {
+          "source_id": "MAGI",
+          "section": "COMAR .07B(5); 435.603(e), (k)"
+        }
+      ],
+      "required_input_fields": [
+        "income.components"
+      ],
+      "limitations": [
+        "Do not model all lottery payments as ordinary lump sums."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-I03",
+      "version": "1.0.0",
+      "title": "Income components",
+      "rule_type": "methodology",
+      "summary": "Wages, net self-employment and unemployment generally count. Child support, gifts and SSI are excluded.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MHC_INCOME",
+          "section": "Include these sources; Do not include; net self-employment"
+        }
+      ],
+      "required_input_fields": [
+        "income.components"
+      ],
+      "limitations": [
+        "Do not implement every tax deduction from this consumer guide; its annual marketplace calculation is not a Medicaid budget election."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-I04",
+      "version": "1.0.0",
+      "title": "Budget-period conflict",
+      "rule_type": "eligibility",
+      "summary": "Federal applicants use current monthly income; Maryland .07F(1) describes a projected twelve-month period. State-plan reconciliation remains unresolved.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "unresolved",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MAGI",
+          "section": "435.603(h); COMAR .07F(1)"
+        },
+        {
+          "source_id": "MD_INCOME",
+          "section": "435.603(h); COMAR .07F(1)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.kind",
+        "income.monthly_magi_cents",
+        "income.projected_annual_magi_cents",
+        "income.budget_basis",
+        "income.predictable_change"
+      ],
+      "limitations": [
+        "No automatic annual averaging. Keep both figures; variable-income outcomes require policy review."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-N01",
+      "version": "1.0.0",
+      "title": "Residency without fixed address",
+      "rule_type": "nonfinancial",
+      "summary": "A fixed address is unnecessary for qualifying residency; temporary absence and age-specific residency provisions matter.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RESIDENCE",
+          "section": "(h), (i), (j)"
+        }
+      ],
+      "required_input_fields": [
+        "person.age_years",
+        "person.residency_state",
+        "person.residency_intent",
+        "person.institutionalized",
+        "circumstances.housing_instability"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-N02",
+      "version": "1.0.0",
+      "title": "October 2026 immigration changes",
+      "rule_type": "nonfinancial",
+      "summary": "Current adult categories include citizens, qualifying LPRs, Cuban/Haitian entrants and COFA migrants; child/pregnancy exceptions require group-specific review.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_with_limitations",
+      "review_status": "pending_user_review",
+      "effective_date": "2026-10-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_IMMIGRATION",
+          "section": "Who remains eligible; Who will NOT be impacted"
+        },
+        {
+          "source_id": "MHC_IMMIGRATION",
+          "section": "Eligibility effective October 1, 2026"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "person.age_years",
+        "person.pregnant",
+        "person.citizenship_status",
+        "person.immigration_category",
+        "person.qualified_status_start_date",
+        "person.waiting_period_exception"
+      ],
+      "limitations": [
+        "Not an exhaustive waiting-period exemption algorithm. Do not infer eligibility from EAD/passport or missing proof. Lawfully present under-21 exception matters. Emergency Medicaid separate."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-P01",
+      "version": "1.0.0",
+      "title": "Application channels and receipt",
+      "rule_type": "application",
+      "summary": "Signed application receipt establishes filing date; accessible electronic, telephonic and written channels. MAGI application cannot require an in-person interview.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_APPLICATION",
+          "section": "D; F(1), (5), (7)"
+        },
+        {
+          "source_id": "APPLICATION_FEDERAL",
+          "section": "(a), (d), (f), (g)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.application_signed",
+        "workflow.application_received_date",
+        "workflow.receiving_agency"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-P02",
+      "version": "1.0.0",
+      "title": "Maryland application promptness",
+      "rule_type": "deadline",
+      "summary": "10 days for local health department; 30 for Department/designee otherwise. Record permitted extensions; not a waiting period.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_APPLICATION",
+          "section": "I(1)\u2013(6)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.application_received_date",
+        "workflow.receiving_agency",
+        "workflow.decision_notice_date",
+        "workflow.delay_reason"
+      ],
+      "limitations": [
+        "Clock arithmetic/holiday conventions not verified; agency route must be known."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-P03",
+      "version": "1.0.0",
+      "title": "Federal application maximum",
+      "rule_type": "deadline",
+      "summary": "Non-disability determination maximum 45 days, subject to documented unusual circumstances; delay alone is not a denial reason.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "TIMELY",
+          "section": "(c)(3), (e)\u2013(g)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.application_received_date",
+        "workflow.decision_notice_date",
+        "workflow.delay_reason"
+      ],
+      "limitations": [
+        "Federal maximum does not replace Maryland shorter standards."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-R01",
+      "version": "1.0.0",
+      "title": "2026 renewal and ex parte",
+      "rule_type": "renewal",
+      "summary": "2026 MAGI baseline: annual renewal; use reliable agency data first. No return needed after successful ex parte renewal.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RENEW",
+          "section": "(a)(1)\u2013(3), (d)"
+        },
+        {
+          "source_id": "MD_RENEW",
+          "section": "Renewing Your Coverage; Report Changes"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "workflow.coverage_group",
+        "workflow.ex_parte_status",
+        "workflow.eligibility_period_end"
+      ],
+      "limitations": [
+        "Changes in circumstances can trigger separate redetermination; 2027 rules recorded separately."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-R02",
+      "version": "1.0.0",
+      "title": "Renewal response windows",
+      "rule_type": "deadline",
+      "summary": "Federal minimum 30 days from form date; Maryland public guidance offers 60 days. Preserve actual notice deadline.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RENEW",
+          "section": "(a)(1)\u2013(3), (d)"
+        },
+        {
+          "source_id": "MD_RENEW",
+          "section": "Renewing Your Coverage; Report Changes"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.renewal_form_date",
+        "workflow.renewal_due_date",
+        "workflow.renewal_returned_date"
+      ],
+      "limitations": [
+        "Do not convert every verification request into a 60-day window or infer termination on day after due date."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-R03",
+      "version": "1.0.0",
+      "title": "Procedural termination reconsideration",
+      "rule_type": "renewal",
+      "summary": "Returned renewal within 90 days after procedural termination triggers reconsideration without new application; longer state election not verified.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RENEW",
+          "section": "(a)(3)(iii)"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.termination_date",
+        "workflow.termination_reason",
+        "workflow.reconsideration_received_date"
+      ],
+      "limitations": [
+        "Not automatic eligibility or guaranteed retroactive coverage; distinct from citizenship opportunity period."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-R04",
+      "version": "1.0.0",
+      "title": "Change reporting",
+      "rule_type": "deadline",
+      "summary": "Report income or household changes within 10 days; include address, dependent, tax and immigration changes.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MD_RENEW",
+          "section": "Report Changes"
+        }
+      ],
+      "required_input_fields": [
+        "changes.events"
+      ],
+      "limitations": [
+        "Late reporting alone is not an automatic benchmark ineligibility decision."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-V01",
+      "version": "1.0.0",
+      "title": "Electronic verification first",
+      "rule_type": "verification",
+      "summary": "Reasonably compatible electronic/attested information suffices; seek explanation or permissible proof when unavailable/incompatible. Allow reasonable response time.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "VERIFY",
+          "section": "(b), (c)(1)\u2013(2), (d)"
+        }
+      ],
+      "required_input_fields": [
+        "verification.items",
+        "income.monthly_magi_cents"
+      ],
+      "limitations": [
+        "Maryland numeric tolerance and ordinary proof-response interval unverified. Missing uploaded pay stub is not inherently missing verification."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-V02",
+      "version": "1.0.0",
+      "title": "Unavailable documentation exception",
+      "rule_type": "verification",
+      "summary": "Case-specific self-attestation exception for unavailable documents, including homelessness, violence or disaster; excludes statutorily mandated citizenship/immigration proof.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "VERIFY",
+          "section": "(c)(3)"
+        }
+      ],
+      "required_input_fields": [
+        "verification.items",
+        "circumstances.documentation_unavailable_reason"
+      ],
+      "limitations": [],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-V03",
+      "version": "1.0.0",
+      "title": "Acceptable evidence alternatives",
+      "rule_type": "verification",
+      "summary": "Proof examples: current pay stubs, business records, employer letter, income affidavit; residency affidavit, lease or utility bill. Not universal requirements.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "MHC_DOCUMENTS",
+          "section": "Verification topics; affidavits; upload instructions"
+        },
+        {
+          "source_id": "MHC_CHECKLIST",
+          "section": "pp.1\u20132, MHC049_082025"
+        }
+      ],
+      "required_input_fields": [
+        "verification.items"
+      ],
+      "limitations": [
+        "Checklist is document guidance, not proof that a listed immigration status remains eligible in 2026. Identity/SSN must have their own request/result, never real identifiers."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-V04",
+      "version": "1.0.0",
+      "title": "Citizenship/immigration opportunity",
+      "rule_type": "verification",
+      "summary": "Otherwise-eligible declarations may receive a 90-day verification opportunity from notice receipt; five-day presumed receipt and extensions have conditions.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "NONFIN_VERIFY",
+          "section": "(a), (b)(1)\u2013(3)"
+        }
+      ],
+      "required_input_fields": [
+        "verification.items",
+        "verification.reasonable_opportunity_notice_date",
+        "verification.reasonable_opportunity_received_date",
+        "verification.reasonable_opportunity_extension"
+      ],
+      "limitations": [
+        "Provide benefits if otherwise eligible during applicable opportunity. Not a universal income-document deadline or waiver of substantive status requirements."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-D01",
+      "version": "1.0.0",
+      "title": "Advance adverse-action notice",
+      "rule_type": "deadline",
+      "summary": "Generally at least 10 days\u2019 advance notice; exceptions in 431.213\u2013214 require review.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "verified_text",
+      "review_status": "pending_user_review",
+      "effective_date": null,
+      "effective_date_note": "Original effective date unverified; text observed 2026-11-15. Do not substitute observation date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "NOTICE",
+          "section": "Advance notice, exceptions referenced in 431.213\u2013214"
+        }
+      ],
+      "required_input_fields": [
+        "workflow.adverse_notice_date",
+        "workflow.proposed_action_date",
+        "workflow.notice_exception_basis"
+      ],
+      "limitations": [
+        "Not the appeal filing deadline. No automatic termination or appeal-period calculation."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-F01",
+      "version": "1.0.0",
+      "title": "Future six-month renewals",
+      "rule_type": "future",
+      "summary": "2027 six-month renewals target adult expansion, with specified tribal exemptions; other MAGI groups remain annual. Transition choice requires verification.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "future_not_in_initial_scope",
+      "review_status": "pending_user_review",
+      "effective_date": "2027-01-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RENEW_2027",
+          "section": "pp.3\u20136, footnote 4; transitioning to six-month renewals"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "workflow.coverage_group",
+        "workflow.renewal_scheduled_date",
+        "person.american_indian_alaska_native_basis"
+      ],
+      "limitations": [
+        "Maryland transition option not verified. Do not apply broad MHC all-Marylanders wording."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-F02",
+      "version": "1.0.0",
+      "title": "Future community engagement",
+      "rule_type": "future",
+      "summary": "Federal 2027 start; November 13 CMS letter permits optional approved hold harmless through June 30, 2027. Maryland election unverified.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "future_not_in_initial_scope",
+      "review_status": "pending_user_review",
+      "effective_date": "2027-01-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "COMMUNITY_2027",
+          "section": "Section 71119 implementation"
+        },
+        {
+          "source_id": "HOLD_HARMLESS",
+          "section": "pp.2\u20133 optional hold harmless period"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "workflow.coverage_group",
+        "person.community_engagement_exclusion"
+      ],
+      "limitations": [
+        "Do not infer current work requirements or encode future exemptions/enforcement from stale text. Latest court-related caveat in CMS letter also requires future review."
+      ],
+      "executable": false
+    },
+    {
+      "rule_id": "MD-F03",
+      "version": "1.0.0",
+      "title": "Future retroactive coverage reduction",
+      "rule_type": "future",
+      "summary": "CMS describes adult-expansion retroactive maximum falling to one month for applications made on/after January 1, 2027.",
+      "coverage_groups": [
+        "magi_adult_expansion"
+      ],
+      "jurisdiction": "MD",
+      "verification_status": "future_not_in_initial_scope",
+      "review_status": "pending_user_review",
+      "effective_date": "2027-01-01",
+      "effective_date_note": "Explicit source effective date.",
+      "valid_through": null,
+      "source_refs": [
+        {
+          "source_id": "RENEW_2027",
+          "section": "footnote 16"
+        }
+      ],
+      "required_input_fields": [
+        "as_of_date",
+        "workflow.coverage_group",
+        "workflow.application_received_date"
+      ],
+      "limitations": [
+        "Excluded from initial dataset; not the two-month rule applicable to other populations."
+      ],
+      "executable": false
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q01",
+      "issue": "Exact Maryland cent-level rounding and table/FPL differences.",
+      "handling": "Retain official values; boundary cases remain policy-review cases until method confirmed."
+    },
+    {
+      "id": "Q02",
+      "issue": "Current monthly versus projected-year budgeting and state-plan election.",
+      "handling": "Store both; do not invent averaging formula."
+    },
+    {
+      "id": "Q03",
+      "issue": "Maryland full-time-student age election in household nonfiler rules.",
+      "handling": "Flag affected age 19\u201320 household cases."
+    },
+    {
+      "id": "Q04",
+      "issue": "Maryland reasonable-compatibility tolerance, ordinary verification due dates, extensions.",
+      "handling": "Use explicit notice facts; no invented 10% tolerance or generic 30/90-day proof deadline."
+    },
+    {
+      "id": "Q05",
+      "issue": "Original effective dates of undated COMAR/current consumer guidance.",
+      "handling": "Null with explicit provenance; do not claim newly effective 2026-11-15."
+    },
+    {
+      "id": "Q06",
+      "issue": "Full waiting-period exception mapping and alternative coverage pathways.",
+      "handling": "Noncitizen/19\u201320/pregnancy/parent-pathway ambiguities require policy review; no status inferred from missing proof."
+    },
+    {
+      "id": "Q07",
+      "issue": "Maryland 2027 transition election, community-engagement mitigation approval and litigation implementation.",
+      "handling": "Future quarantined rules, re-research before any 2027 records."
+    },
+    {
+      "id": "Q08",
+      "issue": "Calendar-day counting, weekends, holidays and individualized notices.",
+      "handling": "Preserve actual due dates and extension basis; no unsourced adjustment."
+    },
+    {
+      "id": "Q09",
+      "issue": "Priorities/social circumstance weights.",
+      "handling": "Deferred entirely to Stage 1B; no statutory priority inferred."
+    },
+    {
+      "id": "Q10",
+      "issue": "Children, pregnancy/postpartum, parent/caretaker and transitional coverage thresholds. Complete SSN exemption/issuance and incarceration pathways are not verified for automated application.",
+      "handling": "Schema supports expansion; dedicated verification required before generating these coverage groups."
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "both_final_miss_p1": 0,
+  "both_raw_miss_p1": 0,
+  "cases": 200,
+  "deadline_extraction": {
+    "matches_structured": 200
+  },
+  "disagreement_cases": 92,
+  "execution_seconds": 125.66798351499892,
+  "paired": {
+    "final_all": {
+      "both_correct": 108,
+      "both_wrong": 4,
+      "jev_only_correct": 63,
+      "llm_only_correct": 25,
+      "mcnemar_exact_two_sided_p": 6.27038277122379e-05,
+      "n": 200
+    },
+    "final_p1": {
+      "both_correct": 67,
+      "both_wrong": 0,
+      "jev_only_correct": 0,
+      "llm_only_correct": 0,
+      "mcnemar_exact_two_sided_p": 1.0,
+      "n": 67
+    },
+    "raw_all": {
+      "both_correct": 108,
+      "both_wrong": 4,
+      "jev_only_correct": 63,
+      "llm_only_correct": 25,
+      "mcnemar_exact_two_sided_p": 6.27038277122379e-05,
+      "n": 200
+    },
+    "raw_p1": {
+      "both_correct": 67,
+      "both_wrong": 0,
+      "jev_only_correct": 0,
+      "llm_only_correct": 0,
+      "mcnemar_exact_two_sided_p": 1.0,
+      "n": 67
+    }
+  },
+  "providers": {
+    "jev": {
+      "final": {
+        "abstention": {
+          "count": 54,
+          "rate": 0.27
+        },
+        "accepted_count": 109,
+        "accepted_coverage": 0.545,
+        "accuracy_on_accepted_predictions": 1.0,
+        "agreement_wilson_95": [
+          0.7995133246921847,
+          0.8971064935799559
+        ],
+        "api_error_count": 0,
+        "attempted": 200,
+        "confusion_matrix": {
+          "columns_predicted": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE",
+            "NO_PREDICTION"
+          ],
+          "counts": [
+            [
+              67,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              37,
+              25,
+              0
+            ],
+            [
+              0,
+              0,
+              67,
+              0
+            ]
+          ],
+          "rows_reference": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ]
+        },
+        "correct": 171,
+        "correct_overrides_vs_provisional": 0,
+        "cost": {
+          "api_billed_cost_usd": null,
+          "estimated_cost_per_1000_attempted_cases_usd": null,
+          "estimated_total_known_usage_usd": null,
+          "known_usage_count": 0,
+          "rates": null
+        },
+        "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+        "disagreements_by_scenario": {
+          "application_renewal_deadlines": {
+            "disagreements": 29,
+            "n": 200,
+            "no_prediction": 0,
+            "rate": 0.145
+          },
+          "childcare_caregiving": {
+            "disagreements": 6,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.12
+          },
+          "health_access": {
+            "disagreements": 10,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.2
+          },
+          "household_composition": {
+            "disagreements": 5,
+            "n": 63,
+            "no_prediction": 0,
+            "rate": 0.07936507936507936
+          },
+          "housing_instability": {
+            "disagreements": 4,
+            "n": 37,
+            "no_prediction": 0,
+            "rate": 0.10810810810810811
+          },
+          "income_changes_verification": {
+            "disagreements": 11,
+            "n": 75,
+            "no_prediction": 0,
+            "rate": 0.14666666666666667
+          },
+          "work_exceptions_exemptions": {
+            "disagreements": 4,
+            "n": 24,
+            "no_prediction": 0,
+            "rate": 0.16666666666666666
+          },
+          "work_status_reporting": {
+            "disagreements": 18,
+            "n": 76,
+            "no_prediction": 0,
+            "rate": 0.23684210526315788
+          }
+        },
+        "high_confidence_accepted_coverage": 0.545,
+        "high_confidence_coverage": 0.73,
+        "human_review": {
+          "count": 91,
+          "rate": 0.455
+        },
+        "incorrect_accepted_p1_downgrades": 0,
+        "incorrect_overrides_vs_provisional": 0,
+        "latency": {
+          "includes_failed_attempts": true,
+          "median_ms": 246.01142050960334,
+          "observations": 200,
+          "p95_ms": 433.59178105383745
+        },
+        "macro_f1": 0.8440761300976183,
+        "missing_prediction_count": 0,
+        "overall_accuracy": 0.855,
+        "override_case_ids": [],
+        "overrides": 0,
+        "p1_correct": 67,
+        "p1_precision": 0.9436619718309859,
+        "p1_recall": 1.0,
+        "p1_recall_wilson_95": [
+          0.9457738606086981,
+          0.9999999999999998
+        ],
+        "p1_to_p2": 0,
+        "p1_to_p3": 0,
+        "per_class": {
+          "P1_URGENT": {
+            "f1": 0.9710144927536231,
+            "precision": 0.9436619718309859,
+            "recall": 1.0,
+            "support": 67
+          },
+          "P2_PRIORITY": {
+            "f1": 0.7184466019417475,
+            "precision": 1.0,
+            "recall": 0.5606060606060606,
+            "support": 66
+          },
+          "P3_ROUTINE": {
+            "f1": 0.8427672955974843,
+            "precision": 0.7282608695652174,
+            "recall": 1.0,
+            "support": 67
+          }
+        },
+        "reference_count": 200,
+        "urgent_case_analysis": {
+          "accepted_p1_as_p3_count": 0,
+          "p1_as_p2_count": 0,
+          "p1_as_p2_percentage_of_p1": 0.0,
+          "p1_as_p3_count": 0,
+          "p1_as_p3_percentage_of_p1": 0.0,
+          "p1_no_prediction_count": 0,
+          "p1_reference_count": 67
+        }
+      },
+      "operations": {
+        "api_failures": 0,
+        "attempted": 200,
+        "completed_classifications": 200,
+        "errors": {},
+        "estimated_cost_per_1000_usd": 0.38468850000000004,
+        "estimated_cost_usd": 0.07693770000000001,
+        "input_tokens": 1831850,
+        "known_cost_cases": 200,
+        "median_ms": 246.01142050960334,
+        "missing_ids": [],
+        "output_tokens": 46999,
+        "p95_ms": 433.59178105383745,
+        "retries": 0,
+        "review_reasons": {
+          "access_needs_confirmation": 15,
+          "accommodation_needed": 22,
+          "below_priority_confidence_threshold": 54,
+          "conflicting_evidence": 28,
+          "model_priority_criterion_conflict": 5,
+          "tied_priority_probabilities": 1
+        }
+      },
+      "raw": {
+        "abstention": {
+          "count": 54,
+          "rate": 0.27
+        },
+        "accepted_count": 0,
+        "accepted_coverage": 0.0,
+        "accuracy_on_accepted_predictions": null,
+        "agreement_wilson_95": [
+          0.7995133246921847,
+          0.8971064935799559
+        ],
+        "api_error_count": 0,
+        "attempted": 200,
+        "confusion_matrix": {
+          "columns_predicted": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE",
+            "NO_PREDICTION"
+          ],
+          "counts": [
+            [
+              67,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              37,
+              25,
+              0
+            ],
+            [
+              0,
+              0,
+              67,
+              0
+            ]
+          ],
+          "rows_reference": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ]
+        },
+        "correct": 171,
+        "cost": {
+          "api_billed_cost_usd": null,
+          "estimated_cost_per_1000_attempted_cases_usd": null,
+          "estimated_total_known_usage_usd": null,
+          "known_usage_count": 0,
+          "rates": null
+        },
+        "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+        "disagreements_by_scenario": {
+          "application_renewal_deadlines": {
+            "disagreements": 29,
+            "n": 200,
+            "no_prediction": 0,
+            "rate": 0.145
+          },
+          "childcare_caregiving": {
+            "disagreements": 6,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.12
+          },
+          "health_access": {
+            "disagreements": 10,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.2
+          },
+          "household_composition": {
+            "disagreements": 5,
+            "n": 63,
+            "no_prediction": 0,
+            "rate": 0.07936507936507936
+          },
+          "housing_instability": {
+            "disagreements": 4,
+            "n": 37,
+            "no_prediction": 0,
+            "rate": 0.10810810810810811
+          },
+          "income_changes_verification": {
+            "disagreements": 11,
+            "n": 75,
+            "no_prediction": 0,
+            "rate": 0.14666666666666667
+          },
+          "work_exceptions_exemptions": {
+            "disagreements": 4,
+            "n": 24,
+            "no_prediction": 0,
+            "rate": 0.16666666666666666
+          },
+          "work_status_reporting": {
+            "disagreements": 18,
+            "n": 76,
+            "no_prediction": 0,
+            "rate": 0.23684210526315788
+          }
+        },
+        "high_confidence_coverage": 0.73,
+        "human_review": {
+          "count": 91,
+          "rate": 0.455
+        },
+        "latency": {
+          "includes_failed_attempts": true,
+          "median_ms": 246.01142050960334,
+          "observations": 200,
+          "p95_ms": 433.59178105383745
+        },
+        "macro_f1": 0.8440761300976183,
+        "missing_prediction_count": 0,
+        "overall_accuracy": 0.855,
+        "p1_correct": 67,
+        "p1_precision": 0.9436619718309859,
+        "p1_recall": 1.0,
+        "p1_recall_wilson_95": [
+          0.9457738606086981,
+          0.9999999999999998
+        ],
+        "p1_to_p2": 0,
+        "p1_to_p3": 0,
+        "per_class": {
+          "P1_URGENT": {
+            "f1": 0.9710144927536231,
+            "precision": 0.9436619718309859,
+            "recall": 1.0,
+            "support": 67
+          },
+          "P2_PRIORITY": {
+            "f1": 0.7184466019417475,
+            "precision": 1.0,
+            "recall": 0.5606060606060606,
+            "support": 66
+          },
+          "P3_ROUTINE": {
+            "f1": 0.8427672955974843,
+            "precision": 0.7282608695652174,
+            "recall": 1.0,
+            "support": 67
+          }
+        },
+        "reference_count": 200,
+        "urgent_case_analysis": {
+          "accepted_p1_as_p3_count": 0,
+          "p1_as_p2_count": 0,
+          "p1_as_p2_percentage_of_p1": 0.0,
+          "p1_as_p3_count": 0,
+          "p1_as_p3_percentage_of_p1": 0.0,
+          "p1_no_prediction_count": 0,
+          "p1_reference_count": 67
+        }
+      },
+      "stage3b": {
+        "accepted_agreement": 1.0,
+        "accepted_count": 56,
+        "raw_agreement": 0.7366666666666667,
+        "raw_p1_recall": 0.59,
+        "review_rate": 0.8133333333333334
+      }
+    },
+    "llm": {
+      "final": {
+        "abstention": {
+          "count": 49,
+          "rate": 0.245
+        },
+        "accepted_count": 148,
+        "accepted_coverage": 0.74,
+        "accuracy_on_accepted_predictions": 0.722972972972973,
+        "agreement_wilson_95": [
+          0.5970219120796653,
+          0.7267591302158368
+        ],
+        "api_error_count": 0,
+        "attempted": 200,
+        "confusion_matrix": {
+          "columns_predicted": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE",
+            "NO_PREDICTION"
+          ],
+          "counts": [
+            [
+              67,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              62,
+              0,
+              0
+            ],
+            [
+              0,
+              63,
+              4,
+              0
+            ]
+          ],
+          "rows_reference": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ]
+        },
+        "correct": 133,
+        "correct_overrides_vs_provisional": 0,
+        "cost": {
+          "api_billed_cost_usd": null,
+          "estimated_cost_per_1000_attempted_cases_usd": null,
+          "estimated_total_known_usage_usd": null,
+          "known_usage_count": 0,
+          "rates": null
+        },
+        "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+        "disagreements_by_scenario": {
+          "application_renewal_deadlines": {
+            "disagreements": 67,
+            "n": 200,
+            "no_prediction": 0,
+            "rate": 0.335
+          },
+          "childcare_caregiving": {
+            "disagreements": 18,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.36
+          },
+          "health_access": {
+            "disagreements": 21,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.42
+          },
+          "household_composition": {
+            "disagreements": 22,
+            "n": 63,
+            "no_prediction": 0,
+            "rate": 0.3492063492063492
+          },
+          "housing_instability": {
+            "disagreements": 12,
+            "n": 37,
+            "no_prediction": 0,
+            "rate": 0.32432432432432434
+          },
+          "income_changes_verification": {
+            "disagreements": 24,
+            "n": 75,
+            "no_prediction": 0,
+            "rate": 0.32
+          },
+          "work_exceptions_exemptions": {
+            "disagreements": 4,
+            "n": 24,
+            "no_prediction": 0,
+            "rate": 0.16666666666666666
+          },
+          "work_status_reporting": {
+            "disagreements": 24,
+            "n": 76,
+            "no_prediction": 0,
+            "rate": 0.3157894736842105
+          }
+        },
+        "high_confidence_accepted_coverage": 0.74,
+        "high_confidence_coverage": 0.755,
+        "human_review": {
+          "count": 52,
+          "rate": 0.26
+        },
+        "incorrect_accepted_p1_downgrades": 0,
+        "incorrect_overrides_vs_provisional": 0,
+        "latency": {
+          "includes_failed_attempts": true,
+          "median_ms": 1799.2280775069958,
+          "observations": 200,
+          "p95_ms": 2287.2341685477295
+        },
+        "macro_f1": 0.5776350695925051,
+        "missing_prediction_count": 0,
+        "overall_accuracy": 0.665,
+        "override_case_ids": [],
+        "overrides": 0,
+        "p1_correct": 67,
+        "p1_precision": 0.9436619718309859,
+        "p1_recall": 1.0,
+        "p1_recall_wilson_95": [
+          0.9457738606086981,
+          0.9999999999999998
+        ],
+        "p1_to_p2": 0,
+        "p1_to_p3": 0,
+        "per_class": {
+          "P1_URGENT": {
+            "f1": 0.9710144927536231,
+            "precision": 0.9436619718309859,
+            "recall": 1.0,
+            "support": 67
+          },
+          "P2_PRIORITY": {
+            "f1": 0.6492146596858639,
+            "precision": 0.496,
+            "recall": 0.9393939393939394,
+            "support": 66
+          },
+          "P3_ROUTINE": {
+            "f1": 0.11267605633802817,
+            "precision": 1.0,
+            "recall": 0.05970149253731343,
+            "support": 67
+          }
+        },
+        "reference_count": 200,
+        "urgent_case_analysis": {
+          "accepted_p1_as_p3_count": 0,
+          "p1_as_p2_count": 0,
+          "p1_as_p2_percentage_of_p1": 0.0,
+          "p1_as_p3_count": 0,
+          "p1_as_p3_percentage_of_p1": 0.0,
+          "p1_no_prediction_count": 0,
+          "p1_reference_count": 67
+        }
+      },
+      "operations": {
+        "api_failures": 0,
+        "attempted": 200,
+        "completed_classifications": 200,
+        "errors": {},
+        "estimated_cost_per_1000_usd": 0.644913,
+        "estimated_cost_usd": 0.1289826,
+        "input_tokens": 775468,
+        "known_cost_cases": 200,
+        "median_ms": 1799.2280775069958,
+        "missing_ids": [],
+        "output_tokens": 21104,
+        "p95_ms": 2287.2341685477295,
+        "retries": 0,
+        "review_reasons": {
+          "access_needs_confirmation": 1,
+          "below_priority_confidence_threshold": 49,
+          "missing_information": 14
+        }
+      },
+      "raw": {
+        "abstention": {
+          "count": 49,
+          "rate": 0.245
+        },
+        "accepted_count": 0,
+        "accepted_coverage": 0.0,
+        "accuracy_on_accepted_predictions": null,
+        "agreement_wilson_95": [
+          0.5970219120796653,
+          0.7267591302158368
+        ],
+        "api_error_count": 0,
+        "attempted": 200,
+        "confusion_matrix": {
+          "columns_predicted": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE",
+            "NO_PREDICTION"
+          ],
+          "counts": [
+            [
+              67,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              62,
+              0,
+              0
+            ],
+            [
+              0,
+              63,
+              4,
+              0
+            ]
+          ],
+          "rows_reference": [
+            "P1_URGENT",
+            "P2_PRIORITY",
+            "P3_ROUTINE"
+          ]
+        },
+        "correct": 133,
+        "cost": {
+          "api_billed_cost_usd": null,
+          "estimated_cost_per_1000_attempted_cases_usd": null,
+          "estimated_total_known_usage_usd": null,
+          "known_usage_count": 0,
+          "rates": null
+        },
+        "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+        "disagreements_by_scenario": {
+          "application_renewal_deadlines": {
+            "disagreements": 67,
+            "n": 200,
+            "no_prediction": 0,
+            "rate": 0.335
+          },
+          "childcare_caregiving": {
+            "disagreements": 18,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.36
+          },
+          "health_access": {
+            "disagreements": 21,
+            "n": 50,
+            "no_prediction": 0,
+            "rate": 0.42
+          },
+          "household_composition": {
+            "disagreements": 22,
+            "n": 63,
+            "no_prediction": 0,
+            "rate": 0.3492063492063492
+          },
+          "housing_instability": {
+            "disagreements": 12,
+            "n": 37,
+            "no_prediction": 0,
+            "rate": 0.32432432432432434
+          },
+          "income_changes_verification": {
+            "disagreements": 24,
+            "n": 75,
+            "no_prediction": 0,
+            "rate": 0.32
+          },
+          "work_exceptions_exemptions": {
+            "disagreements": 4,
+            "n": 24,
+            "no_prediction": 0,
+            "rate": 0.16666666666666666
+          },
+          "work_status_reporting": {
+            "disagreements": 24,
+            "n": 76,
+            "no_prediction": 0,
+            "rate": 0.3157894736842105
+          }
+        },
+        "high_confidence_coverage": 0.755,
+        "human_review": {
+          "count": 52,
+          "rate": 0.26
+        },
+        "latency": {
+          "includes_failed_attempts": true,
+          "median_ms": 1799.2280775069958,
+          "observations": 200,
+          "p95_ms": 2287.2341685477295
+        },
+        "macro_f1": 0.5776350695925051,
+        "missing_prediction_count": 0,
+        "overall_accuracy": 0.665,
+        "p1_correct": 67,
+        "p1_precision": 0.9436619718309859,
+        "p1_recall": 1.0,
+        "p1_recall_wilson_95": [
+          0.9457738606086981,
+          0.9999999999999998
+        ],
+        "p1_to_p2": 0,
+        "p1_to_p3": 0,
+        "per_class": {
+          "P1_URGENT": {
+            "f1": 0.9710144927536231,
+            "precision": 0.9436619718309859,
+            "recall": 1.0,
+            "support": 67
+          },
+          "P2_PRIORITY": {
+            "f1": 0.6492146596858639,
+            "precision": 0.496,
+            "recall": 0.9393939393939394,
+            "support": 66
+          },
+          "P3_ROUTINE": {
+            "f1": 0.11267605633802817,
+            "precision": 1.0,
+            "recall": 0.05970149253731343,
+            "support": 67
+          }
+        },
+        "reference_count": 200,
+        "urgent_case_analysis": {
+          "accepted_p1_as_p3_count": 0,
+          "p1_as_p2_count": 0,
+          "p1_as_p2_percentage_of_p1": 0.0,
+          "p1_as_p3_count": 0,
+          "p1_as_p3_percentage_of_p1": 0.0,
+          "p1_no_prediction_count": 0,
+          "p1_reference_count": 67
+        }
+      },
+      "stage3b": {
+        "accepted_agreement": 0.788235294117647,
+        "accepted_count": 85,
+        "raw_agreement": 0.5933333333333334,
+        "raw_p1_recall": 0.86,
+        "review_rate": 0.7166666666666667
+      }
+    }
+  },
+  "shared_preprocessing": {
+    "median_ms": 0.5506225061253645,
+    "p95_ms": 0.7422063004923982,
+    "total_ms": 114.78062192327343
+  }
+}

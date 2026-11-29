@@ -1,0 +1,93 @@
+{
+  "rubric_version": "0.1.0",
+  "policy_catalog_version": "0.1.0",
+  "exploratory_generator_version": "0.1.0",
+  "held_out_generator_version": "1.0.0",
+  "assessment_date": "2026-11-15",
+  "jev": {
+    "model": "jev-1.14.0",
+    "sdk_version": "0.7.5",
+    "method": "system_one",
+    "timeout_seconds": 20.0,
+    "max_retries": 0,
+    "confidence_threshold": 0.85,
+    "priority_criteria": {
+      "P1_URGENT": null,
+      "P2_PRIORITY": null,
+      "P3_ROUTINE": null
+    },
+    "review_criteria": {
+      "review_required": "At least one rubric H01–H07 special-review condition is supported or the case needs exclusion/repair.",
+      "no_special_review": "None of the rubric special-review conditions is supported."
+    },
+    "state_fields": [
+      "narrative",
+      "assessment_date"
+    ],
+    "priority_prompt": "jev_priority_prompt.txt",
+    "review_prompt": "jev_review_prompt.txt",
+    "input_usd_per_million": null
+  },
+  "llm": {
+    "model": "gpt-4o-mini",
+    "timeout_seconds": 15.0,
+    "temperature": 0,
+    "max_retries": 0,
+    "max_output_tokens": 256,
+    "confidence_threshold": 0.85,
+    "langchain_openai_version": "1.7.4",
+    "openai_sdk_version": "3.45.0",
+    "system_prompt": "llm_system_prompt.txt",
+    "human_message_template": "{\"narrative\": <JSON string>, \"assessment_date\": <ISO date JSON string>}",
+    "human_message_serialization": "Python json.dumps defaults, fields inserted in the order shown",
+    "structured_output": {
+      "method": "json_schema",
+      "strict": true,
+      "include_raw": true,
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "priority": {
+            "enum": [
+              "P1_URGENT",
+              "P2_PRIORITY",
+              "P3_ROUTINE"
+            ],
+            "title": "Priority",
+            "type": "string"
+          },
+          "human_review_required": {
+            "title": "Human Review Required",
+            "type": "boolean"
+          },
+          "confidence": {
+            "title": "Confidence",
+            "type": "number"
+          }
+        },
+        "required": [
+          "priority",
+          "human_review_required",
+          "confidence"
+        ],
+        "title": "BaselineDecision",
+        "type": "object"
+      }
+    },
+    "tracing_enabled": false,
+    "input_usd_per_million": null,
+    "output_usd_per_million": null
+  },
+  "frozen_input_sha256": {
+    "rubric.md": "f689434014728a5eb2a22e214765ca473cf9e55b71baee880f70220d1ceb5730",
+    "policy/maryland_magi_rules.json": "8055f9a80b3176c3fb09fd0772131d2c3924cc9f81a437f12e5c930efc73cf1d",
+    "policy/synthetic_case.schema.json": "ab96e3f417993c852fb763b2c163036d3811685a0bce1fb4a5adf6071795be91",
+    "scripts/generate_maryland_dataset.py": "8bde9185ec46a000aaaa0f5cfc10b67351cf1004f213ffee552194067a977c65",
+    "scripts/validate_maryland_dataset.py": "e348c73ad33eb944f2de5656609ff33819c4db996e87c98a33061aa47e481b1e",
+    "app/services/priority_classifier.py": "6c5115fd53098e8faeaed08fbd7d62460790aa652701a52f38457d339e0123de",
+    "app/services/llm_priority_classifier.py": "6a78441d7bbc393eff7bbf7851ba0b4003ed350445ad27b9cbce2c67ac6df9d4",
+    "app/schemas/priority_prediction.py": "8b501fc3d64f577df1f9e4a7d435eb1f8d5d06dea6e291b7b423e5507ea2f3df",
+    "app/core/config.py": "7b5024796067f8991b628028193c7445c481cfe3f8aec70421fc4f1096925c0e",
+    "uv.lock": "b938fbb32643b9d90762c39c471cd19caf67bc045eeccfe97fec54a84cab39b9"
+  }
+}

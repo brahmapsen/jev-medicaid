@@ -1,0 +1,9 @@
+{
+  "frozen_manifest.json": "bf51051623b7077319d60467b3847499b0040dec10fb9a6a9c770bc2a56da68c",
+  "model_configurations/jev_criterion.txt": "2472307d8a0838858b474eabc25829e626503912fce6c5da9d4cec1f57a2a241",
+  "model_configurations/jev_priority.txt": "10296597102e0414bdfb7aeac3673fef322642d32bba30f20b389ec0c75380e3",
+  "model_configurations/jev_review.txt": "cf627eced14dd1eba0b0ed29777ebb7a3ef9cd3d7cdcd8aa1be2fa929a58be01",
+  "model_configurations/llm_system.txt": "1839405594aac1fc313a4a31b74507feac81cdb4a8ae52deb4df76721b7257b6",
+  "model_configurations/providers.json": "c8a91d485a20abb58e77313ac4fb3adef8adfd51615ff5ab8048a64f29311141",
+  "split.json": "ab6e1e03e7b0210df35802f577682f347fbbc1beea0693fc85ca89b30d98ee5d"
+}

@@ -1,0 +1,849 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:coveragesignal:policy:synthetic-case:0.1.0",
+  "title": "Proposed synthetic policy facts (Stage 1A, pending review)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "synthetic",
+    "as_of_date",
+    "person",
+    "household",
+    "income",
+    "workflow",
+    "verification",
+    "changes",
+    "circumstances"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^MD-SYN-[0-9]+$"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "as_of_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Policy/observation date, separate from generation date.",
+      "format": "date"
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "person_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Synthetic person identifier; never SSN."
+        },
+        "age_years": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Age on as_of_date.",
+          "minimum": 0
+        },
+        "pregnant": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Null means unknown."
+        },
+        "expected_birth_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Future pregnancy extension; not adult-group input.",
+          "minimum": 0
+        },
+        "postpartum_end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Future extension, no policy interval assumed.",
+          "format": "date"
+        },
+        "medicare_part_a_or_b": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Entitled to or enrolled in Medicare A/B."
+        },
+        "other_coverage_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Known alternate Medicaid pathway or unknown."
+        },
+        "citizenship_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Synthetic category only; unknown preserved."
+        },
+        "immigration_category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Detailed legal category, not document type or nationality."
+        },
+        "qualified_status_start_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date relevant to waiting period; not necessarily arrival date.",
+          "format": "date"
+        },
+        "waiting_period_exception": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exception basis or unknown; requires review."
+        },
+        "residency_state": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "MD or other/unknown."
+        },
+        "residency_intent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Intent/employment basis, temporary absence, or unknown."
+        },
+        "institutionalized": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Separate residency rules; outside initial uncomplicated scope."
+        },
+        "american_indian_alaska_native_basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Specific statutory basis, not race-based inference."
+        },
+        "community_engagement_exclusion": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Reserved future policy input; not activated."
+        }
+      }
+    },
+    "household": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "members": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Synthetic IDs, ages, tax roles, co-residence, relationships, filing obligations, dependent children coverage. Household determined per applicant.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "person_id",
+              "age_years",
+              "lives_with_applicant"
+            ],
+            "properties": {
+              "person_id": {
+                "type": "string"
+              },
+              "age_years": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "lives_with_applicant": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "relationship_to_applicant": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "expected_tax_filer": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "tax_filing_required": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "claimed_by_person_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "full_time_student": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "dependent_child_coverage": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "applying_for_coverage": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "Separate applicant from nonapplicant; do not require nonapplicant status disclosures."
+              }
+            }
+          }
+        },
+        "tax_filing_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Expected filing status for relevant tax year."
+        },
+        "tax_year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Expected tax year; do not use obsolete return without checking changes.",
+          "minimum": 0
+        },
+        "claimed_by_person_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Taxpayer claiming applicant, null if none/unknown; facts distinguish these."
+        },
+        "tax_dependent_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Expected dependents of applicant.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "co_resident_spouse_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Spouse included even if separate tax returns."
+        },
+        "custody_facts": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Custody order/nights or unresolved conflicting claim."
+        },
+        "computed_size": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Derived applicant-specific size; null pending resolution.",
+          "minimum": 0
+        },
+        "computation_basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Rule IDs and unresolved state elections."
+        }
+      }
+    },
+    "income": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "components": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Owner ID, type, amount_cents, frequency, period_start/end, gross/net, countability and evidence.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "owner_person_id",
+              "income_type",
+              "amount_cents"
+            ],
+            "properties": {
+              "owner_person_id": {
+                "type": "string"
+              },
+              "income_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "amount_cents": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "description": "USD cents; negative adjustments possible."
+              },
+              "frequency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "period_start": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "period_end": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "gross_or_net": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "countability": {
+                "enum": [
+                  "countable",
+                  "excluded",
+                  "unresolved"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "monthly_magi_cents": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Derived cents; null for unresolved income, not zero.",
+          "minimum": 0
+        },
+        "projected_annual_magi_cents": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Separate budget measure, never silently divide by 12.",
+          "minimum": 0
+        },
+        "budget_basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current_monthly/projected/undetermined with source."
+        },
+        "predictable_change": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date, amount, evidence, predictable versus speculative change."
+        },
+        "disregard_applied": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Prevents duplicate five-point disregard."
+        },
+        "threshold_table_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Versioned table reference; not hardcoded runtime rule."
+        }
+      }
+    },
+    "workflow": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Application or renewal.",
+          "enum": [
+            "application",
+            "renewal",
+            null
+          ]
+        },
+        "application_received_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Signed application receipt, not account creation.",
+          "format": "date"
+        },
+        "application_signed": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Signature/authorized representative facts."
+        },
+        "receiving_agency": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Local_health_department/department_or_designee/unknown."
+        },
+        "decision_notice_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Determination notification, not worker assignment.",
+          "format": "date"
+        },
+        "delay_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Documented extension basis; no blanket clock reset."
+        },
+        "coverage_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Adult expansion versus parent/caretaker, child, pregnant, unresolved.",
+          "enum": [
+            "magi_adult_expansion",
+            "parent_caretaker",
+            "child",
+            "pregnant",
+            "postpartum",
+            "other",
+            "unresolved",
+            null
+          ]
+        },
+        "eligibility_period_end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Recorded period end; not automatically coverage termination.",
+          "format": "date"
+        },
+        "renewal_form_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date renewal form issued.",
+          "format": "date"
+        },
+        "renewal_due_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual deadline from synthetic notice.",
+          "format": "date"
+        },
+        "renewal_scheduled_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Reserved for future transition selection.",
+          "format": "date"
+        },
+        "ex_parte_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Succeeded/failed/not_attempted/unknown, with evidence."
+        },
+        "renewal_returned_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual return date; null if pending.",
+          "format": "date"
+        },
+        "termination_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Only if notice records termination; not inferred from due date.",
+          "format": "date"
+        },
+        "termination_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Procedural nonreturn versus substantive reason."
+        },
+        "reconsideration_received_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Return after procedural termination.",
+          "format": "date"
+        },
+        "adverse_notice_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Notice issue date.",
+          "format": "date"
+        },
+        "proposed_action_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Action date and exception basis stored separately.",
+          "format": "date"
+        },
+        "notice_exception_basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "431.213/214 applicability requires review."
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Topic, electronic source/result/date, attested value, discrepancy, requested proof, notice issue/received/due dates, submitted date, status, assistance/extension.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "evidence_id",
+              "topic",
+              "status"
+            ],
+            "properties": {
+              "evidence_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "topic": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "status": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "electronic_source": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "electronic_result": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "attested_value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "discrepancy": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "requested_proof": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "assistance": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "extension_basis": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "receipt_basis": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "electronic_checked_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "notice_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "received_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "due_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "submitted_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "extended_due_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              }
+            }
+          }
+        },
+        "reasonable_opportunity_notice_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Citizenship/immigration opportunity notice.",
+          "format": "date"
+        },
+        "reasonable_opportunity_received_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Actual or regulatory presumed receipt; basis retained.",
+          "format": "date"
+        },
+        "reasonable_opportunity_extension": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Approved basis and revised date, not assumed."
+        }
+      }
+    },
+    "changes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "events": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Type, occurred_on, reported_on, prior/current values and evidence.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "change_type",
+              "occurred_on",
+              "reported_on"
+            ],
+            "properties": {
+              "change_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "occurred_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "reported_on": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              },
+              "prior_value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "current_value": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "circumstances": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "housing_instability": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Operational fact; not a standalone disqualifier."
+        },
+        "documentation_unavailable_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Homelessness, domestic violence, disaster or other documented reason."
+        },
+        "contact_barriers": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "Mail, phone, language, disability access; no priority implied yet.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "medication_access": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Synthetic reported access problem and dates; priority rubric pending."
+        },
+        "care_access": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Reported upcoming care/access issue; no clinical inference."
+        }
+      }
+    }
+  },
+  "$comment": "No case generation in Stage 1A. Priority labels, rationale and rule references belong in a separate annotation file; model narrative export is a future task."
+}

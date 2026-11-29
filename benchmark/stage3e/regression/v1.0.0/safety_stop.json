@@ -1,0 +1,51 @@
+{
+  "checkpoints": {
+    "jev": {
+      "errors": {},
+      "expected": 200,
+      "known_usage_estimate_usd": 0.07384372800000001,
+      "persisted": 200,
+      "valid": 200
+    },
+    "llm": {
+      "errors": {},
+      "expected": 200,
+      "known_usage_estimate_usd": 0.0347919,
+      "persisted": 59,
+      "valid": 59
+    }
+  },
+  "full_suite_passed": 196,
+  "full_suite_skipped": 47,
+  "negative_control": {
+    "actual_days": 3,
+    "actual_deadline": {
+      "evidence": "The agency documented an appointment extension from 2026-11-16 to 2026-11-18.",
+      "source": "rubric operative deadline definition",
+      "status": "derived",
+      "uncertainty": "none_recorded",
+      "value": "2026-11-18"
+    },
+    "assessment_date": "2026-11-15",
+    "expected_operative_deadline": null,
+    "narrative": "The designee received a signed application on 2026-11-01. The agency documented an appointment extension from 2026-11-16 to 2026-11-18. Pending action: Complete the pending application determination.",
+    "routing": {
+      "accepted_priority": null,
+      "final_priority": "P1_URGENT",
+      "human_review_required": true,
+      "override_criterion": "U1",
+      "override_evidence": {
+        "evidence": "The agency documented an appointment extension from 2026-11-16 to 2026-11-18.",
+        "source": "rubric operative deadline definition",
+        "status": "derived",
+        "uncertainty": "none_recorded",
+        "value": "2026-11-18"
+      },
+      "review_reasons": [
+        "deterministic_deadline_override"
+      ]
+    }
+  },
+  "status": "stopped_critical_false_positive",
+  "targeted_passed": 46
+}

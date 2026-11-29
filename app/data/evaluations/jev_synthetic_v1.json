@@ -1,0 +1,155 @@
+{
+  "datasetId": "jev-synthetic-v1",
+  "syntheticOnly": true,
+  "description": "18 small, hand-labeled fictional examples. Routing labels are illustrative operational judgments, not official eligibility policy. Not representative or statistically reliable.",
+  "examples": [
+    {
+      "id": "doc-01",
+      "task": "document_type",
+      "text": "FICTIONAL pay stub: wages 1800 dollars for October.",
+      "expected": "Proof of income"
+    },
+    {
+      "id": "doc-02",
+      "task": "document_type",
+      "text": "FICTIONAL salary statement: gross income 2100 dollars.",
+      "expected": "Proof of income"
+    },
+    {
+      "id": "doc-03",
+      "task": "document_type",
+      "text": "FICTIONAL utility bill confirming residency at a made-up address.",
+      "expected": "Proof of residency"
+    },
+    {
+      "id": "doc-04",
+      "task": "document_type",
+      "text": "FICTIONAL lease agreement confirming residence.",
+      "expected": "Proof of residency"
+    },
+    {
+      "id": "doc-05",
+      "task": "document_type",
+      "text": "FICTIONAL passport identity page.",
+      "expected": "Identity document"
+    },
+    {
+      "id": "doc-06",
+      "task": "document_type",
+      "text": "FICTIONAL driver license identity card.",
+      "expected": "Identity document"
+    },
+    {
+      "id": "doc-07",
+      "task": "document_type",
+      "text": "FICTIONAL household roster listing family members.",
+      "expected": "Household information"
+    },
+    {
+      "id": "doc-08",
+      "task": "document_type",
+      "text": "FICTIONAL recipe for tomato soup.",
+      "expected": "Other"
+    },
+    {
+      "id": "doc-09",
+      "task": "document_type",
+      "text": "Unclear scan; text and document purpose cannot be read.",
+      "expected": "Uncertain"
+    },
+    {
+      "id": "doc-10",
+      "task": "document_type",
+      "text": "FICTIONAL shopping list: tomatoes and rice.",
+      "expected": "Other"
+    },
+    {
+      "id": "route-01",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 2
+      },
+      "riskFlags": [
+        "missing_documents"
+      ],
+      "expected": "Request missing documents"
+    },
+    {
+      "id": "route-02",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0
+      },
+      "riskFlags": [
+        "conflicting_information"
+      ],
+      "expected": "Verify conflicting information"
+    },
+    {
+      "id": "route-03",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0
+      },
+      "riskFlags": [
+        "deadline_passed"
+      ],
+      "expected": "Escalate for specialist review"
+    },
+    {
+      "id": "route-04",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0,
+        "pendingFollowUpCount": 0
+      },
+      "riskFlags": [],
+      "expected": "No immediate action"
+    },
+    {
+      "id": "route-05",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0
+      },
+      "riskFlags": [
+        "outreach_unanswered"
+      ],
+      "expected": "Contact beneficiary"
+    },
+    {
+      "id": "route-06",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 1
+      },
+      "riskFlags": [
+        "deadline_7_days",
+        "missing_documents"
+      ],
+      "expected": "Request missing documents"
+    },
+    {
+      "id": "route-07",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0
+      },
+      "riskFlags": [
+        "deadline_7_days"
+      ],
+      "expected": "Contact beneficiary"
+    },
+    {
+      "id": "route-08",
+      "task": "follow_up",
+      "facts": {
+        "missingDocumentCount": 0
+      },
+      "riskFlags": [
+        "income_changed"
+      ],
+      "expected": "Contact beneficiary"
+    }
+  ]
+}

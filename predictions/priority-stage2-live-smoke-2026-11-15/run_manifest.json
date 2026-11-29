@@ -1,0 +1,23 @@
+{
+  "stage": "priority_classifier_stage_2",
+  "mode": "live",
+  "selected_case_ids": [
+    "MD-SYN-0001",
+    "MD-SYN-0002",
+    "MD-SYN-0003"
+  ],
+  "assessment_date": "2026-11-15",
+  "input_sha256": "91e2e75d0459804fca37112d46bddfb8bf3eaee93d8422bf249d0fdba3765c29",
+  "rubric_sha256": "f689434014728a5eb2a22e214765ca473cf9e55b71baee880f70220d1ceb5730",
+  "instructions_sha256": "25871f72cb544e5ecf30ff22341a15e993d08553291bb9ecc8bb2243161dff12",
+  "requested_model": "jev-1.14.0",
+  "confidence_threshold": 0.85,
+  "threshold_validated": false,
+  "large_batch_explicitly_enabled": false,
+  "started_at": "2026-11-15T17:45:59.996805+00:00",
+  "input_fields_sent": [
+    "narrative",
+    "assessment_date"
+  ],
+  "billed_cost_available": false
+}

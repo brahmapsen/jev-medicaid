@@ -1,0 +1,55 @@
+{
+  "cases": 300,
+  "exact_cross_set_duplicates": 0,
+  "exploratory_cases": 200,
+  "held_out_template_counts": {
+    "clinic_coverage_file_mismatch": 30,
+    "dispensing_identifier_crosswalk": 30,
+    "identity_merge_routing": 30,
+    "renewal_batch_omission": 30,
+    "renewal_packet_supersession": 30,
+    "renewal_transfer_acceptance": 30,
+    "representative_authority": 30,
+    "restored_document_scan": 30,
+    "signature_adapter": 30,
+    "unsigned_renewal_attestation": 30
+  },
+  "independently_validated": false,
+  "inference_calls": 0,
+  "overlap_checks": {
+    "masked_narrative_trigrams": {
+      "closest_ids": [
+        "MD-SYN-0198",
+        "MD-SYN-10283"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.031373,
+      "pairs_compared": 60000,
+      "threshold": 0.45
+    },
+    "masked_pending_action_bigrams": {
+      "closest_ids": [
+        "MD-SYN-0197",
+        "MD-SYN-10297"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.058824,
+      "pairs_compared": 60000,
+      "threshold": 0.45
+    }
+  },
+  "provisional_priority_distribution": {
+    "P1_URGENT": 100,
+    "P2_PRIORITY": 100,
+    "P3_ROUTINE": 100
+  },
+  "review_cases": 90,
+  "review_strata": {
+    "P1_URGENT": 30,
+    "P2_PRIORITY": 30,
+    "P3_ROUTINE": 30
+  },
+  "status": "passed",
+  "template_family_overlap": 0,
+  "unique_held_out_narratives": 300
+}

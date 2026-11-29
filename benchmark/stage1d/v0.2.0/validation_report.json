@@ -1,0 +1,36 @@
+{
+  "development_cases": 30,
+  "held_out_cases_generated": 0,
+  "independently_validated": false,
+  "inference_calls": 0,
+  "multi_factor_cases": 30,
+  "paired_payloads_checked": 60,
+  "policy_finding_status_counts": {
+    "adult_group_enrollment_unverified": 1,
+    "before_effective_date": 5,
+    "dated_policy_in_scope": 2,
+    "federal_scope_confirmed": 1,
+    "historical_reference": 137,
+    "maryland_schedule_unresolved": 2,
+    "maryland_transition_unresolved": 3,
+    "outside_catalog_observation": 17,
+    "policy_interpretation_unresolved": 1,
+    "unknown_trigger_date": 1
+  },
+  "priority_counts": {
+    "P1_URGENT": 8,
+    "P2_PRIORITY": 14,
+    "P3_ROUTINE": 8
+  },
+  "scenario_coverage": {
+    "application_renewal_deadlines": 30,
+    "childcare_caregiving": 7,
+    "health_access": 8,
+    "household_composition": 5,
+    "housing_instability": 4,
+    "income_changes_verification": 15,
+    "work_exceptions_exemptions": 5,
+    "work_status_reporting": 11
+  },
+  "status": "passed"
+}

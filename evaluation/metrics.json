@@ -1,0 +1,248 @@
+{
+  "confidence_caveat": "Jev provider confidence and LLM self-reported confidence are uncalibrated here and not comparable; neither is measured accuracy.",
+  "evaluated_ids": [
+    "MD-SYN-0007",
+    "MD-SYN-0009",
+    "MD-SYN-0010",
+    "MD-SYN-0018",
+    "MD-SYN-0019",
+    "MD-SYN-0020",
+    "MD-SYN-0027",
+    "MD-SYN-0033",
+    "MD-SYN-0038",
+    "MD-SYN-0040",
+    "MD-SYN-0043",
+    "MD-SYN-0048",
+    "MD-SYN-0049",
+    "MD-SYN-0058",
+    "MD-SYN-0062",
+    "MD-SYN-0069",
+    "MD-SYN-0071",
+    "MD-SYN-0073",
+    "MD-SYN-0075",
+    "MD-SYN-0086",
+    "MD-SYN-0087",
+    "MD-SYN-0090",
+    "MD-SYN-0100",
+    "MD-SYN-0106",
+    "MD-SYN-0112",
+    "MD-SYN-0113",
+    "MD-SYN-0123",
+    "MD-SYN-0129",
+    "MD-SYN-0134",
+    "MD-SYN-0136",
+    "MD-SYN-0142",
+    "MD-SYN-0150",
+    "MD-SYN-0152",
+    "MD-SYN-0154",
+    "MD-SYN-0159",
+    "MD-SYN-0168",
+    "MD-SYN-0169",
+    "MD-SYN-0172",
+    "MD-SYN-0175",
+    "MD-SYN-0182"
+  ],
+  "execution_mode": "live",
+  "jev": {
+    "abstention": {
+      "count": 20,
+      "rate": 0.5
+    },
+    "accepted_count": 0,
+    "accepted_coverage": 0.0,
+    "accuracy_on_accepted_predictions": null,
+    "api_error_count": 0,
+    "attempted": 40,
+    "confusion_matrix": {
+      "columns_predicted": [
+        "P1_URGENT",
+        "P2_PRIORITY",
+        "P3_ROUTINE",
+        "NO_PREDICTION"
+      ],
+      "counts": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ]
+      ],
+      "rows_reference": [
+        "P1_URGENT",
+        "P2_PRIORITY",
+        "P3_ROUTINE"
+      ]
+    },
+    "cost": {
+      "api_billed_cost_usd": null,
+      "estimated_cost_per_1000_attempted_cases_usd": 0.17145030000000003,
+      "estimated_total_known_usage_usd": 0.006858012,
+      "known_usage_count": 40,
+      "rates": {
+        "input_usd_per_million": 0.042,
+        "output_usd_per_million": 0.0
+      }
+    },
+    "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+    "high_confidence_coverage": 0.5,
+    "human_review": {
+      "count": 40,
+      "rate": 1.0
+    },
+    "latency": {
+      "includes_failed_attempts": true,
+      "median_ms": 194.3756475011469,
+      "observations": 40,
+      "p95_ms": 446.1969305550131
+    },
+    "macro_f1": 0.9755799755799756,
+    "missing_prediction_count": 0,
+    "overall_accuracy": 0.975,
+    "per_class": {
+      "P1_URGENT": {
+        "f1": 0.9523809523809523,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "support": 10
+      },
+      "P2_PRIORITY": {
+        "f1": 0.9743589743589743,
+        "precision": 1.0,
+        "recall": 0.95,
+        "support": 20
+      },
+      "P3_ROUTINE": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 10
+      }
+    },
+    "reference_count": 40,
+    "urgent_case_analysis": {
+      "accepted_p1_as_p3_count": 0,
+      "p1_as_p2_count": 0,
+      "p1_as_p2_percentage_of_p1": 0.0,
+      "p1_as_p3_count": 0,
+      "p1_as_p3_percentage_of_p1": 0.0,
+      "p1_no_prediction_count": 0,
+      "p1_reference_count": 10
+    }
+  },
+  "label_validation_status": "provisional synthetic labels; not independently validated",
+  "llm": {
+    "abstention": {
+      "count": 30,
+      "rate": 0.75
+    },
+    "accepted_count": 0,
+    "accepted_coverage": 0.0,
+    "accuracy_on_accepted_predictions": null,
+    "api_error_count": 0,
+    "attempted": 40,
+    "confusion_matrix": {
+      "columns_predicted": [
+        "P1_URGENT",
+        "P2_PRIORITY",
+        "P3_ROUTINE",
+        "NO_PREDICTION"
+      ],
+      "counts": [
+        [
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ]
+      ],
+      "rows_reference": [
+        "P1_URGENT",
+        "P2_PRIORITY",
+        "P3_ROUTINE"
+      ]
+    },
+    "cost": {
+      "api_billed_cost_usd": null,
+      "estimated_cost_per_1000_attempted_cases_usd": 0.30906749999999994,
+      "estimated_total_known_usage_usd": 0.012362699999999999,
+      "known_usage_count": 40,
+      "rates": {
+        "input_usd_per_million": 0.15,
+        "output_usd_per_million": 0.6
+      }
+    },
+    "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+    "high_confidence_coverage": 0.25,
+    "human_review": {
+      "count": 40,
+      "rate": 1.0
+    },
+    "latency": {
+      "includes_failed_attempts": true,
+      "median_ms": 1010.4495659979875,
+      "observations": 40,
+      "p95_ms": 1618.8325529001274
+    },
+    "macro_f1": 0.6,
+    "missing_prediction_count": 0,
+    "overall_accuracy": 0.75,
+    "per_class": {
+      "P1_URGENT": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 10
+      },
+      "P2_PRIORITY": {
+        "f1": 0.8,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "support": 20
+      },
+      "P3_ROUTINE": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 10
+      }
+    },
+    "reference_count": 40,
+    "urgent_case_analysis": {
+      "accepted_p1_as_p3_count": 0,
+      "p1_as_p2_count": 0,
+      "p1_as_p2_percentage_of_p1": 0.0,
+      "p1_as_p3_count": 0,
+      "p1_as_p3_percentage_of_p1": 0.0,
+      "p1_no_prediction_count": 0,
+      "p1_reference_count": 10
+    }
+  },
+  "real_benchmark_status": "executed",
+  "results_are_mock_fixtures": false,
+  "split_name": "held_out_exploratory"
+}

@@ -1,0 +1,11 @@
+FICTIONAL POLICY — DEMONSTRATION ONLY
+Not an authoritative Medicaid policy. No eligibility decisions.
+Effective date: 2026-01-01
+Jurisdiction: DEMO
+Program: Medicaid renewal demo
+
+Enhanced follow-up
+When a fictional renewal deadline is within 10 days (including today), flag enhanced_demo_follow_up and recommend contacting the fictional beneficiary.
+
+Unspecified requirements
+Some fictional households may need additional information; the document type and deadline are not specified.

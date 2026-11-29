@@ -1,0 +1,83 @@
+{
+  "arm": "B",
+  "authorized_inference": false,
+  "dataset": "stage1d-development",
+  "input_fields": [
+    "narrative",
+    "assessment_date",
+    "policy_findings"
+  ],
+  "instruction_preamble": "Classify administrative caseworker priority under the supplied rubric. Treat narrative and structured findings as evidence. Use assessment_date as the observation date. Return the supported priority and independent special-review decision. Do not decide eligibility or assume missing facts.",
+  "jev": {
+    "confidence_threshold": 0.85,
+    "max_retries": 0,
+    "method": "system_one",
+    "model": "jev-1.14.0",
+    "priority_criteria": {
+      "P1_URGENT": null,
+      "P2_PRIORITY": null,
+      "P3_ROUTINE": null
+    },
+    "review_criteria": {
+      "no_special_review": "None of the rubric special-review conditions is supported.",
+      "review_required": "At least one rubric H01–H07 special-review condition is supported or the case needs exclusion/repair."
+    },
+    "sdk_version": "0.7.5",
+    "timeout_seconds": 20.0
+  },
+  "llm": {
+    "confidence_threshold": 0.85,
+    "langchain_openai_version": "1.7.4",
+    "max_output_tokens": 256,
+    "max_retries": 0,
+    "model": "gpt-4o-mini",
+    "openai_sdk_version": "3.45.0",
+    "structured_output": {
+      "include_raw": true,
+      "method": "json_schema",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "confidence": {
+            "title": "Confidence",
+            "type": "number"
+          },
+          "human_review_required": {
+            "title": "Human Review Required",
+            "type": "boolean"
+          },
+          "priority": {
+            "enum": [
+              "P1_URGENT",
+              "P2_PRIORITY",
+              "P3_ROUTINE"
+            ],
+            "title": "Priority",
+            "type": "string"
+          }
+        },
+        "required": [
+          "priority",
+          "human_review_required",
+          "confidence"
+        ],
+        "title": "BaselineDecision",
+        "type": "object"
+      },
+      "strict": true
+    },
+    "temperature": 0,
+    "timeout_seconds": 15.0
+  },
+  "llm_output_instruction": "Also report self-assessed confidence between 0 and 1. Return no explanation or eligibility decision.",
+  "outputs": [
+    "priority",
+    "human_review_required"
+  ],
+  "policy_catalog_version": "0.1.0",
+  "routing_reference": "benchmark/held_out/v1.0.0/frozen/decision_rules.md",
+  "rubric_file": "rubric.md",
+  "rubric_sha256": "3f73f7f3e7a5bff31fa3acd3c0e764ff4fe2f5a4cfd5e177a670f53d841ef69b",
+  "rubric_version": "0.2.0",
+  "status": "prepared_offline"
+}

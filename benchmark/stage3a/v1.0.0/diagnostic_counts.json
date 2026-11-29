@@ -1,0 +1,242 @@
+{
+  "cases_without_policy_summaries": {
+    "2027": 37
+  },
+  "confidence": {
+    "jev": {
+      "confidence_not_equal_to_selected_probability": 300
+    },
+    "llm": {}
+  },
+  "confusion": {
+    "jev": {
+      "P1_URGENT/P1_URGENT": 28,
+      "P1_URGENT/P2_PRIORITY": 72,
+      "P2_PRIORITY/P1_URGENT": 10,
+      "P2_PRIORITY/P2_PRIORITY": 88,
+      "P2_PRIORITY/P3_ROUTINE": 2,
+      "P3_ROUTINE/P2_PRIORITY": 50,
+      "P3_ROUTINE/P3_ROUTINE": 50
+    },
+    "llm": {
+      "P1_URGENT/P1_URGENT": 53,
+      "P1_URGENT/P2_PRIORITY": 47,
+      "P2_PRIORITY/P1_URGENT": 16,
+      "P2_PRIORITY/P2_PRIORITY": 84,
+      "P3_ROUTINE/P1_URGENT": 9,
+      "P3_ROUTINE/P2_PRIORITY": 80,
+      "P3_ROUTINE/P3_ROUTINE": 11
+    }
+  },
+  "criteria": {
+    "jev": {
+      "R1": {
+        "P2_PRIORITY": 50,
+        "P3_ROUTINE": 50
+      },
+      "T1": {
+        "P1_URGENT": 2,
+        "P2_PRIORITY": 5,
+        "P3_ROUTINE": 2
+      },
+      "T2": {
+        "P2_PRIORITY": 42
+      },
+      "T3": {
+        "P1_URGENT": 8,
+        "P2_PRIORITY": 24
+      },
+      "T4": {
+        "P2_PRIORITY": 17
+      },
+      "U1": {
+        "P1_URGENT": 12,
+        "P2_PRIORITY": 72
+      },
+      "U2": {
+        "P1_URGENT": 8
+      },
+      "U3": {
+        "P1_URGENT": 8
+      }
+    },
+    "llm": {
+      "R1": {
+        "P1_URGENT": 9,
+        "P2_PRIORITY": 80,
+        "P3_ROUTINE": 11
+      },
+      "T1": {
+        "P1_URGENT": 7,
+        "P2_PRIORITY": 2
+      },
+      "T2": {
+        "P1_URGENT": 1,
+        "P2_PRIORITY": 41
+      },
+      "T3": {
+        "P1_URGENT": 8,
+        "P2_PRIORITY": 24
+      },
+      "T4": {
+        "P2_PRIORITY": 17
+      },
+      "U1": {
+        "P1_URGENT": 37,
+        "P2_PRIORITY": 47
+      },
+      "U2": {
+        "P1_URGENT": 8
+      },
+      "U3": {
+        "P1_URGENT": 8
+      }
+    }
+  },
+  "flagged_case_count": 97,
+  "flagged_rows": {
+    "deadline_task_link": 21,
+    "independent_policy_review": 37,
+    "policy_scope": 37,
+    "processing_target_scope": 9,
+    "resolved_vs_pending": 46
+  },
+  "missed_p1_jev_rationale": {
+    "completion_barrier": 24,
+    "record_change": 15,
+    "uncertainty": 33
+  },
+  "mutual_agreement": {
+    "both_correct": 117,
+    "both_wrong": 103,
+    "different_choice": 91,
+    "jev_only_wrong": 31,
+    "llm_only_wrong": 49,
+    "same_choice": 209
+  },
+  "p1_choices_by_cohort": {
+    "jev": {
+      "2026/P1_URGENT": 28,
+      "2026/P2_PRIORITY": 60,
+      "2027/P2_PRIORITY": 12
+    },
+    "llm": {
+      "2026/P1_URGENT": 53,
+      "2026/P2_PRIORITY": 35,
+      "2027/P2_PRIORITY": 12
+    }
+  },
+  "p1_overlap": {
+    "both_correct": 27,
+    "both_missed": 46,
+    "jev_only_missed": 26,
+    "llm_only_missed": 1
+  },
+  "p1_scenarios": {
+    "jev": {
+      "application_renewal_deadlines": {
+        "P1_URGENT": 28,
+        "P2_PRIORITY": 72
+      },
+      "childcare_caregiving": {
+        "P1_URGENT": 2,
+        "P2_PRIORITY": 28
+      },
+      "health_access": {
+        "P1_URGENT": 16
+      },
+      "household_composition": {
+        "P1_URGENT": 9,
+        "P2_PRIORITY": 28
+      },
+      "housing_instability": {
+        "P1_URGENT": 9,
+        "P2_PRIORITY": 16
+      },
+      "income_changes_verification": {
+        "P1_URGENT": 10,
+        "P2_PRIORITY": 32
+      },
+      "work_exceptions_exemptions": {
+        "P1_URGENT": 1,
+        "P2_PRIORITY": 24
+      },
+      "work_status_reporting": {
+        "P1_URGENT": 2,
+        "P2_PRIORITY": 39
+      }
+    },
+    "llm": {
+      "application_renewal_deadlines": {
+        "P1_URGENT": 53,
+        "P2_PRIORITY": 47
+      },
+      "childcare_caregiving": {
+        "P1_URGENT": 10,
+        "P2_PRIORITY": 20
+      },
+      "health_access": {
+        "P1_URGENT": 16
+      },
+      "household_composition": {
+        "P1_URGENT": 21,
+        "P2_PRIORITY": 16
+      },
+      "housing_instability": {
+        "P1_URGENT": 16,
+        "P2_PRIORITY": 9
+      },
+      "income_changes_verification": {
+        "P1_URGENT": 24,
+        "P2_PRIORITY": 18
+      },
+      "work_exceptions_exemptions": {
+        "P1_URGENT": 4,
+        "P2_PRIORITY": 21
+      },
+      "work_status_reporting": {
+        "P1_URGENT": 15,
+        "P2_PRIORITY": 26
+      }
+    }
+  },
+  "policy_dates": {
+    "null": 1764,
+    "specified": 87
+  },
+  "policy_findings": {
+    "before_effective_date": 50,
+    "historical_reference": 1602,
+    "maryland_transition_unresolved": 37,
+    "outside_catalog_observation": 162
+  },
+  "reconstructed_request_hash_matches": 600,
+  "reference_review": {
+    "jev": {
+      "generated_review_no": 147,
+      "generated_review_yes": 153
+    },
+    "llm": {
+      "generated_review_no": 147,
+      "generated_review_yes": 153
+    }
+  },
+  "routing": {
+    "jev": {
+      "at_threshold": 4,
+      "below_threshold": 201,
+      "high_confidence": 99,
+      "rubric_special_review_predicted": 300,
+      "special_review_only": 94,
+      "uncertain_review_prediction": 118
+    },
+    "llm": {
+      "at_threshold": 12,
+      "below_threshold": 205,
+      "high_confidence": 95,
+      "rubric_special_review_predicted": 300,
+      "special_review_only": 95
+    }
+  },
+  "structured_rubric_matches": 300
+}

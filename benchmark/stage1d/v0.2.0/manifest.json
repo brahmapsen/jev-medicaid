@@ -1,0 +1,24 @@
+{
+  "input_sha256": {
+    "benchmark/held_out/v1.0.0/frozen/configuration.json": "157f07305f8548da6fe072ffeb54bdd49e4993c9607248daeee414003d64bfe6",
+    "benchmark/stage1d/policy.py": "2a2e957694a8059a00cd8dd2b55055c4af316fe94bccd175d4fbc7a6fdbfebf1",
+    "benchmark/stage1d/scenarios.py": "bf0ecdbb5831a8ba9abe4cbe640365bf3cb4e39b3d29769eaf12d412fb0fd696",
+    "policy/maryland_magi_rules.json": "8055f9a80b3176c3fb09fd0772131d2c3924cc9f81a437f12e5c930efc73cf1d",
+    "policy/priority_examples.json": "c34548cdcb52b3b63f283643025342b484ee964f853b6b03a42b98cc905c00b5",
+    "policy/synthetic_case.schema.json": "ab96e3f417993c852fb763b2c163036d3811685a0bce1fb4a5adf6071795be91",
+    "rubric.md": "f689434014728a5eb2a22e214765ca473cf9e55b71baee880f70220d1ceb5730",
+    "scripts/generate_stage1d_development.py": "76b1f372efda5935f97bcb8550b2539961be24671ad2569c840d51122728dceb"
+  },
+  "output_sha256": {
+    "README.md": "bb23c24e58cb08c7371385c694c4fd70f3726fb5ef3521ccf3a5dee12678654d",
+    "annotations.jsonl": "c39f5ec3a418911ec4d99151b514ff231342c506c64dacb8244af74950fb7a62",
+    "arm-a.json": "d747e4998e79fa914f0322021cdcdf70537bd72180f59ca8a14c4d16f8b554cd",
+    "arm-b.json": "939f00f07709d2f89499ddd15079c215bb33901870195cad12c57f3c40eacc68",
+    "cases.jsonl": "4b86709b120237e0528caf51cc0c9ba0d8b78522efcec8a356e9a677e21d7a16",
+    "rubric.md": "3f73f7f3e7a5bff31fa3acd3c0e764ff4fe2f5a4cfd5e177a670f53d841ef69b",
+    "validation_report.json": "92cc3921aa21f85276e6138fc3f2bad007fb17273c38b8fc77bdde673d629c1b"
+  },
+  "selection": "30 authored development fixtures",
+  "stage": "1D",
+  "version": "0.2.0"
+}

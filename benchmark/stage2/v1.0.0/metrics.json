@@ -1,0 +1,373 @@
+{
+  "combined_estimated_known_usage_usd": 0.23069436,
+  "dataset_count": 300,
+  "elapsed_seconds": 130.51024364899786,
+  "execution_sessions": [
+    {
+      "elapsed_seconds": 130.51024364899786,
+      "finished_at": "2026-11-22T17:36:58.790148+00:00",
+      "started_at": "2026-11-22T17:34:48.279943+00:00",
+      "states": {
+        "jev": {
+          "completed": 300
+        },
+        "llm": {
+          "completed": 300
+        }
+      }
+    }
+  ],
+  "models": {
+    "jev": {
+      "abstention": {
+        "count": 201,
+        "rate": 0.67
+      },
+      "accepted_count": 0,
+      "accepted_coverage": 0.0,
+      "accuracy_on_accepted_predictions": null,
+      "api_error_count": 0,
+      "api_errors_by_type": {},
+      "api_failure_rate": 0.0,
+      "attempted": 300,
+      "completed_classifications": 300,
+      "confusion_matrix": {
+        "columns_predicted": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE",
+          "NO_PREDICTION"
+        ],
+        "counts": [
+          [
+            28,
+            72,
+            0,
+            0
+          ],
+          [
+            10,
+            88,
+            2,
+            0
+          ],
+          [
+            0,
+            50,
+            50,
+            0
+          ]
+        ],
+        "rows_reference": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE"
+        ]
+      },
+      "cost": {
+        "cases_with_estimable_usage": 300,
+        "cases_without_estimable_usage": 0,
+        "estimated_usd_per_1000_cases": 0.3157392,
+        "measured_billed_usd": null,
+        "rates_per_million": {
+          "input": 0.042,
+          "output": 0
+        },
+        "total_estimated_known_usage_usd": 0.09472176
+      },
+      "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+      "disagreements": {
+        "count": 134,
+        "rate_of_cases": 0.44666666666666666,
+        "rate_of_choices": 0.44666666666666666
+      },
+      "disagreements_by_scenario_type": {
+        "application_renewal_deadlines": {
+          "cases": 300,
+          "disagreements": 134,
+          "rate": 0.44666666666666666
+        },
+        "childcare_caregiving": {
+          "cases": 88,
+          "disagreements": 41,
+          "rate": 0.4659090909090909
+        },
+        "health_access": {
+          "cases": 50,
+          "disagreements": 21,
+          "rate": 0.42
+        },
+        "household_composition": {
+          "cases": 111,
+          "disagreements": 45,
+          "rate": 0.40540540540540543
+        },
+        "housing_instability": {
+          "cases": 75,
+          "disagreements": 39,
+          "rate": 0.52
+        },
+        "income_changes_verification": {
+          "cases": 126,
+          "disagreements": 55,
+          "rate": 0.4365079365079365
+        },
+        "work_exceptions_exemptions": {
+          "cases": 74,
+          "disagreements": 27,
+          "rate": 0.36486486486486486
+        },
+        "work_status_reporting": {
+          "cases": 124,
+          "disagreements": 54,
+          "rate": 0.43548387096774194
+        }
+      },
+      "high_confidence_count": 99,
+      "high_confidence_coverage": 0.33,
+      "human_review": {
+        "count": 300,
+        "rate": 1.0
+      },
+      "latency": {
+        "includes_failed_attempts": true,
+        "median_ms": 283.7498200024129,
+        "observations": 300,
+        "p95_ms": 373.5476276408008
+      },
+      "macro_f1": 0.5438112579250839,
+      "missing_or_failure_ids": [],
+      "missing_prediction_count": 0,
+      "overall_accuracy": 0.5533333333333333,
+      "per_class": {
+        "P1_URGENT": {
+          "f1": 0.40579710144927544,
+          "precision": 0.7368421052631579,
+          "recall": 0.28,
+          "support": 100
+        },
+        "P2_PRIORITY": {
+          "f1": 0.5677419354838711,
+          "precision": 0.41904761904761906,
+          "recall": 0.88,
+          "support": 100
+        },
+        "P3_ROUTINE": {
+          "f1": 0.6578947368421052,
+          "precision": 0.9615384615384616,
+          "recall": 0.5,
+          "support": 100
+        }
+      },
+      "reference_agreement_count": 166,
+      "reference_count": 300,
+      "requested_model": "jev-1.14.0",
+      "retry_attempts": 0,
+      "returned_models": [
+        "jev-1.14.0"
+      ],
+      "successful_abstentions": {
+        "count": 201,
+        "rate": 0.67
+      },
+      "unattempted_rate": 0.0,
+      "urgent_case_analysis": {
+        "accepted_p1_as_p3_count": 0,
+        "accepted_p1_as_p3_rate": 0.0,
+        "p1_as_p1_count": 28,
+        "p1_as_p1_rate": 0.28,
+        "p1_as_p2_count": 72,
+        "p1_as_p2_percentage_of_p1": 72.0,
+        "p1_as_p2_rate": 0.72,
+        "p1_as_p3_count": 0,
+        "p1_as_p3_percentage_of_p1": 0.0,
+        "p1_as_p3_rate": 0.0,
+        "p1_lower_priority_accepted_count": 0,
+        "p1_lower_priority_accepted_rate": 0.0,
+        "p1_no_prediction_count": 0,
+        "p1_no_prediction_rate": 0.0,
+        "p1_recall": 0.28,
+        "p1_reference_count": 100,
+        "p1_reference_rate": 1.0,
+        "p1_routed_to_review_count": 100,
+        "p1_routed_to_review_rate": 1.0
+      }
+    },
+    "llm": {
+      "abstention": {
+        "count": 205,
+        "rate": 0.6833333333333333
+      },
+      "accepted_count": 0,
+      "accepted_coverage": 0.0,
+      "accuracy_on_accepted_predictions": null,
+      "api_error_count": 0,
+      "api_errors_by_type": {},
+      "api_failure_rate": 0.0,
+      "attempted": 300,
+      "completed_classifications": 300,
+      "confusion_matrix": {
+        "columns_predicted": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE",
+          "NO_PREDICTION"
+        ],
+        "counts": [
+          [
+            53,
+            47,
+            0,
+            0
+          ],
+          [
+            16,
+            84,
+            0,
+            0
+          ],
+          [
+            9,
+            80,
+            11,
+            0
+          ]
+        ],
+        "rows_reference": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE"
+        ]
+      },
+      "cost": {
+        "cases_with_estimable_usage": 300,
+        "cases_without_estimable_usage": 0,
+        "estimated_usd_per_1000_cases": 0.453242,
+        "measured_billed_usd": null,
+        "rates_per_million": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "total_estimated_known_usage_usd": 0.1359726
+      },
+      "denominator_policy": "Overall accuracy/recall and coverage use all selected IDs, including errors/missing rows. Raw choices count even if abstained. Zero-division class precision/F1=0; empty accepted accuracy=null. Cost/latency use attempted records; unknown cost remains null.",
+      "disagreements": {
+        "count": 152,
+        "rate_of_cases": 0.5066666666666667,
+        "rate_of_choices": 0.5066666666666667
+      },
+      "disagreements_by_scenario_type": {
+        "application_renewal_deadlines": {
+          "cases": 300,
+          "disagreements": 152,
+          "rate": 0.5066666666666667
+        },
+        "childcare_caregiving": {
+          "cases": 88,
+          "disagreements": 49,
+          "rate": 0.5568181818181818
+        },
+        "health_access": {
+          "cases": 50,
+          "disagreements": 26,
+          "rate": 0.52
+        },
+        "household_composition": {
+          "cases": 111,
+          "disagreements": 51,
+          "rate": 0.4594594594594595
+        },
+        "housing_instability": {
+          "cases": 75,
+          "disagreements": 41,
+          "rate": 0.5466666666666666
+        },
+        "income_changes_verification": {
+          "cases": 126,
+          "disagreements": 61,
+          "rate": 0.48412698412698413
+        },
+        "work_exceptions_exemptions": {
+          "cases": 74,
+          "disagreements": 39,
+          "rate": 0.527027027027027
+        },
+        "work_status_reporting": {
+          "cases": 124,
+          "disagreements": 56,
+          "rate": 0.45161290322580644
+        }
+      },
+      "high_confidence_count": 95,
+      "high_confidence_coverage": 0.31666666666666665,
+      "human_review": {
+        "count": 300,
+        "rate": 1.0
+      },
+      "latency": {
+        "includes_failed_attempts": true,
+        "median_ms": 1272.979088498687,
+        "observations": 300,
+        "p95_ms": 1601.1886616979612
+      },
+      "macro_f1": 0.44463224740691415,
+      "missing_or_failure_ids": [],
+      "missing_prediction_count": 0,
+      "overall_accuracy": 0.49333333333333335,
+      "per_class": {
+        "P1_URGENT": {
+          "f1": 0.5955056179775281,
+          "precision": 0.6794871794871795,
+          "recall": 0.53,
+          "support": 100
+        },
+        "P2_PRIORITY": {
+          "f1": 0.5401929260450161,
+          "precision": 0.3981042654028436,
+          "recall": 0.84,
+          "support": 100
+        },
+        "P3_ROUTINE": {
+          "f1": 0.19819819819819817,
+          "precision": 1.0,
+          "recall": 0.11,
+          "support": 100
+        }
+      },
+      "reference_agreement_count": 148,
+      "reference_count": 300,
+      "requested_model": "gpt-4o-mini",
+      "retry_attempts": 0,
+      "returned_models": [
+        "gpt-4o-mini-2024-07-18"
+      ],
+      "successful_abstentions": {
+        "count": 205,
+        "rate": 0.6833333333333333
+      },
+      "unattempted_rate": 0.0,
+      "urgent_case_analysis": {
+        "accepted_p1_as_p3_count": 0,
+        "accepted_p1_as_p3_rate": 0.0,
+        "p1_as_p1_count": 53,
+        "p1_as_p1_rate": 0.53,
+        "p1_as_p2_count": 47,
+        "p1_as_p2_percentage_of_p1": 47.0,
+        "p1_as_p2_rate": 0.47,
+        "p1_as_p3_count": 0,
+        "p1_as_p3_percentage_of_p1": 0.0,
+        "p1_as_p3_rate": 0.0,
+        "p1_lower_priority_accepted_count": 0,
+        "p1_lower_priority_accepted_rate": 0.0,
+        "p1_no_prediction_count": 0,
+        "p1_no_prediction_rate": 0.0,
+        "p1_recall": 0.53,
+        "p1_reference_count": 100,
+        "p1_reference_rate": 1.0,
+        "p1_routed_to_review_count": 100,
+        "p1_routed_to_review_rate": 1.0
+      }
+    }
+  },
+  "reference": "provisional_deterministic_synthetic"
+}

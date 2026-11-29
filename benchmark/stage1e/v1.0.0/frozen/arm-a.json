@@ -1,0 +1,90 @@
+{
+  "arm": "A",
+  "authorized_inference": false,
+  "dataset": "stage1e-publication-holdout",
+  "generator_version": "0.3.0",
+  "input_fields": [
+    "narrative",
+    "assessment_date"
+  ],
+  "instruction_preamble": "Classify administrative caseworker priority under the supplied rubric. Treat narrative and structured findings as evidence. Use assessment_date as the observation date. Return the supported priority and independent special-review decision. Do not decide eligibility or assume missing facts.",
+  "jev": {
+    "confidence_threshold": 0.85,
+    "max_retries": 0,
+    "method": "system_one",
+    "model": "jev-1.14.0",
+    "priority_criteria": {
+      "P1_URGENT": null,
+      "P2_PRIORITY": null,
+      "P3_ROUTINE": null
+    },
+    "review_criteria": {
+      "no_special_review": "None of the rubric special-review conditions is supported.",
+      "review_required": "At least one rubric H01–H07 special-review condition is supported or the case needs exclusion/repair."
+    },
+    "sdk_version": "0.7.5",
+    "timeout_seconds": 20.0
+  },
+  "llm": {
+    "confidence_threshold": 0.85,
+    "langchain_openai_version": "1.7.4",
+    "max_output_tokens": 256,
+    "max_retries": 0,
+    "model": "gpt-4o-mini",
+    "openai_sdk_version": "3.45.0",
+    "structured_output": {
+      "include_raw": true,
+      "method": "json_schema",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "confidence": {
+            "title": "Confidence",
+            "type": "number"
+          },
+          "human_review_required": {
+            "title": "Human Review Required",
+            "type": "boolean"
+          },
+          "priority": {
+            "enum": [
+              "P1_URGENT",
+              "P2_PRIORITY",
+              "P3_ROUTINE"
+            ],
+            "title": "Priority",
+            "type": "string"
+          }
+        },
+        "required": [
+          "priority",
+          "human_review_required",
+          "confidence"
+        ],
+        "title": "BaselineDecision",
+        "type": "object"
+      },
+      "strict": true
+    },
+    "temperature": 0,
+    "timeout_seconds": 15.0
+  },
+  "llm_output_instruction": "Also report self-assessed confidence between 0 and 1. Return no explanation or eligibility decision.",
+  "llm_user_message": "Canonical JSON of the arm input fields. Sort keys, use UTF-8, preserve Unicode, forbid NaN.",
+  "outputs": [
+    "priority",
+    "human_review_required"
+  ],
+  "policy_catalog_version": null,
+  "prompt_sha256": {
+    "arm-a-jev_priority.txt": "7911961f12451a8e5e43d9b207311f1dc6e3970730d5eb0409e5d4f7e36cbfcd",
+    "arm-a-jev_review.txt": "8748312ea4fa411446282d8cb5559e448b63146b2a5c67dcb5e42c4c552a1f4b",
+    "arm-a-llm_system.txt": "df7ba07158bd04a2df728a3ebf217068de0af02792bb0f96112ea17883c6b83f"
+  },
+  "release_version": "1.0.0",
+  "routing_reference": "decision_rules.md",
+  "rubric_file": "rubric.md",
+  "rubric_sha256": "3f73f7f3e7a5bff31fa3acd3c0e764ff4fe2f5a4cfd5e177a670f53d841ef69b",
+  "rubric_version": "0.2.0",
+  "status": "prepared_offline"
+}

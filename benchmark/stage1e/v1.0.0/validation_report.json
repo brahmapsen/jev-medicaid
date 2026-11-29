@@ -1,0 +1,121 @@
+{
+  "assessment_date_counts": {
+    "2026-11-15": 263,
+    "2027-07-02": 37
+  },
+  "cases": 300,
+  "duplicate_audit": {
+    "earlier_case_counts": {
+      "previous_holdout": 300,
+      "stage1b": 15,
+      "stage1c_exploratory": 200,
+      "stage1d": 30,
+      "stage1d_audit": 15
+    },
+    "exact_cross_set_duplicates": 0,
+    "exact_duplicates_within": 0,
+    "normalized_action_bigrams": {
+      "closest_ids": [
+        "stage1d/MD-DEV-001",
+        "MD-PUB-0283"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.153846,
+      "pairs_compared": 159000,
+      "threshold": 0.45
+    },
+    "normalized_episode_trigrams": {
+      "closest_ids": [
+        "stage1d/MD-DEV-006",
+        "MD-PUB-0284"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.016949,
+      "pairs_compared": 168000,
+      "threshold": 0.45
+    },
+    "normalized_narrative_trigrams": {
+      "closest_ids": [
+        "stage1d/MD-DEV-025",
+        "MD-PUB-0296"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.045113,
+      "pairs_compared": 168000,
+      "threshold": 0.45
+    },
+    "reused_family_ids": 0
+  },
+  "human_labeling_cases": 90,
+  "inference_calls": 0,
+  "policy_finding_counts": {
+    "before_effective_date": 50,
+    "historical_reference": 1602,
+    "maryland_transition_unresolved": 37,
+    "outside_catalog_observation": 162
+  },
+  "primary_scenario_coverage": {
+    "application_renewal_deadlines": 40,
+    "childcare_caregiving": 38,
+    "health_access": 37,
+    "household_composition": 36,
+    "housing_instability": 37,
+    "income_changes_verification": 37,
+    "work_exceptions_exemptions": 37,
+    "work_status_reporting": 38
+  },
+  "private_review_strata": {
+    "P1_URGENT": {
+      "application_renewal_deadlines": 4,
+      "childcare_caregiving": 3,
+      "health_access": 4,
+      "household_composition": 4,
+      "housing_instability": 3,
+      "income_changes_verification": 4,
+      "work_exceptions_exemptions": 4,
+      "work_status_reporting": 4
+    },
+    "P2_PRIORITY": {
+      "application_renewal_deadlines": 4,
+      "childcare_caregiving": 4,
+      "health_access": 4,
+      "household_composition": 4,
+      "housing_instability": 3,
+      "income_changes_verification": 3,
+      "work_exceptions_exemptions": 4,
+      "work_status_reporting": 4
+    },
+    "P3_ROUTINE": {
+      "application_renewal_deadlines": 4,
+      "childcare_caregiving": 4,
+      "health_access": 4,
+      "household_composition": 4,
+      "housing_instability": 4,
+      "income_changes_verification": 3,
+      "work_exceptions_exemptions": 3,
+      "work_status_reporting": 4
+    }
+  },
+  "provider_payload_pairs_checked": 600,
+  "provisional_priorities": {
+    "P1_URGENT": 100,
+    "P2_PRIORITY": 100,
+    "P3_ROUTINE": 100
+  },
+  "scenario_coverage": {
+    "application_renewal_deadlines": 300,
+    "childcare_caregiving": 88,
+    "health_access": 50,
+    "household_composition": 111,
+    "housing_instability": 75,
+    "income_changes_verification": 126,
+    "work_exceptions_exemptions": 74,
+    "work_status_reporting": 124
+  },
+  "scenario_templates": 24,
+  "status": "passed",
+  "workflows": {
+    "application": 38,
+    "renewal": 262
+  }
+}

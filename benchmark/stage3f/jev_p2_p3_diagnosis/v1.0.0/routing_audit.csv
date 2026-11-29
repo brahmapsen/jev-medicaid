@@ -1,0 +1,18 @@
+case_id,reference_criterion,raw,final,priority_confidence,threshold,model_review_reason,review_reasons,router_matches_saved,sent_to_review,incorrect_p3_accepted
+MD-LOGIC-0004,T4,P3_ROUTINE,P3_ROUTINE,0.94,0.85,none,[],True,False,True
+MD-LOGIC-0011,T4,P3_ROUTINE,P3_ROUTINE,0.92,0.85,none,[],True,False,True
+MD-LOGIC-0017,T4,P3_ROUTINE,P3_ROUTINE,0.82,0.85,none,"[""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0025,T4,P3_ROUTINE,P3_ROUTINE,0.72,0.85,none,"[""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0043,T4,P3_ROUTINE,P3_ROUTINE,0.85,0.85,none,[],True,False,True
+MD-LOGIC-0050,T2,P3_ROUTINE,P3_ROUTINE,0.26,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0058,T4,P3_ROUTINE,P3_ROUTINE,0.92,0.85,none,[],True,False,True
+MD-LOGIC-0098,T2,P3_ROUTINE,P3_ROUTINE,0.46,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0109,T2,P3_ROUTINE,P3_ROUTINE,0.4,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0112,T2,P3_ROUTINE,P3_ROUTINE,0.3,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0139,T2,P3_ROUTINE,P3_ROUTINE,0.53,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0152,T4,P3_ROUTINE,P3_ROUTINE,0.74,0.85,none,"[""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0158,T2,P3_ROUTINE,P3_ROUTINE,0.35,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0167,T2,P3_ROUTINE,P3_ROUTINE,0.5,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0190,T2,P3_ROUTINE,P3_ROUTINE,0.56,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0195,T2,P3_ROUTINE,P3_ROUTINE,0.33,0.85,conflicting_evidence,"[""conflicting_evidence"", ""below_priority_confidence_threshold""]",True,True,False
+MD-LOGIC-0200,T4,P3_ROUTINE,P3_ROUTINE,0.94,0.85,none,[],True,False,True

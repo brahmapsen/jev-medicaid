@@ -1,0 +1,878 @@
+{
+  "case_count": 200,
+  "contamination_notes": [
+    "No evidence of model fine-tuning or benchmark-driven Jev instruction changes; existing Jev implementation is frozen.",
+    "Rubric authored before dataset generation; the same rubric produced provisional reference labels and both model instructions.",
+    "Generator families and selected narratives were inspected during implementation; pre-split tests processed all 200 records.",
+    "Known live-exposed groups excluded from test; undocumented external runs and manual exposure cannot be ruled out.",
+    "This is an exploratory template-disjoint split, not a clean prospectively blinded holdout. Generate new expert-reviewed held-out templates after freezing instructions."
+  ],
+  "exact_duplicate_pairs": [],
+  "identical_text_conflicting_labels": [],
+  "known_manually_inspected_example_ids": [
+    "MD-SYN-0010",
+    "MD-SYN-0018",
+    "MD-SYN-0035",
+    "MD-SYN-0007",
+    "MD-SYN-0024",
+    "MD-SYN-0009"
+  ],
+  "known_manually_inspected_example_ids_in_test": [
+    "MD-SYN-0007",
+    "MD-SYN-0009",
+    "MD-SYN-0010",
+    "MD-SYN-0018"
+  ],
+  "near_duplicate_interpretation": "Masked amounts/dates can intentionally change priority. Different labels in these pairs are sensitivity cases, not automatically label errors.",
+  "near_duplicate_pairs": [
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0050",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0056",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0081",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0097",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0103",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0001",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0003",
+      "case_b": "MD-SYN-0111",
+      "labels_differ": false,
+      "literal_similarity": 0.814371,
+      "masked_similarity": 0.954248
+    },
+    {
+      "case_a": "MD-SYN-0004",
+      "case_b": "MD-SYN-0105",
+      "labels_differ": true,
+      "literal_similarity": 0.76875,
+      "masked_similarity": 0.951724
+    },
+    {
+      "case_a": "MD-SYN-0005",
+      "case_b": "MD-SYN-0077",
+      "labels_differ": false,
+      "literal_similarity": 0.896552,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0005",
+      "case_b": "MD-SYN-0127",
+      "labels_differ": false,
+      "literal_similarity": 0.848739,
+      "masked_similarity": 0.946903
+    },
+    {
+      "case_a": "MD-SYN-0005",
+      "case_b": "MD-SYN-0163",
+      "labels_differ": false,
+      "literal_similarity": 0.848739,
+      "masked_similarity": 0.946903
+    },
+    {
+      "case_a": "MD-SYN-0009",
+      "case_b": "MD-SYN-0169",
+      "labels_differ": false,
+      "literal_similarity": 0.785235,
+      "masked_similarity": 0.941606
+    },
+    {
+      "case_a": "MD-SYN-0011",
+      "case_b": "MD-SYN-0030",
+      "labels_differ": false,
+      "literal_similarity": 0.863248,
+      "masked_similarity": 0.946429
+    },
+    {
+      "case_a": "MD-SYN-0012",
+      "case_b": "MD-SYN-0025",
+      "labels_differ": false,
+      "literal_similarity": 0.823171,
+      "masked_similarity": 0.953642
+    },
+    {
+      "case_a": "MD-SYN-0012",
+      "case_b": "MD-SYN-0137",
+      "labels_differ": false,
+      "literal_similarity": 0.823171,
+      "masked_similarity": 0.953642
+    },
+    {
+      "case_a": "MD-SYN-0016",
+      "case_b": "MD-SYN-0141",
+      "labels_differ": true,
+      "literal_similarity": 0.787671,
+      "masked_similarity": 0.947761
+    },
+    {
+      "case_a": "MD-SYN-0018",
+      "case_b": "MD-SYN-0112",
+      "labels_differ": false,
+      "literal_similarity": 0.860104,
+      "masked_similarity": 0.940541
+    },
+    {
+      "case_a": "MD-SYN-0018",
+      "case_b": "MD-SYN-0113",
+      "labels_differ": false,
+      "literal_similarity": 0.884817,
+      "masked_similarity": 0.967213
+    },
+    {
+      "case_a": "MD-SYN-0020",
+      "case_b": "MD-SYN-0090",
+      "labels_differ": false,
+      "literal_similarity": 0.791667,
+      "masked_similarity": 0.954545
+    },
+    {
+      "case_a": "MD-SYN-0021",
+      "case_b": "MD-SYN-0122",
+      "labels_differ": true,
+      "literal_similarity": 0.790123,
+      "masked_similarity": 0.959459
+    },
+    {
+      "case_a": "MD-SYN-0021",
+      "case_b": "MD-SYN-0183",
+      "labels_differ": true,
+      "literal_similarity": 0.790123,
+      "masked_similarity": 0.959459
+    },
+    {
+      "case_a": "MD-SYN-0022",
+      "case_b": "MD-SYN-0064",
+      "labels_differ": true,
+      "literal_similarity": 0.746269,
+      "masked_similarity": 0.95
+    },
+    {
+      "case_a": "MD-SYN-0025",
+      "case_b": "MD-SYN-0137",
+      "labels_differ": false,
+      "literal_similarity": 0.8625,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0026",
+      "case_b": "MD-SYN-0183",
+      "labels_differ": true,
+      "literal_similarity": 0.768293,
+      "masked_similarity": 0.946309
+    },
+    {
+      "case_a": "MD-SYN-0031",
+      "case_b": "MD-SYN-0057",
+      "labels_differ": false,
+      "literal_similarity": 0.804196,
+      "masked_similarity": 0.954545
+    },
+    {
+      "case_a": "MD-SYN-0032",
+      "case_b": "MD-SYN-0067",
+      "labels_differ": false,
+      "literal_similarity": 0.943396,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0034",
+      "case_b": "MD-SYN-0045",
+      "labels_differ": false,
+      "literal_similarity": 0.916667,
+      "masked_similarity": 0.957447
+    },
+    {
+      "case_a": "MD-SYN-0034",
+      "case_b": "MD-SYN-0176",
+      "labels_differ": false,
+      "literal_similarity": 0.877551,
+      "masked_similarity": 0.943662
+    },
+    {
+      "case_a": "MD-SYN-0035",
+      "case_b": "MD-SYN-0052",
+      "labels_differ": false,
+      "literal_similarity": 0.842697,
+      "masked_similarity": 0.963636
+    },
+    {
+      "case_a": "MD-SYN-0037",
+      "case_b": "MD-SYN-0160",
+      "labels_differ": true,
+      "literal_similarity": 0.782857,
+      "masked_similarity": 0.949686
+    },
+    {
+      "case_a": "MD-SYN-0037",
+      "case_b": "MD-SYN-0188",
+      "labels_differ": true,
+      "literal_similarity": 0.824561,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0039",
+      "case_b": "MD-SYN-0101",
+      "labels_differ": true,
+      "literal_similarity": 0.792683,
+      "masked_similarity": 0.94702
+    },
+    {
+      "case_a": "MD-SYN-0040",
+      "case_b": "MD-SYN-0136",
+      "labels_differ": false,
+      "literal_similarity": 0.784722,
+      "masked_similarity": 0.94697
+    },
+    {
+      "case_a": "MD-SYN-0041",
+      "case_b": "MD-SYN-0144",
+      "labels_differ": false,
+      "literal_similarity": 0.783626,
+      "masked_similarity": 0.955128
+    },
+    {
+      "case_a": "MD-SYN-0043",
+      "case_b": "MD-SYN-0049",
+      "labels_differ": false,
+      "literal_similarity": 0.806897,
+      "masked_similarity": 0.955224
+    },
+    {
+      "case_a": "MD-SYN-0046",
+      "case_b": "MD-SYN-0096",
+      "labels_differ": false,
+      "literal_similarity": 0.809524,
+      "masked_similarity": 0.948052
+    },
+    {
+      "case_a": "MD-SYN-0048",
+      "case_b": "MD-SYN-0152",
+      "labels_differ": false,
+      "literal_similarity": 0.873684,
+      "masked_similarity": 0.956044
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0056",
+      "labels_differ": false,
+      "literal_similarity": 0.942308,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0081",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0097",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0103",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0050",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0051",
+      "case_b": "MD-SYN-0079",
+      "labels_differ": false,
+      "literal_similarity": 0.76875,
+      "masked_similarity": 0.951724
+    },
+    {
+      "case_a": "MD-SYN-0051",
+      "case_b": "MD-SYN-0105",
+      "labels_differ": true,
+      "literal_similarity": 0.773585,
+      "masked_similarity": 0.958333
+    },
+    {
+      "case_a": "MD-SYN-0051",
+      "case_b": "MD-SYN-0130",
+      "labels_differ": true,
+      "literal_similarity": 0.773585,
+      "masked_similarity": 0.958333
+    },
+    {
+      "case_a": "MD-SYN-0053",
+      "case_b": "MD-SYN-0110",
+      "labels_differ": true,
+      "literal_similarity": 0.830986,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0055",
+      "case_b": "MD-SYN-0149",
+      "labels_differ": false,
+      "literal_similarity": 0.818653,
+      "masked_similarity": 0.960894
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0081",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0097",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0103",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0056",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0059",
+      "case_b": "MD-SYN-0120",
+      "labels_differ": false,
+      "literal_similarity": 0.748148,
+      "masked_similarity": 0.950413
+    },
+    {
+      "case_a": "MD-SYN-0060",
+      "case_b": "MD-SYN-0070",
+      "labels_differ": false,
+      "literal_similarity": 0.824176,
+      "masked_similarity": 0.952381
+    },
+    {
+      "case_a": "MD-SYN-0060",
+      "case_b": "MD-SYN-0195",
+      "labels_differ": false,
+      "literal_similarity": 0.834254,
+      "masked_similarity": 0.964072
+    },
+    {
+      "case_a": "MD-SYN-0062",
+      "case_b": "MD-SYN-0071",
+      "labels_differ": false,
+      "literal_similarity": 0.802817,
+      "masked_similarity": 0.954198
+    },
+    {
+      "case_a": "MD-SYN-0063",
+      "case_b": "MD-SYN-0099",
+      "labels_differ": false,
+      "literal_similarity": 0.790123,
+      "masked_similarity": 0.959459
+    },
+    {
+      "case_a": "MD-SYN-0063",
+      "case_b": "MD-SYN-0122",
+      "labels_differ": true,
+      "literal_similarity": 0.768293,
+      "masked_similarity": 0.946309
+    },
+    {
+      "case_a": "MD-SYN-0068",
+      "case_b": "MD-SYN-0132",
+      "labels_differ": false,
+      "literal_similarity": 0.853211,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0072",
+      "case_b": "MD-SYN-0180",
+      "labels_differ": false,
+      "literal_similarity": 0.889535,
+      "masked_similarity": 0.957831
+    },
+    {
+      "case_a": "MD-SYN-0074",
+      "case_b": "MD-SYN-0157",
+      "labels_differ": false,
+      "literal_similarity": 0.853933,
+      "masked_similarity": 0.952663
+    },
+    {
+      "case_a": "MD-SYN-0077",
+      "case_b": "MD-SYN-0127",
+      "labels_differ": false,
+      "literal_similarity": 0.848739,
+      "masked_similarity": 0.946903
+    },
+    {
+      "case_a": "MD-SYN-0077",
+      "case_b": "MD-SYN-0163",
+      "labels_differ": false,
+      "literal_similarity": 0.848739,
+      "masked_similarity": 0.946903
+    },
+    {
+      "case_a": "MD-SYN-0078",
+      "case_b": "MD-SYN-0193",
+      "labels_differ": false,
+      "literal_similarity": 0.891566,
+      "masked_similarity": 0.962264
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0097",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0103",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0081",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.942308,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0086",
+      "case_b": "MD-SYN-0169",
+      "labels_differ": false,
+      "literal_similarity": 0.809524,
+      "masked_similarity": 0.955882
+    },
+    {
+      "case_a": "MD-SYN-0092",
+      "case_b": "MD-SYN-0149",
+      "labels_differ": false,
+      "literal_similarity": 0.823834,
+      "masked_similarity": 0.96648
+    },
+    {
+      "case_a": "MD-SYN-0093",
+      "case_b": "MD-SYN-0161",
+      "labels_differ": false,
+      "literal_similarity": 0.821429,
+      "masked_similarity": 0.961039
+    },
+    {
+      "case_a": "MD-SYN-0097",
+      "case_b": "MD-SYN-0103",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0097",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0097",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0097",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0097",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0098",
+      "case_b": "MD-SYN-0104",
+      "labels_differ": false,
+      "literal_similarity": 0.780488,
+      "masked_similarity": 0.959732
+    },
+    {
+      "case_a": "MD-SYN-0100",
+      "case_b": "MD-SYN-0152",
+      "labels_differ": false,
+      "literal_similarity": 0.883598,
+      "masked_similarity": 0.966851
+    },
+    {
+      "case_a": "MD-SYN-0103",
+      "case_b": "MD-SYN-0116",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0103",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0103",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0103",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0105",
+      "case_b": "MD-SYN-0130",
+      "labels_differ": false,
+      "literal_similarity": 0.88,
+      "masked_similarity": 0.958333
+    },
+    {
+      "case_a": "MD-SYN-0107",
+      "case_b": "MD-SYN-0185",
+      "labels_differ": true,
+      "literal_similarity": 0.802817,
+      "masked_similarity": 0.954198
+    },
+    {
+      "case_a": "MD-SYN-0108",
+      "case_b": "MD-SYN-0197",
+      "labels_differ": false,
+      "literal_similarity": 0.85119,
+      "masked_similarity": 0.955696
+    },
+    {
+      "case_a": "MD-SYN-0112",
+      "case_b": "MD-SYN-0113",
+      "labels_differ": false,
+      "literal_similarity": 0.860104,
+      "masked_similarity": 0.940541
+    },
+    {
+      "case_a": "MD-SYN-0116",
+      "case_b": "MD-SYN-0131",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0116",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0116",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0117",
+      "case_b": "MD-SYN-0155",
+      "labels_differ": false,
+      "literal_similarity": 0.873563,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0122",
+      "case_b": "MD-SYN-0183",
+      "labels_differ": false,
+      "literal_similarity": 0.8125,
+      "masked_similarity": 0.959459
+    },
+    {
+      "case_a": "MD-SYN-0124",
+      "case_b": "MD-SYN-0184",
+      "labels_differ": true,
+      "literal_similarity": 0.805556,
+      "masked_similarity": 0.954887
+    },
+    {
+      "case_a": "MD-SYN-0126",
+      "case_b": "MD-SYN-0164",
+      "labels_differ": false,
+      "literal_similarity": 0.915254,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0127",
+      "case_b": "MD-SYN-0163",
+      "labels_differ": false,
+      "literal_similarity": 0.848739,
+      "masked_similarity": 0.946903
+    },
+    {
+      "case_a": "MD-SYN-0131",
+      "case_b": "MD-SYN-0146",
+      "labels_differ": false,
+      "literal_similarity": 0.942308,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0131",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.961165,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0136",
+      "case_b": "MD-SYN-0159",
+      "labels_differ": false,
+      "literal_similarity": 0.791667,
+      "masked_similarity": 0.954545
+    },
+    {
+      "case_a": "MD-SYN-0138",
+      "case_b": "MD-SYN-0174",
+      "labels_differ": false,
+      "literal_similarity": 0.890909,
+      "masked_similarity": 1.0
+    },
+    {
+      "case_a": "MD-SYN-0138",
+      "case_b": "MD-SYN-0187",
+      "labels_differ": false,
+      "literal_similarity": 0.840708,
+      "masked_similarity": 0.943925
+    },
+    {
+      "case_a": "MD-SYN-0139",
+      "case_b": "MD-SYN-0166",
+      "labels_differ": false,
+      "literal_similarity": 0.873333,
+      "masked_similarity": 0.951389
+    },
+    {
+      "case_a": "MD-SYN-0143",
+      "case_b": "MD-SYN-0156",
+      "labels_differ": false,
+      "literal_similarity": 0.901639,
+      "masked_similarity": 0.94958
+    },
+    {
+      "case_a": "MD-SYN-0144",
+      "case_b": "MD-SYN-0192",
+      "labels_differ": false,
+      "literal_similarity": 0.798817,
+      "masked_similarity": 0.96129
+    },
+    {
+      "case_a": "MD-SYN-0146",
+      "case_b": "MD-SYN-0177",
+      "labels_differ": false,
+      "literal_similarity": 0.90566,
+      "masked_similarity": 0.942308
+    },
+    {
+      "case_a": "MD-SYN-0148",
+      "case_b": "MD-SYN-0189",
+      "labels_differ": true,
+      "literal_similarity": 0.875,
+      "masked_similarity": 0.964286
+    },
+    {
+      "case_a": "MD-SYN-0160",
+      "case_b": "MD-SYN-0188",
+      "labels_differ": false,
+      "literal_similarity": 0.846154,
+      "masked_similarity": 0.949686
+    },
+    {
+      "case_a": "MD-SYN-0162",
+      "case_b": "MD-SYN-0195",
+      "labels_differ": false,
+      "literal_similarity": 0.824176,
+      "masked_similarity": 0.952381
+    },
+    {
+      "case_a": "MD-SYN-0165",
+      "case_b": "MD-SYN-0186",
+      "labels_differ": false,
+      "literal_similarity": 0.890411,
+      "masked_similarity": 0.957447
+    },
+    {
+      "case_a": "MD-SYN-0174",
+      "case_b": "MD-SYN-0187",
+      "labels_differ": false,
+      "literal_similarity": 0.840708,
+      "masked_similarity": 0.943925
+    },
+    {
+      "case_a": "MD-SYN-0192",
+      "case_b": "MD-SYN-0199",
+      "labels_differ": true,
+      "literal_similarity": 0.783626,
+      "masked_similarity": 0.955128
+    },
+    {
+      "case_a": "MD-SYN-0199",
+      "case_b": "MD-SYN-0200",
+      "labels_differ": true,
+      "literal_similarity": 0.8,
+      "masked_similarity": 0.961538
+    }
+  ],
+  "near_duplicate_pairs_with_different_labels": 18,
+  "near_duplicate_threshold": 0.94,
+  "operational_label_consistency": "Stage 1 validator checks rubric triggers; no independent human label validation.",
+  "possible_test_contamination": true,
+  "source_exposure_manifests": [
+    "predictions/priority-stage2-live-smoke-2026-11-15/run_manifest.json"
+  ],
+  "unique_ids": 200,
+  "unique_narratives": 200
+}

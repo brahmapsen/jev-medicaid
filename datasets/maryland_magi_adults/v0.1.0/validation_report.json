@@ -1,0 +1,111 @@
+{
+  "case_count": 200,
+  "checks": [
+    "200 unique joined records and narratives",
+    "Current schema keyword subset, types, dates and required fields",
+    "Household/income/evidence consistency",
+    "Separate processing, verification, renewal and reconsideration clocks",
+    "Operational rubric trigger evidence",
+    "No future policy activation or eligibility conclusions",
+    "Narrative annotation leakage and salient fact preservation",
+    "Blank independent review/disagreement templates",
+    "SHA-256 input and output integrity"
+  ],
+  "current_rules_not_referenced": [
+    "MD-A04",
+    "MD-H02"
+  ],
+  "eligibility_decisions": 0,
+  "future_rules_excluded": [
+    "MD-F01",
+    "MD-F02",
+    "MD-F03"
+  ],
+  "human_review_reason_counts": {
+    "H01_POLICY": 25,
+    "H02_FACT_CONFLICT": 20,
+    "H03_CLOCK": 10,
+    "H05_ACCESS": 10,
+    "H06_ACCOMMODATION": 25,
+    "H07_LABEL_AMBIGUITY": 10
+  },
+  "human_review_required": 90,
+  "independently_validated": false,
+  "limitations": [
+    "Q01 rounding and Q02 budgeting unresolved; boundary/variable-income eligibility deliberately not determined.",
+    "All observations fixed to 2026-11-15; future rules excluded.",
+    "Individualized notice/extension facts are synthetic scenario inputs, not universal legal deadlines.",
+    "Cases target adult-expansion work, age 21\u201364, nonpregnant, no Medicare; no full alternate-pathway algorithms.",
+    "Income component countability is limited to supported examples; no full tax calculator.",
+    "Status-opportunity cases do not certify otherwise-eligible status or resolve immigration exceptions.",
+    "Operational labels generated from the user-approved rubric, not independent expert validation.",
+    "Template narratives are stylistically repetitive and may make the benchmark easier than real casework."
+  ],
+  "observation_date": "2026-11-15",
+  "policy_catalog_rule_count": 27,
+  "policy_open_question_counts": {
+    "Q01": 10,
+    "Q02": 10,
+    "Q04": 10,
+    "Q06": 5
+  },
+  "policy_rule_reference_counts": {
+    "MD-A01": 200,
+    "MD-A02": 10,
+    "MD-A03": 10,
+    "MD-D01": 10,
+    "MD-H01": 30,
+    "MD-I01": 30,
+    "MD-I02": 10,
+    "MD-I03": 20,
+    "MD-I04": 10,
+    "MD-N01": 10,
+    "MD-N02": 5,
+    "MD-P01": 60,
+    "MD-P02": 50,
+    "MD-P03": 50,
+    "MD-R01": 10,
+    "MD-R02": 120,
+    "MD-R03": 10,
+    "MD-R04": 20,
+    "MD-V01": 120,
+    "MD-V02": 10,
+    "MD-V03": 110,
+    "MD-V04": 10
+  },
+  "policy_rules_referenced": 22,
+  "priority_distribution": {
+    "P1_URGENT": 46,
+    "P2_PRIORITY": 98,
+    "P3_ROUTINE": 56
+  },
+  "provider_calls": 0,
+  "scenario_distribution": {
+    "application_clock": 10,
+    "coverage_gap": 10,
+    "electronic_match": 10,
+    "ex_parte_question": 10,
+    "extended_deadline": 10,
+    "household_change": 10,
+    "housing_barrier": 10,
+    "income_components": 10,
+    "income_conflict": 10,
+    "language_barrier": 10,
+    "medication_access": 10,
+    "reconsideration": 10,
+    "renewal_proof": 10,
+    "renewal_review": 10,
+    "separate_return_spouse": 10,
+    "status_opportunity": 10,
+    "threshold_boundary": 10,
+    "unknown_deadline": 10,
+    "variable_income": 10,
+    "zero_income": 10
+  },
+  "seed": 20261115,
+  "status": "passed",
+  "workflow_distribution": {
+    "application": 50,
+    "renewal": 150
+  }
+}

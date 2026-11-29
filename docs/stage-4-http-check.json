@@ -1,0 +1,51 @@
+{
+  "health": {
+    "status": "ok",
+    "service": "CoverageSignal AI",
+    "stage": 4,
+    "demoOnly": true
+  },
+  "ready": {
+    "status": "ready",
+    "database": "available",
+    "caseCount": 32,
+    "demoOnly": true
+  },
+  "openApiPaths": 38,
+  "dashboard": {
+    "active": 32,
+    "high": 11,
+    "dueSoon": 18,
+    "missing": 26,
+    "awaiting": 1,
+    "distribution": [
+      {
+        "name": "High",
+        "value": 11
+      },
+      {
+        "name": "Medium",
+        "value": 11
+      },
+      {
+        "name": "Low",
+        "value": 10
+      }
+    ],
+    "totalRenewalCases": 32,
+    "casesRequiringAttention": 11,
+    "dueWithin7Days": 1,
+    "dueWithin30Days": 18,
+    "casesWithMissingDocuments": 26,
+    "outstandingFollowUpTasks": 26,
+    "referenceDate": "2026-11-04",
+    "priorityPolicyVersion": "workflow-priority-v1"
+  },
+  "demoStateCaseCount": 32,
+  "noteCreated": "61370bbe-3e05-40fb-b91b-15da2f574bb3",
+  "requestId": "dbbcaef4-bcd6-4da4-9667-421abfba0138",
+  "correlatedAuditVerified": true,
+  "unauthenticatedAuditStatus": 401,
+  "mode": "deterministic_mock",
+  "database": "Isolated local coveragesignal_demo only"
+}

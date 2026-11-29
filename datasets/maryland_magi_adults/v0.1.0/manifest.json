@@ -1,0 +1,36 @@
+{
+  "case_count": 200,
+  "dataset_version": "0.1.0",
+  "generation_design": "20 scenario families, 10 records each; shuffled IDs. Deliberately stratified, not population prevalence.",
+  "independently_validated": false,
+  "input_sha256": {
+    "policy/maryland_magi_rules.json": "8055f9a80b3176c3fb09fd0772131d2c3924cc9f81a437f12e5c930efc73cf1d",
+    "policy/synthetic_case.schema.json": "ab96e3f417993c852fb763b2c163036d3811685a0bce1fb4a5adf6071795be91",
+    "rubric.md": "f689434014728a5eb2a22e214765ca473cf9e55b71baee880f70220d1ceb5730",
+    "scripts/generate_maryland_dataset.py": "8bde9185ec46a000aaaa0f5cfc10b67351cf1004f213ffee552194067a977c65",
+    "scripts/validate_maryland_dataset.py": "e348c73ad33eb944f2de5656609ff33819c4db996e87c98a33061aa47e481b1e"
+  },
+  "observation_date": "2026-11-15",
+  "output_sha256": {
+    "annotations.jsonl": "8ea8a02d1d2827f4f4f78986b234ff7c109a316581e103c46520e5586939be37",
+    "cases.jsonl": "7945bdfb42298c9d9eddb6ee68cf0f08fc98d4f479a522c8c40481eb647cfec1",
+    "disagreements.csv": "dfd5af4611993ed31819a18280e28a51e445f5e3757dcbc66979eb46551eb31b",
+    "human_review_a.csv": "2bfd9bc15fbbd2a6f2e360cf12c2e05f4dcb1576febe18382cf495afcf88e6d9",
+    "human_review_b.csv": "2bfd9bc15fbbd2a6f2e360cf12c2e05f4dcb1576febe18382cf495afcf88e6d9",
+    "narratives.jsonl": "91e2e75d0459804fca37112d46bddfb8bf3eaee93d8422bf249d0fdba3765c29"
+  },
+  "policy_assumptions": [
+    "Q01 rounding and Q02 budgeting unresolved; boundary/variable-income eligibility deliberately not determined.",
+    "All observations fixed to 2026-11-15; future rules excluded.",
+    "Individualized notice/extension facts are synthetic scenario inputs, not universal legal deadlines.",
+    "Cases target adult-expansion work, age 21\u201364, nonpregnant, no Medicare; no full alternate-pathway algorithms.",
+    "Income component countability is limited to supported examples; no full tax calculator.",
+    "Status-opportunity cases do not certify otherwise-eligible status or resolve immigration exceptions.",
+    "Operational labels generated from the user-approved rubric, not independent expert validation.",
+    "Template narratives are stylistically repetitive and may make the benchmark easier than real casework."
+  ],
+  "policy_catalog_version": "0.1.0",
+  "provenance": "Entirely synthetic; no private beneficiary records, DB reads, provider calls or downloaded case data.",
+  "rubric_version": "0.1.0",
+  "seed": 20261115
+}

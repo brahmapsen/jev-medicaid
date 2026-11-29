@@ -1,0 +1,8 @@
+{
+  "version": "workflow-priority-v1",
+  "urgentDays": 7,
+  "nearDays": 14,
+  "upcomingDays": 30,
+  "multipleMissingDocuments": 2,
+  "outreachResponseDays": 7
+}

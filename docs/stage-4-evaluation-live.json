@@ -1,0 +1,499 @@
+{
+  "datasetId": "jev-synthetic-v1",
+  "mode": "live",
+  "evaluatedAt": "2026-11-05T17:29:42.796760+00:00",
+  "limitation": "Small hand-labeled synthetic sample; no production-level accuracy claim. Mock mode evaluates heuristics, not AI. Operational routing labels can be debatable.",
+  "metrics": {
+    "total": 18,
+    "evaluated": 18,
+    "notEvaluated": 0,
+    "correct": 17,
+    "accuracyAllExamples": 0.9444444444444444,
+    "accuracyEvaluated": 0.9444444444444444,
+    "uncertainLabels": 1,
+    "humanReviewRequired": 6,
+    "disagreements": [
+      {
+        "id": "route-07",
+        "expected": "Contact beneficiary",
+        "actual": "No immediate action",
+        "status": "evaluated"
+      }
+    ]
+  },
+  "byTask": {
+    "document_type": {
+      "total": 10,
+      "evaluated": 10,
+      "notEvaluated": 0,
+      "correct": 10,
+      "accuracyAllExamples": 1.0,
+      "accuracyEvaluated": 1.0,
+      "uncertainLabels": 1,
+      "humanReviewRequired": 2,
+      "disagreements": []
+    },
+    "follow_up": {
+      "total": 8,
+      "evaluated": 8,
+      "notEvaluated": 0,
+      "correct": 7,
+      "accuracyAllExamples": 0.875,
+      "accuracyEvaluated": 0.875,
+      "uncertainLabels": 0,
+      "humanReviewRequired": 4,
+      "disagreements": [
+        {
+          "id": "route-07",
+          "expected": "Contact beneficiary",
+          "actual": "No immediate action",
+          "status": "evaluated"
+        }
+      ]
+    }
+  },
+  "examples": [
+    {
+      "id": "doc-01",
+      "task": "document_type",
+      "expected": "Proof of income",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Proof of income",
+        "confidence": 0.96,
+        "probabilities": {
+          "Proof of income": 0.97,
+          "Proof of residency": 0.0,
+          "Identity document": 0.0,
+          "Household information": 0.0,
+          "Other": 0.01,
+          "Uncertain": 0.02
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:39.571946Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-02",
+      "task": "document_type",
+      "expected": "Proof of income",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Proof of income",
+        "confidence": 0.94,
+        "probabilities": {
+          "Proof of income": 0.95,
+          "Proof of residency": 0.0,
+          "Identity document": 0.0,
+          "Household information": 0.0,
+          "Other": 0.02,
+          "Uncertain": 0.03
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:39.880381Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-03",
+      "task": "document_type",
+      "expected": "Proof of residency",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Proof of residency",
+        "confidence": 0.96,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.97,
+          "Identity document": 0.0,
+          "Household information": 0.0,
+          "Other": 0.01,
+          "Uncertain": 0.02
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:40.190324Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-04",
+      "task": "document_type",
+      "expected": "Proof of residency",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Proof of residency",
+        "confidence": 0.99,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.99,
+          "Identity document": 0.0,
+          "Household information": 0.0,
+          "Other": 0.0,
+          "Uncertain": 0.01
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:40.470365Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-05",
+      "task": "document_type",
+      "expected": "Identity document",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Identity document",
+        "confidence": 1.0,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.0,
+          "Identity document": 1.0,
+          "Household information": 0.0,
+          "Other": 0.0,
+          "Uncertain": 0.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:40.632864Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-06",
+      "task": "document_type",
+      "expected": "Identity document",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Identity document",
+        "confidence": 1.0,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.0,
+          "Identity document": 1.0,
+          "Household information": 0.0,
+          "Other": 0.0,
+          "Uncertain": 0.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:40.815416Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-07",
+      "task": "document_type",
+      "expected": "Household information",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Household information",
+        "confidence": 0.98,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.01,
+          "Identity document": 0.0,
+          "Household information": 0.98,
+          "Other": 0.0,
+          "Uncertain": 0.01
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:40.974363Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-08",
+      "task": "document_type",
+      "expected": "Other",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Other",
+        "confidence": 0.93,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.0,
+          "Identity document": 0.0,
+          "Household information": 0.01,
+          "Other": 0.94,
+          "Uncertain": 0.05
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.132094Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-09",
+      "task": "document_type",
+      "expected": "Uncertain",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Uncertain",
+        "confidence": 1.0,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.0,
+          "Identity document": 0.0,
+          "Household information": 0.0,
+          "Other": 0.0,
+          "Uncertain": 1.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.293773Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "doc-10",
+      "task": "document_type",
+      "expected": "Other",
+      "correct": true,
+      "result": {
+        "task": "document_type",
+        "status": "evaluated",
+        "label": "Other",
+        "confidence": 0.62,
+        "probabilities": {
+          "Proof of income": 0.0,
+          "Proof of residency": 0.0,
+          "Identity document": 0.0,
+          "Household information": 0.21,
+          "Other": 0.68,
+          "Uncertain": 0.11
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.449648Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-01",
+      "task": "follow_up",
+      "expected": "Request missing documents",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Request missing documents",
+        "confidence": 0.99,
+        "probabilities": {
+          "Contact beneficiary": 0.01,
+          "Request missing documents": 0.99,
+          "Verify conflicting information": 0.0,
+          "Escalate for specialist review": 0.0,
+          "No immediate action": 0.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.638308Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-02",
+      "task": "follow_up",
+      "expected": "Verify conflicting information",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Verify conflicting information",
+        "confidence": 0.99,
+        "probabilities": {
+          "Contact beneficiary": 0.0,
+          "Request missing documents": 0.0,
+          "Verify conflicting information": 0.99,
+          "Escalate for specialist review": 0.01,
+          "No immediate action": 0.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.780504Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-03",
+      "task": "follow_up",
+      "expected": "Escalate for specialist review",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Escalate for specialist review",
+        "confidence": 0.4,
+        "probabilities": {
+          "Contact beneficiary": 0.14,
+          "Request missing documents": 0.01,
+          "Verify conflicting information": 0.06,
+          "Escalate for specialist review": 0.52,
+          "No immediate action": 0.27
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:41.946375Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-04",
+      "task": "follow_up",
+      "expected": "No immediate action",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "No immediate action",
+        "confidence": 1.0,
+        "probabilities": {
+          "Contact beneficiary": 0.0,
+          "Request missing documents": 0.0,
+          "Verify conflicting information": 0.0,
+          "Escalate for specialist review": 0.0,
+          "No immediate action": 1.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:42.105406Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-05",
+      "task": "follow_up",
+      "expected": "Contact beneficiary",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Contact beneficiary",
+        "confidence": 0.61,
+        "probabilities": {
+          "Contact beneficiary": 0.69,
+          "Request missing documents": 0.0,
+          "Verify conflicting information": 0.03,
+          "Escalate for specialist review": 0.16,
+          "No immediate action": 0.12
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:42.324343Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-06",
+      "task": "follow_up",
+      "expected": "Request missing documents",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Request missing documents",
+        "confidence": 0.94,
+        "probabilities": {
+          "Contact beneficiary": 0.05,
+          "Request missing documents": 0.95,
+          "Verify conflicting information": 0.0,
+          "Escalate for specialist review": 0.0,
+          "No immediate action": 0.0
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:42.530118Z",
+        "humanReviewRequired": false,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-07",
+      "task": "follow_up",
+      "expected": "Contact beneficiary",
+      "correct": false,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "No immediate action",
+        "confidence": 0.52,
+        "probabilities": {
+          "Contact beneficiary": 0.27,
+          "Request missing documents": 0.01,
+          "Verify conflicting information": 0.02,
+          "Escalate for specialist review": 0.08,
+          "No immediate action": 0.62
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:42.659893Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    },
+    {
+      "id": "route-08",
+      "task": "follow_up",
+      "expected": "Contact beneficiary",
+      "correct": true,
+      "result": {
+        "task": "follow_up",
+        "status": "evaluated",
+        "label": "Contact beneficiary",
+        "confidence": 0.46,
+        "probabilities": {
+          "Contact beneficiary": 0.57,
+          "Request missing documents": 0.0,
+          "Verify conflicting information": 0.35,
+          "Escalate for specialist review": 0.04,
+          "No immediate action": 0.04
+        },
+        "modelId": "jev-1.14.0",
+        "evaluatedAt": "2026-11-05T17:29:42.796095Z",
+        "humanReviewRequired": true,
+        "reason": "Preliminary operational classification only; human acceptance and eligibility are outside Jev's authority.",
+        "documentId": null
+      }
+    }
+  ]
+}
