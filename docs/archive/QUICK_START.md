@@ -33,9 +33,9 @@ uv run pytest -q
 uv run python -m scripts.demonstrate_stage4 --approve-demo-rule
 ```
 
-This URL is for the isolated peer-authenticated local PostgreSQL test instance created for this project, not `bps_database`. Tests do not load TEST_DATABASE_URL from `.env`. The local /tmp cluster must be running; see [README](README.md#database-setup).
+This URL is for the isolated peer-authenticated local PostgreSQL test instance created for this project, not `bps_database`. Tests do not load TEST_DATABASE_URL from `.env`. The local /tmp cluster must be running; see [README](coverage_signal_application_readme.md#database-setup).
 
-In Swagger, protected actions have an X-Admin-Key field: enter your private `.env` ADMIN_API_KEY there. Curl does not read `.env`; export that key in your shell before using the [six curl scenarios](docs/scenarios.md). Never embed admin/provider keys in frontend code.
+In Swagger, protected actions have an X-Admin-Key field: enter your private `.env` ADMIN_API_KEY there. Curl does not read `.env`; export that key in your shell before using the [six curl scenarios](scenarios.md). Never embed admin/provider keys in frontend code.
 
 Jev evaluation:
 
@@ -47,4 +47,4 @@ uv run python -m scripts.evaluate_jev --live
 
 Mock mode never claims AI results. For live workflows, configure valid TYPESAFE_API_KEY/OPENAI_API_KEY and explicitly select JEV_MODE=live/OPENAI_MODE=live; live assessments require the admin header.
 
-Supabase and Render are not deployed. Review [deployment steps](docs/deployment.md) before applying shared-database migrations. No changes to `risk` or `cvrgweb` are needed for local backend testing.
+Supabase and Render are not deployed. Review [deployment steps](deployment.md) before applying shared-database migrations. No changes to `risk` or `cvrgweb` are needed for local backend testing.

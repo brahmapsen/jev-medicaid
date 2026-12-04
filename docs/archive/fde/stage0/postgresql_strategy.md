@@ -2,7 +2,7 @@
 
 ## Existing baseline
 
-SQLAlchemy and psycopg already support PostgreSQL. Session creation configures a two-connection pool, zero overflow, connection pre-ping, short connect timeout, REPEATABLE READ, and schema translation. Request dependencies commit or roll back. Existing migrations and synthetic seeding run explicitly. The synchronous case assessment holds a case row lock across graph execution, including provider calls. [Session setup](../../../app/db/session.py) · [Case graph](../../../app/workflows/case_graph.py) · [Migrations](../../../db/migrations)
+SQLAlchemy and psycopg already support PostgreSQL. Session creation configures a two-connection pool, zero overflow, connection pre-ping, short connect timeout, REPEATABLE READ, and schema translation. Request dependencies commit or roll back. Existing migrations and synthetic seeding run explicitly. The synchronous case assessment holds a case row lock across graph execution, including provider calls. [Session setup](../../../../app/db/session.py) · [Case graph](../../../../app/workflows/case_graph.py) · [Migrations](../../../../db/migrations)
 
 ## Additive integration
 

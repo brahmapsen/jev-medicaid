@@ -41,7 +41,7 @@ Local Docker builds succeeded with Python 3.13.18 and locked dependencies; local
 5. Human correction, resubmission/acceptance and follow-up completion -> CASE-001 High to Medium, missing_documents removed.
 6. Fictional policy -> supported draft + ambiguous needs_review. Draft had no effect; explicit scripted review of only the exact known sample added enhanced_demo_follow_up after approval. Prior snapshots remained unchanged.
 
-The reviewer is explicitly simulated only in the disposable demo script; ordinary API approvals require an explicit admin-protected reviewer action. [Captured results](stage-4-scenarios.json). [All six curl sequences](scenarios.md).
+The reviewer is explicitly simulated only in the disposable demo script; ordinary API approvals require an explicit admin-protected reviewer action. [Captured results](stage-4-scenarios.json). [All six curl sequences](archive/scenarios.md).
 
 ## Live Jev evaluation
 
@@ -70,7 +70,7 @@ uv run python -m scripts.evaluate_jev
 uv run python -m scripts.evaluate_jev --live
 ```
 
-Open http://127.0.0.1:8004/docs. Full test/scenario scripts need the isolated TEST_DATABASE_URL exported above. Admin/provider keys stay in private server configuration; curl does not read .env itself. [Quick start](../QUICK_START.md), [deployment steps](deployment.md), [executable contracts](openapi.json).
+Open http://127.0.0.1:8004/docs. Full test/scenario scripts need the isolated TEST_DATABASE_URL exported above. Admin/provider keys stay in private server configuration; curl does not read .env itself. [Quick start](archive/QUICK_START.md), [deployment steps](archive/deployment.md), [executable contracts](openapi.json).
 
 ## Known limitations and next actions
 

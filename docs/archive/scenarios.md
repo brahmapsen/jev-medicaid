@@ -18,7 +18,7 @@ export TEST_DATABASE_URL='postgresql+psycopg:///postgres?host=/tmp/cvrg-stage2-s
 uv run python -m scripts.demonstrate_stage4 --approve-demo-rule
 ```
 
-That command creates/removes its own schema and never resets your ordinary demo database. [Captured results](stage-4-scenarios.json). Mocks are labeled deterministic_mock; they are not AI results.
+That command creates/removes its own schema and never resets your ordinary demo database. [Captured results](../stage-4-scenarios.json). Mocks are labeled deterministic_mock; they are not AI results.
 
 ## 1. Renewal due in five days with missing income proof
 
