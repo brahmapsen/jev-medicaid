@@ -28,7 +28,7 @@ uv run pytest -q
 
 Coverage includes prior rule/approval/version/missing-fact/deadline/SDK/graph behavior, all 32 frontend seeds, uploaded PDF/image validation, request/file/chunked limits, download integrity, correction/resubmission, document and case transition guards, task/message/fact/note actions, invalid/unauthorized requests, complete rollback on failed mutations, append-only audits/reset retention, correlated redacted logs, Render guard/reset settings, active-scope metric consistency, batched reads, six complete API scenarios and evaluation failure denominators.
 
-Local Docker builds succeeded with Python 3.13.18 and locked dependencies; local pytest used Python 3.13.5. The image ran as UID 10001 with no embedded /app/.env. Final startup, /health stage 4, /docs, 38-path OpenAPI and expected /ready=503 without a DB were verified. [Container evidence](stage-4-container-check.json). Render/CI YAML parsed locally; neither remote platform has executed the configuration yet.
+Local Docker builds succeeded with Python 3.13.18 and locked dependencies; local pytest used Python 3.13.5. The image ran as UID 10001 with no embedded /app/.env. Final startup, /health stage 4, /docs, 38-path OpenAPI and expected /ready=503 without a DB were verified. Render/CI YAML parsed locally; neither remote platform has executed the configuration yet.
 
 ## Six demonstrations
 
@@ -41,7 +41,7 @@ Local Docker builds succeeded with Python 3.13.18 and locked dependencies; local
 5. Human correction, resubmission/acceptance and follow-up completion -> CASE-001 High to Medium, missing_documents removed.
 6. Fictional policy -> supported draft + ambiguous needs_review. Draft had no effect; explicit scripted review of only the exact known sample added enhanced_demo_follow_up after approval. Prior snapshots remained unchanged.
 
-The reviewer is explicitly simulated only in the disposable demo script; ordinary API approvals require an explicit admin-protected reviewer action. [Captured results](stage-4-scenarios.json). [All six curl sequences](archive/scenarios.md).
+The reviewer is explicitly simulated only in the disposable demo script; ordinary API approvals require an explicit admin-protected reviewer action.
 
 ## Live Jev evaluation
 
@@ -53,7 +53,7 @@ This is a tiny hand-labeled fictional sample, not production-level accuracy, rep
 
 ## Local HTTP verification and server state
 
-The final PostgreSQL-backed server was started on 127.0.0.1:8004. Health reported stage 4; readiness confirmed all migrations and 32 cases. Dashboard showed 32 active cases, 11 High, 18 due within 30 days and 26 documentation gaps. Demo state preserved 32 cases. A fictional case note was created, its audit entry matched the response request ID, and unauthenticated audit access returned 401. [HTTP evidence](stage-4-http-check.json).
+The final PostgreSQL-backed server was started on 127.0.0.1:8004. Health reported stage 4; readiness confirmed all migrations and 32 cases. Dashboard showed 32 active cases, 11 High, 18 due within 30 days and 26 documentation gaps. Demo state preserved 32 cases. A fictional case note was created, its audit entry matched the response request ID, and unauthenticated audit access returned 401.
 
 The native verification server and temporary Docker container were **stopped cleanly after checks**, so this stage leaves no new API port occupied. The isolated local PostgreSQL test instance remains available. Older/user-started servers were not stopped.
 
@@ -70,7 +70,7 @@ uv run python -m scripts.evaluate_jev
 uv run python -m scripts.evaluate_jev --live
 ```
 
-Open http://127.0.0.1:8004/docs. Full test/scenario scripts need the isolated TEST_DATABASE_URL exported above. Admin/provider keys stay in private server configuration; curl does not read .env itself. [Quick start](archive/QUICK_START.md), [deployment steps](archive/deployment.md), [executable contracts](openapi.json).
+Open http://127.0.0.1:8004/docs. Full test/scenario scripts need the isolated TEST_DATABASE_URL exported above. Admin/provider keys stay in private server configuration; curl does not read .env itself.
 
 ## Known limitations and next actions
 
