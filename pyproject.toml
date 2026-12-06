@@ -1,9 +1,14 @@
 [project]
 name = "coveragesignal-api"
 version = "0.4.0"
-description = "Synthetic CoverageSignal AI renewal workflow demonstration"
+description = "Synthetic Maryland Medicaid caseworker triage benchmark"
 requires-python = ">=3.12"
-dependencies = ["fastapi>=0.121,<1", "pydantic>=2.10,<3", "pydantic-settings>=2.7,<3", "uvicorn>=0.34,<1", "sqlalchemy>=2.0,<2.1", "psycopg[binary]>=3.2,<4", "typesafe-sdk>=0.7,<1", "langgraph>=1,<2", "langchain-openai>=1,<2", "pymupdf>=1.26,<2", "python-multipart>=0.0.20,<1", "pillow>=11,<13"]
+dependencies = [
+    "pydantic>=2.10,<3",
+    "pydantic-settings>=2.7,<3",
+    "typesafe-sdk>=0.7,<1",
+    "langchain-openai>=1,<2",
+]
 
 [dependency-groups]
 dev = [
@@ -15,3 +20,5 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+addopts = "-m 'not historical_snapshot'"
+markers = ["historical_snapshot: requires the original application-era settings and dependency lock"]

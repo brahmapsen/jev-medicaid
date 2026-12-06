@@ -42,8 +42,32 @@ The [classification rubric](benchmark/stage1e/v1.0.0/frozen/rubric.md) defines t
 | `datasets/`, `evaluation/`, `predictions/` | Original data, exploratory evaluation, and early prediction records |
 | `policy/`, `rubric.md` | Policy research, schemas, and original rubric |
 | `scripts/`, `tests/` | Generators, runners, scoring, and tests |
-| `app/core/`, `app/services/`, `app/schemas/` | Configuration, classifier adapters, and schemas used by benchmark runners |
+| `app/core/`, `app/services/`, `app/schemas/` | Provider settings, classifier adapters, and prediction schemas |
 | `pyproject.toml`, `uv.lock` | Python dependencies |
+
+## Setup and offline analysis
+
+Use Python 3.13 and [uv](https://docs.astral.sh/uv/). The lockfile pins the Python dependencies. The benchmark requires no database or API server.
+
+```sh
+uv sync --locked --group dev
+uv run --no-sync pytest -q
+```
+
+Read the saved reports and prediction CSVs under `benchmark/` for the recorded results. To exercise the evaluation and reporting path offline with mock predictions, use a fresh output directory:
+
+```sh
+output_dir=$(mktemp -d)
+uv run --no-sync python -m scripts.evaluate_priority --mode mock --prepared evaluation --output "$output_dir"
+```
+
+The mock run makes no provider calls. Its output is separate from historical results.
+
+The byte-for-byte replay tests in [the earlier holdout suite](tests/test_held_out_benchmark.py) and [the Stage 1E suite](tests/test_stage1e_benchmark.py) are excluded by default. Both original manifests fingerprint `app/core/config.py` and `uv.lock` from commit `b9416b7`. The current settings and lockfile were streamlined for the database-independent benchmark. To replay either historical release, use the original commit in a separate checkout. The published datasets, manifests, and replay assertions retain their original contents.
+
+## Optional live inference
+
+Configure `TYPESAFE_API_KEY` (or `EVENTUM_JEV_API_KEY`) and `OPENAI_API_KEY` through the environment or a private `.env` file. See [.env.example](.env.example) for provider settings and the [evaluation guide](evaluation/README.md) for supported live commands, fresh output paths, and the paired-run budget approval gate. Live provider calls incur charges.
 
 ## Current limitations
 
@@ -52,3 +76,7 @@ All benchmark cases are synthetic. Reference labels are provisional and independ
 ## Author
 
 Brahma Sen · CoverageSignal AI
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](LICENSE) for details.

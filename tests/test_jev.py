@@ -94,3 +94,14 @@ def test_sdk_rejects_missing_choice_confidence_explicitly():
     classifier,_=real_sdk_classifier(response(confidence=None))
     result=classifier.classify('document_type',text='Pay stub')
     assert result.status=='not_evaluated' and result.human_review_required and result.confidence is None
+
+
+def test_evaluation_metrics_do_not_hide_provider_failures():
+    from scripts.evaluate_jev import evaluate
+    settings=Settings(_env_file=None,jev_mode='deterministic_mock')
+    result=evaluate(settings)
+    assert result['mode']=='deterministic_mock' and result['metrics']['total']==18
+    assert result['metrics']['correct']==18 and result['metrics']['uncertainLabels']==1
+    failed=evaluate(Settings(_env_file=None))
+    assert failed['metrics']['notEvaluated']==18
+    assert failed['metrics']['accuracyAllExamples']==0 and failed['metrics']['accuracyEvaluated'] is None

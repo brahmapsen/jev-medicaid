@@ -1,9 +1,12 @@
 from datetime import datetime
 
+import pytest
+
 from scripts.generate_stage1e_benchmark import FIELDS, RELEASE, generate, inventory, read_json, verify, write_csv, write_jsonl
 from scripts.stage1e_agreement import agreement, compare
 
 
+@pytest.mark.historical_snapshot
 def test_frozen_release_reproduces_byte_for_byte(tmp_path):
     manifest = read_json(RELEASE / 'manifest.json')
     generate(tmp_path, datetime.fromisoformat(manifest['created_at']))

@@ -8,6 +8,7 @@ from scripts.generate_held_out_benchmark import FIELDS, RELEASE, generate, inven
 from scripts.reviewer_agreement import LABELS, agreement
 
 
+@pytest.mark.historical_snapshot
 def test_frozen_release_reproduces_byte_for_byte(tmp_path):
     verify(RELEASE)
     manifest = json.loads((RELEASE / 'manifest.json').read_text())
