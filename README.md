@@ -75,7 +75,7 @@ All benchmark cases are synthetic. Reference labels are provisional and independ
 
 ## Author
 
-Brahma Sen · CoverageSignal AI
+Brahma Sen · Aradigm AI Inc.
 
 ## License
 
