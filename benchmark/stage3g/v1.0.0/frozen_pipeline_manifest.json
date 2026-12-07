@@ -1,0 +1,315 @@
+{
+  "attempt_policy": {
+    "application_max_attempts": 3,
+    "backoff_seconds": [
+      2,
+      4
+    ],
+    "retry_http_statuses": [
+      429,
+      503
+    ],
+    "sdk_retries": 0
+  },
+  "effective_llm_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "confidence": {
+        "title": "Confidence",
+        "type": "number"
+      },
+      "criterion": {
+        "enum": [
+          "U1",
+          "U2",
+          "U3",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "R1",
+          "unknown"
+        ],
+        "title": "Criterion",
+        "type": "string"
+      },
+      "missing_information": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Missing Information",
+        "type": "array"
+      },
+      "priority": {
+        "enum": [
+          "P1_URGENT",
+          "P2_PRIORITY",
+          "P3_ROUTINE"
+        ],
+        "title": "Priority",
+        "type": "string"
+      },
+      "rationale": {
+        "title": "Rationale",
+        "type": "string"
+      },
+      "review_reason": {
+        "enum": [
+          "none",
+          "material_policy_uncertainty",
+          "missing_information",
+          "conflicting_evidence",
+          "ambiguous_deadline",
+          "accommodation_needed",
+          "access_needs_confirmation",
+          "alternate_pathway"
+        ],
+        "title": "Review Reason",
+        "type": "string"
+      }
+    },
+    "required": [
+      "priority",
+      "criterion",
+      "rationale",
+      "confidence",
+      "review_reason",
+      "missing_information"
+    ],
+    "title": "Decision",
+    "type": "object"
+  },
+  "expected_returned_models": {
+    "jev": "jev-1.14.0",
+    "llm": "gpt-4o-mini-2024-07-18"
+  },
+  "frozen_at": "2026-12-06T19:32:32-05:00",
+  "git": {
+    "commit": "3a4fe341b91d1ffc9523caddb9f1128b23abcc80",
+    "status_before_phase_a_artifacts": []
+  },
+  "historical_cost_rates_per_million": {
+    "jev": [
+      0.042,
+      0
+    ],
+    "llm": [
+      0.15,
+      0.6
+    ]
+  },
+  "installed_distributions": {
+    "PyYAML": "6.0.3",
+    "Pygments": "2.21.0",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "distro": "1.9.0",
+    "fonttools": "4.68.0",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "idna": "3.20",
+    "iniconfig": "2.3.1",
+    "jiter": "0.18.0",
+    "jsonpatch": "1.42",
+    "jsonpointer": "3.8",
+    "kiwisolver": "1.5.1",
+    "langchain-core": "1.7.5",
+    "langchain-openai": "1.7.4",
+    "langchain-protocol": "0.0.20",
+    "langsmith": "0.14.17",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "openai": "3.45.0",
+    "orjson": "3.13.0",
+    "packaging": "26.3",
+    "pillow": "12.3.0",
+    "pluggy": "1.7.0",
+    "pydantic": "2.14.2",
+    "pydantic-settings": "2.16.2",
+    "pydantic_core": "2.50.2",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "python-dotenv": "1.2.4",
+    "regex": "2026.9.29",
+    "requests": "2.34.2",
+    "requests-toolbelt": "1.0.0",
+    "sniffio": "1.3.1",
+    "tenacity": "9.2.1",
+    "tiktoken": "0.14.0",
+    "truststore": "0.10.5",
+    "typesafe-sdk": "0.7.5",
+    "typing-inspection": "0.4.4",
+    "typing_extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uuid_utils": "0.19.0",
+    "websockets": "17.4",
+    "xxhash": "4.0.2",
+    "zstandard": "0.25.0"
+  },
+  "jev_criteria": {
+    "R1": "Ordinary pending work",
+    "T1": "Operative coverage-critical deadline in 8\u201330 days",
+    "T2": "Material uncertainty blockers",
+    "T3": "Specific completion or later access barrier",
+    "T4": "Outstanding required change",
+    "U1": "Supported operative coverage-critical deadline within seven days or overdue",
+    "U2": "Documented current addressable coverage gap",
+    "U3": "Coverage prevents time-critical care",
+    "unknown": "Insufficient evidence for a criterion"
+  },
+  "offline_readiness": {
+    "new_cases_generated": 0,
+    "payloads_matching_stage3e_c": 200,
+    "provider_access": "not verified through authenticated endpoints",
+    "provider_calls": 0,
+    "pytest_passed": 86,
+    "routing_records_matching_stage3e_c": 400
+  },
+  "phase": "A",
+  "planned_dataset": {
+    "blocker": "The existing generator uses SEED only for shuffle and reuses all narrative contents and the same ID range.",
+    "case_count": 200,
+    "generation_command": null,
+    "reference_distribution": {
+      "P1_URGENT": 67,
+      "P2_PRIORITY": 66,
+      "P3_ROUTINE": 67
+    },
+    "seed": 2026120603,
+    "seed_check": "No matches in tracked files or reachable Git history before Phase A"
+  },
+  "provider_config": {
+    "jev": {
+      "confidence_threshold": 0.85,
+      "max_retries": 0,
+      "method": "system_one",
+      "model": "jev-1.14.0",
+      "priority_criteria": {
+        "P1_URGENT": null,
+        "P2_PRIORITY": null,
+        "P3_ROUTINE": null
+      },
+      "review_criteria": {
+        "no_special_review": "None of the rubric special-review conditions is supported.",
+        "review_required": "At least one rubric H01\u2013H07 special-review condition is supported or the case needs exclusion/repair."
+      },
+      "sdk_version": "0.7.5",
+      "timeout_seconds": 20.0
+    },
+    "llm": {
+      "confidence_threshold": 0.85,
+      "langchain_openai_version": "1.7.4",
+      "max_output_tokens": 256,
+      "max_retries": 0,
+      "model": "gpt-4o-mini",
+      "openai_sdk_version": "3.45.0",
+      "structured_output": {
+        "include_raw": true,
+        "method": "json_schema",
+        "schema": {
+          "additionalProperties": false,
+          "properties": {
+            "confidence": {
+              "title": "Confidence",
+              "type": "number"
+            },
+            "human_review_required": {
+              "title": "Human Review Required",
+              "type": "boolean"
+            },
+            "priority": {
+              "enum": [
+                "P1_URGENT",
+                "P2_PRIORITY",
+                "P3_ROUTINE"
+              ],
+              "title": "Priority",
+              "type": "string"
+            }
+          },
+          "required": [
+            "priority",
+            "human_review_required",
+            "confidence"
+          ],
+          "title": "BaselineDecision",
+          "type": "object"
+        },
+        "strict": true
+      },
+      "temperature": 0,
+      "timeout_seconds": 15.0
+    }
+  },
+  "python_version": "3.13.5",
+  "review_reasons": {
+    "access_needs_confirmation": "Urgent access or coverage facts warrant worker confirmation",
+    "accommodation_needed": "Individual assistance or alternative evidence needs worker handling",
+    "alternate_pathway": "An alternate coverage pathway needs human review",
+    "ambiguous_deadline": "The governing clock or its link to unfinished coverage-critical action is unclear",
+    "conflicting_evidence": "Material unresolved conflicting evidence could change priority",
+    "material_policy_uncertainty": "Unresolved policy materially blocks the pending task",
+    "missing_information": "A missing fact could change the priority",
+    "none": "Evidence supports priority without special escalation"
+  },
+  "sha256": {
+    "app/core/config.py": "bd6b917eb309c0078c955de82ddc4d95e91602371cc0c1b725f327f55df580cd",
+    "app/schemas/priority_prediction.py": "8b501fc3d64f577df1f9e4a7d435eb1f8d5d06dea6e291b7b423e5507ea2f3df",
+    "app/services/llm_priority_classifier.py": "6a78441d7bbc393eff7bbf7851ba0b4003ed350445ad27b9cbce2c67ac6df9d4",
+    "app/services/priority_classifier.py": "6c5115fd53098e8faeaed08fbd7d62460790aa652701a52f38457d339e0123de",
+    "benchmark/metrics.py": "00d71cc313bda320521128c9cd0df35572c203c53be8bfb54a58d27c28ae185f",
+    "benchmark/stage1d/policy.py": "2a2e957694a8059a00cd8dd2b55055c4af316fe94bccd175d4fbc7a6fdbfebf1",
+    "benchmark/stage1d/scenarios.py": "bf0ecdbb5831a8ba9abe4cbe640365bf3cb4e39b3d29769eaf12d412fb0fd696",
+    "benchmark/stage1e/scenarios.py": "844a3e112230bdb612fe34cd12d90d0e21b3519e98e08dc61feec05338d4c08a",
+    "benchmark/stage1e/v1.0.0/frozen/decision_rules.md": "930dca00911ef66fb23192cc77a5dfce76a3c0037e8c1af151155ebde2803e5c",
+    "benchmark/stage1e/v1.0.0/frozen/maryland_magi_rules.json": "8055f9a80b3176c3fb09fd0772131d2c3924cc9f81a437f12e5c930efc73cf1d",
+    "benchmark/stage1e/v1.0.0/frozen/rubric.md": "3f73f7f3e7a5bff31fa3acd3c0e764ff4fe2f5a4cfd5e177a670f53d841ef69b",
+    "benchmark/stage3b/v1.0.0/configuration_sha256.json": "7506ca4bdd957648aceed7d40937571a5b155c70d14a296035b2070773400737",
+    "benchmark/stage3b/v1.0.0/frozen_manifest.json": "bf51051623b7077319d60467b3847499b0040dec10fb9a6a9c770bc2a56da68c",
+    "benchmark/stage3b/v1.0.0/model_configurations/jev_criterion.txt": "2472307d8a0838858b474eabc25829e626503912fce6c5da9d4cec1f57a2a241",
+    "benchmark/stage3b/v1.0.0/model_configurations/jev_priority.txt": "10296597102e0414bdfb7aeac3673fef322642d32bba30f20b389ec0c75380e3",
+    "benchmark/stage3b/v1.0.0/model_configurations/jev_review.txt": "cf627eced14dd1eba0b0ed29777ebb7a3ef9cd3d7cdcd8aa1be2fa929a58be01",
+    "benchmark/stage3b/v1.0.0/model_configurations/llm_system.txt": "1839405594aac1fc313a4a31b74507feac81cdb4a8ae52deb4df76721b7257b6",
+    "benchmark/stage3b/v1.0.0/model_configurations/providers.json": "c8a91d485a20abb58e77313ac4fb3adef8adfd51615ff5ab8048a64f29311141",
+    "benchmark/stage3b_pipeline.py": "9bd36985546e2ea66a3a72a13c35748ac2da421a2fe610a103255159b2f8731e",
+    "benchmark/stage3b_report.py": "7c4e96152f531cae832cab1aa63cd6424e5ff0123eae7b6230afcde161fa9d7b",
+    "benchmark/stage3d/v1.0.0/cases.jsonl": "370ede623ff2600c13c5992465c0cf14ffaa072156a46a122f27b7dbbf11eb44",
+    "benchmark/stage3d/v1.0.0/generator.py": "1f3764182db64759fe0c3c238082b82467147617d951cedc6b60c2a3fa0afeb9",
+    "benchmark/stage3d/v1.0.0/manifest.json": "b0ef275b8b05cdeed6e432512c9927444b52c1624b309b1ca47e88ff8930fb0a",
+    "benchmark/stage3e/regression/v1.0.0/safety_stop.json": "327f9a7425c9e72683ac35367ba1e7171f437500c551495d3edbb3ce424ed7d9",
+    "benchmark/stage3e/safety_patch/v1.0.0/execution_inputs.json": "6e86eef216390f3ebe529cbd34861602cab5a6b832393bed746b81a377f0e74d",
+    "benchmark/stage3e/safety_patch/v1.0.0/extraction_metrics.json": "f06d5ef589aa674da2b7aca534c831bae24a7ef6e4b26fda3d290d2477ad32d9",
+    "benchmark/stage3e/safety_patch/v1.0.0/manifest.json": "545aa429c3d977d234a32cb32e8d0d12846cce3e0b49fd1198e2e1f97766ee17",
+    "benchmark/stage3e_extractor.py": "99bfc26d75b85b663ec9ea3aa29f46dc04a89b091c0a165d8ece69ee9e84cf9c",
+    "benchmark/stage3e_report.py": "879d42c94b6b1d2157c42ad62d9ab3ca732ac02ada08c1673c34a60c83b69424",
+    "benchmark/stage3e_safe_extractor.py": "5882e68882661684061de6f939034b23955e64ae7ad31988fd583f1378b90520",
+    "pyproject.toml": "3a0e809d802afdd58401be90fe203472e169bc108ba517eb7ff100ce6d4b1a5e",
+    "scripts/generate_held_out_benchmark.py": "67106bb301538c0a4cf771715bb31711cbe092275c0077fb35df34f379ff714a",
+    "scripts/generate_maryland_dataset.py": "8bde9185ec46a000aaaa0f5cfc10b67351cf1004f213ffee552194067a977c65",
+    "scripts/generate_stage1d_development.py": "76b1f372efda5935f97bcb8550b2539961be24671ad2569c840d51122728dceb",
+    "scripts/generate_stage1e_benchmark.py": "8e9b66607cd029905b0b1b165b5bf3cae80be31a8f3764d36f94dd640aed571c",
+    "scripts/run_stage2_benchmark.py": "d14d148e2970f257863adc9aa0897f9bf0add2c68a87e30e3dd9be5953826477",
+    "scripts/run_stage3b.py": "ce936aa3b3cabe368894611f032341ef68438fe980a53bf3a9036977488fc6d7",
+    "scripts/run_stage3c.py": "2c7f3a50e6080a6e3ca9aa872e90aa292c2b5f2781976957e22873a32eb6595e",
+    "scripts/run_stage3d.py": "2e0be4e35bb9ac36bebdbda69b4bf4967907d4c5a2de80aae47bede85faa652e",
+    "scripts/run_stage3e_c.py": "24cd481e09d0fbffcb2eb59b0415c270f949b6c562ec46e9595693bc419cfa96",
+    "scripts/validate_maryland_dataset.py": "e348c73ad33eb944f2de5656609ff33819c4db996e87c98a33061aa47e481b1e",
+    "tests/conftest.py": "a50dcfeecbc5834854fd2d768786c70626f3294db30307008f2d18453182a349",
+    "tests/test_priority_classifier.py": "7427079bc1765f64e7ff5d13988dad4e52e8735db69517f12464abbde97b99e6",
+    "tests/test_stage3b_pipeline.py": "7a9a56c7f2585a203c2cce289d865a51011dde079afa8c5fdadc375dc885c190",
+    "tests/test_stage3e_extractor.py": "143dda398bb33f935d1bdb732b1cdf4d08dd83ebc9d364a08fd2f95a6c9547b6",
+    "tests/test_stage3e_safety_patch.py": "02a62f38b83fe94682357023349525303bb6801e6259f77eda2a712a4d56c6b3",
+    "uv.lock": "36a540685d71e960071f69ba75fd9af7866381e22417b7cd569fca00d3d478a5"
+  },
+  "stage": "3G",
+  "status": "pipeline_frozen_offline_readiness_passed_advance_blocked"
+}

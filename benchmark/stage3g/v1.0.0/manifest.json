@@ -1,0 +1,92 @@
+{
+  "case_count": 200,
+  "command": "python -B benchmark/stage3g/v1.0.0/generator.py",
+  "command_environment": {
+    "PYTHONPATH": "."
+  },
+  "dataset_sha256": "1534d132b587b97cb85c71b798d0a39fcc19adede14e8fc73db4367ce9784486",
+  "generated_at": "2026-12-06T20:02:18-05:00",
+  "generator_sha256": "0e0fd02ce1f35dc3b60f3e5aaab4dac05428c216f79de9cb40cc6450678bf376",
+  "generator_version": "1.0.0",
+  "phase_c_status": "awaiting_approval",
+  "pipeline_freeze_manifest": "frozen_pipeline_manifest.json",
+  "pipeline_freeze_sha256": "360db4425c4f8a012600e2a0a10ae60242985dcea941d4d44b80085453732a73",
+  "provider_calls": 0,
+  "reference_label_provenance": "Python rules using the frozen v0.2.0 rubric and structured synthetic facts",
+  "seed": 2026120603,
+  "validation": {
+    "action_overlap": {
+      "closest_ids": [
+        "stage3c/MD-VAL-0178",
+        "MD-G-0180"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.214286,
+      "pairs_compared": 246000,
+      "threshold": 0.45
+    },
+    "assessment_date": {
+      "2026-11-15": 200
+    },
+    "cross_corpus_id_collisions": 0,
+    "exact_cross_corpus_narrative_duplicates": 0,
+    "matched_priority_groups": 66,
+    "narrative_overlap": {
+      "closest_ids": [
+        "stage3d/MD-LOGIC-0165",
+        "MD-G-0077"
+      ],
+      "flagged_pairs": [],
+      "max_similarity": 0.25,
+      "pairs_compared": 252000,
+      "threshold": 0.45
+    },
+    "primary_criteria": {
+      "R1": 67,
+      "T1": 26,
+      "T2": 16,
+      "T3": 16,
+      "T4": 8,
+      "U1": 58,
+      "U2": 4,
+      "U3": 5
+    },
+    "prior_corpora": {
+      "previous_holdout": 300,
+      "stage1b": 15,
+      "stage1c_exploratory": 200,
+      "stage1d": 30,
+      "stage1d_audit": 15,
+      "stage1e": 300,
+      "stage3c": 200,
+      "stage3d": 200
+    },
+    "reference_priority": {
+      "P1_URGENT": 67,
+      "P2_PRIORITY": 66,
+      "P3_ROUTINE": 67
+    },
+    "scenario_tags": {
+      "application_renewal_deadlines": 24,
+      "childcare_caregiving": 48,
+      "health_access": 25,
+      "household_composition": 49,
+      "housing_instability": 37,
+      "income_changes_verification": 78,
+      "work_exceptions_exemptions": 24,
+      "work_status_reporting": 75
+    },
+    "stage3d_shape_type_checks_passed": 200,
+    "style": {
+      "action_date": 67,
+      "agency": 66,
+      "by_date": 67
+    },
+    "unique_case_ids": 200,
+    "workflow": {
+      "application": 24,
+      "renewal": 176
+    }
+  },
+  "validation_status": "passed"
+}

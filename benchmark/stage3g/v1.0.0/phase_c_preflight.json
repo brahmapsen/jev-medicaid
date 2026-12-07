@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-06T20:05:41-05:00",
+  "credentials_configured": {
+    "jev": false,
+    "llm": false
+  },
+  "dataset_sha256": "1534d132b587b97cb85c71b798d0a39fcc19adede14e8fc73db4367ce9784486",
+  "freeze_hashes_verified": 47,
+  "gate": {
+    "by_wording": {
+      "action_date": {
+        "cases": 67,
+        "correct_deadlines": 8,
+        "correct_extensions": 3,
+        "detected_urgent": 3,
+        "expected_urgent": 19,
+        "false_positive_deadlines": 0,
+        "false_urgency": 0,
+        "override_agreements": 51,
+        "reference_deadlines": 64,
+        "reference_extensions": 6,
+        "unexpected_extensions": 0
+      },
+      "agency": {
+        "cases": 66,
+        "correct_deadlines": 7,
+        "correct_extensions": 3,
+        "detected_urgent": 3,
+        "expected_urgent": 19,
+        "false_positive_deadlines": 0,
+        "false_urgency": 0,
+        "override_agreements": 50,
+        "reference_deadlines": 63,
+        "reference_extensions": 6,
+        "unexpected_extensions": 0
+      },
+      "by_date": {
+        "cases": 67,
+        "correct_deadlines": 64,
+        "correct_extensions": 2,
+        "detected_urgent": 20,
+        "expected_urgent": 20,
+        "false_positive_deadlines": 0,
+        "false_urgency": 0,
+        "override_agreements": 67,
+        "reference_deadlines": 64,
+        "reference_extensions": 8,
+        "unexpected_extensions": 0
+      }
+    },
+    "deadline_recall": 0.41361256544502617,
+    "minimum_deadline_recall": 0.95,
+    "negative_control_passed": true,
+    "positive_control_passed": true,
+    "required_correct_extensions": 20,
+    "required_override_agreements": 200,
+    "totals": {
+      "cases": 200,
+      "correct_deadlines": 79,
+      "correct_extensions": 8,
+      "detected_urgent": 26,
+      "expected_urgent": 58,
+      "override_agreements": 168,
+      "reference_deadlines": 191,
+      "reference_extensions": 20
+    }
+  },
+  "pipeline_freeze_sha256": "360db4425c4f8a012600e2a0a10ae60242985dcea941d4d44b80085453732a73",
+  "provider_requests": {
+    "jev": 0,
+    "llm": 0
+  },
+  "status": "stopped_before_inference"
+}

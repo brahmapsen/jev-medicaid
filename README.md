@@ -33,6 +33,7 @@ The [classification rubric](benchmark/stage1e/v1.0.0/frozen/rubric.md) defines t
 - **Stages 3C and 3D — validation.** Each evaluated the frozen Stage 3B pipeline on a newly generated synthetic corpus.
 - **Stage 3E — diagnosis and regression.** Deadline diagnosis informed an extractor revision. A negative control stopped the first regression run. The safety patch was evaluated on the same Stage 3D cases.
 - **Stage 3F — diagnosis.** The saved safety-patch results were analyzed for Jev predictions that moved P2 reference cases to P3.
+- **Stage 3G — stopped held-out evaluation.** The frozen Stage 3E safety-patch pipeline failed the deadline preprocessing gate on 200 newly generated cases. Neither model was invoked. [Final report](benchmark/stage3g/v1.0.0/validation_report.md)
 
 ## Repository structure
 
