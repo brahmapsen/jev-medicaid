@@ -4,6 +4,12 @@
 
 This benchmark compares Jev and GPT-4o-mini on prioritizing synthetic Maryland Medicaid application and renewal narratives for caseworker review. It supports review prioritization. Eligibility decisions are outside its scope.
 
+## Publication
+
+This benchmark is featured in Eventum's Jev Builds series as Entry 010.
+
+[Medicaid Caseworker Triage — Eventum Jev Builds](https://www.eventum.ai/jev-builds/medicaid-caseworker-triage)
+
 ## Classification task
 
 - **P1 — Urgent.** Handle a supported near-term or overdue coverage-critical action, current coverage gap, or time-critical access barrier.
