@@ -10,6 +10,19 @@ This benchmark is featured in Eventum's Jev Builds series as Entry 010.
 
 [Medicaid Caseworker Triage — Eventum Jev Builds](https://www.eventum.ai/jev-builds/medicaid-caseworker-triage)
 
+## Project documentation
+
+This published benchmark is complete. Stage 3G stopped at the preprocessing safety gate before either model received a request.
+
+| Document | Purpose |
+| --- | --- |
+| [Final status](STATUS.md) | Recorded results, safety stops and limitations |
+| [Research goals](GOALS.md) | Objectives, accomplishments and scope |
+| [Historical roadmap](PLANS.md) | Completed milestones and dataset lineage |
+| [Architecture](ARCHITECTURE.md) | Components, data flow and offline verification |
+| [Decisions](DECISIONS.md) | Technical and methodological trade-offs |
+| [Agent instructions](AGENTS.md) | Safe repository maintenance |
+
 ## Classification task
 
 - **P1 — Urgent.** Handle a supported near-term or overdue coverage-critical action, current coverage gap, or time-critical access barrier.
